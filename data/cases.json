@@ -1,0 +1,1812 @@
+{
+  "version": 1,
+  "model": "Midjourney V9",
+  "repo_slug": "awesome-midjourney-v9-prompts",
+  "updated_at": "2026-12-12",
+  "count": 38,
+  "cases": [
+    {
+      "id": "001-90s-tennis-club-editorial",
+      "title": "90s Vintage Tennis Club Sportswear Editorial",
+      "category": "Portrait & Editorial",
+      "prompt": "[Subject, outfit and candid courtside gesture], vintage American tennis club fashion editorial, Nike heritage sportswear campaign meets 90s lifestyle photography, faded green painted benches, terracotta-red hardcourt, chain-link fencing and old court lights against a muted blue sky, direct afternoon sunlight, crisp natural shadows, warm sun-kissed skin tones, slightly faded colors, subtle 35mm film grain, realistic skin and cotton textures, close low-angle framing, off-duty confidence, unstaged moment between sets --ar 4:5 --raw",
+      "placeholders": [
+        "Subject, outfit and candid courtside gesture"
+      ],
+      "author_handle": "@MayorKingAI",
+      "tweet_url": "https://x.com/MayorKingAI/status/2131372089902825533",
+      "media_local": "assets/cases/001-90s-tennis-club-editorial.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-midjourney-v9-prompts/cases/001-90s-tennis-club-editorial.webp",
+      "likes": 183,
+      "views": 5820,
+      "added_at": "2026-12-12",
+      "model": "Midjourney V9",
+      "i18n": {
+        "zh-CN": {
+          "title": "90年代复古网球俱乐部运动时尚大片"
+        },
+        "zh-TW": {
+          "title": "90年代復古網球俱樂部運動時尚大片"
+        },
+        "ja": {
+          "title": "90年代ヴィンテージ・テニスクラブ・ファッションエディトリアル"
+        },
+        "ko": {
+          "title": "90년대 빈티지 테니스 클럽 스포츠웨어 에디토리얼"
+        },
+        "es": {
+          "title": "Editorial de Moda Deportiva de Club de Tenis de los 90"
+        },
+        "pt": {
+          "title": "Editorial de Moda Esportiva de Clube de Tênis dos Anos 90"
+        },
+        "de": {
+          "title": "90er Vintage-Tennisclub Sportswear-Editorial"
+        },
+        "fr": {
+          "title": "Éditorial Mode Sportswear Club de Tennis des Années 90"
+        },
+        "ru": {
+          "title": "Винтажная фэшн-съёмка теннисного клуба 90-х"
+        },
+        "tr": {
+          "title": "90'lar Vintage Tenis Kulübü Spor Giyim Editoryali"
+        }
+      }
+    },
+    {
+      "id": "002-macro-freckles-golden-sunlight",
+      "title": "Macro Golden Sunlight Freckles Portrait",
+      "category": "Portrait & Editorial",
+      "prompt": "Close-up photograph of both eyes and the bridge of the nose of a young woman with dense freckles, amber brown eyes, strands of auburn hair crossing one eye, low golden sunlight from the side making the iris glow, visible pores and peach fuzz, 100mm macro lens, natural film colour",
+      "placeholders": [],
+      "author_handle": "@Nishit_alt",
+      "tweet_url": "https://x.com/Nishit_alt/status/2131107092476162224",
+      "media_local": "assets/cases/002-macro-freckles-golden-sunlight.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-midjourney-v9-prompts/cases/002-macro-freckles-golden-sunlight.webp",
+      "likes": 107,
+      "views": 5502,
+      "added_at": "2026-12-12",
+      "model": "Midjourney V9",
+      "i18n": {
+        "zh-CN": {
+          "title": "微距金色侧光雀斑双眸特写人像"
+        },
+        "zh-TW": {
+          "title": "微距金色側光雀斑雙眸特寫人像"
+        },
+        "ja": {
+          "title": "黄金色の斜光に輝くそばかすマクロポートレート"
+        },
+        "ko": {
+          "title": "매크로 골든 햇살 주근깨 클로즈업 인물 사진"
+        },
+        "es": {
+          "title": "Retrato Macro de Pecas con Luz Solar Dorada"
+        },
+        "pt": {
+          "title": "Retrato Macro de Sardas com Luz Solar Dourada"
+        },
+        "de": {
+          "title": "Makro-Porträt mit Sommersprossen im goldenen Sonnenlicht"
+        },
+        "fr": {
+          "title": "Portrait Macro de Taches de Rousseur sous Lumière Dorée"
+        },
+        "ru": {
+          "title": "Макропортрет с веснушками в золотом солнечном свете"
+        },
+        "tr": {
+          "title": "Altın Gün Işığında Çilli Makro Portre"
+        }
+      }
+    },
+    {
+      "id": "003-candid-fujifilm-restaurant-toast",
+      "title": "Candid Fujifilm X100V First-Person Dinner Toast",
+      "category": "Portrait & Editorial",
+      "prompt": "a happy young taiwan woman with neatly styled short hair, the wind in her hair, a loose white pleated silk dress, holds a glass of white wine in her hand, holding the hand of a man in a suit in restaurant (the camera shows the man in the suit from a first-person perspective, a shot from the point where they are holding hands), looking at the camera and smiling heartily. Setting: realistic live color photography, happy moment effect, high contrast, emotional, candid shot, fashion photography, cinematic lighting, dramatic backlight, shallow depth of field, strong bokeh, high resolution, fine film grain, Fujifilm X100V, 35mm lens",
+      "placeholders": [],
+      "author_handle": "@BubbleBrain",
+      "tweet_url": "https://x.com/BubbleBrain/status/2131225057536139659",
+      "media_local": "assets/cases/003-candid-fujifilm-restaurant-toast.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-midjourney-v9-prompts/cases/003-candid-fujifilm-restaurant-toast.webp",
+      "likes": 83,
+      "views": 3422,
+      "added_at": "2026-12-12",
+      "model": "Midjourney V9",
+      "i18n": {
+        "zh-CN": {
+          "title": "富士 X100V 第一视角餐厅举杯抓拍"
+        },
+        "zh-TW": {
+          "title": "富士 X100V 第一視角餐廳舉杯抓拍"
+        },
+        "ja": {
+          "title": "Fujifilm X100V 一人称視点レストランの乾杯スナップ"
+        },
+        "ko": {
+          "title": "후지필름 X100V 1인칭 시점 레스토랑 건배 스냅"
+        },
+        "es": {
+          "title": "Brindis Espontáneo en Restaurante con Fujifilm X100V"
+        },
+        "pt": {
+          "title": "Brinde Espontâneo em Restaurante com Fujifilm X100V"
+        },
+        "de": {
+          "title": "Spontaner Restaurant-Anstoß im Fujifilm-X100V-Look"
+        },
+        "fr": {
+          "title": "Toast Spontané au Restaurant au Fujifilm X100V"
+        },
+        "ru": {
+          "title": "Живой снимок тоста в ресторане на Fujifilm X100V"
+        },
+        "tr": {
+          "title": "Fujifilm X100V ile Doğal Restoran Kadeh Kaldırma Anı"
+        }
+      }
+    },
+    {
+      "id": "035-4k-skin-texture-wizard-thinking",
+      "title": "4K Pore-Level Skin & DSLR Portrait (--thinking)",
+      "category": "Portrait & Editorial",
+      "prompt": "Gandalf wearing wizard hat in Lord of the Rings. Real human detailed natural looking skin and textures, visible pores, freckles, fine lines, small blemishes, subtle acne and pimple marks, scars, pore level detail, skin grain, real skin tones, peach fuzz facial hair softly catching the light, and realistic highlights on the skin. Natural outdoor lighting emphasise facial features. Photo taken on full-frame Canon DSLR camera with 85mm f/1.4 lens. --ar 3:2 --raw --stylize 150 --hd --thinking --v 9",
+      "placeholders": [],
+      "author_handle": "@michaelrabone",
+      "tweet_url": "https://x.com/michaelrabone/status/2130920459017322748",
+      "media_local": "assets/cases/035-4k-skin-texture-wizard-thinking.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-midjourney-v9-prompts/cases/035-4k-skin-texture-wizard-thinking.webp",
+      "likes": 60,
+      "views": 3415,
+      "added_at": "2026-12-12",
+      "model": "Midjourney V9",
+      "i18n": {
+        "zh-CN": {
+          "title": "4K 毛孔级真实皮肤与单反自然光人像（--thinking）"
+        },
+        "zh-TW": {
+          "title": "4K 毛孔級真實皮膚與單眼自然光人像（--thinking）"
+        },
+        "ja": {
+          "title": "4K毛穴レベル質感＆一眼レフ自然光ポートレート（--thinking）"
+        },
+        "ko": {
+          "title": "4K 모공 디테일 & DSLR 자연광 인물 사진 (--thinking)"
+        },
+        "es": {
+          "title": "Retrato DSLR 4K con Textura de Piel Hiperrealista (--thinking)"
+        },
+        "pt": {
+          "title": "Retrato DSLR 4K com Textura de Pele Hiper-realista (--thinking)"
+        },
+        "de": {
+          "title": "4K-DSLR-Porträt mit porentiefer Hauttextur (--thinking)"
+        },
+        "fr": {
+          "title": "Portrait Reflex 4K à Texture de Peau Ultraréaliste (--thinking)"
+        },
+        "ru": {
+          "title": "4K DSLR-портрет с реалистичной текстурой кожи (--thinking)"
+        },
+        "tr": {
+          "title": "4K Gözenek Detaylı Doğal Işık DSLR Portre (--thinking)"
+        }
+      }
+    },
+    {
+      "id": "006-monochrome-cyberpunk-gloss-portrait",
+      "title": "Monochrome Sculpted Silver Hair Studio Portrait",
+      "category": "Portrait & Editorial",
+      "prompt": "A hyperrealistic portrait of a sinister woman with piercing white eyes, sculpted silver-white hair, and a glossy black dress. Her lips are painted in lustrous black, set against a minimalist black background. The overall aesthetic is monochromatic, highly stylized, futuristic, and cyberpunk, with dramatic cinematic lighting and intricate textural detail --chaos 34 --ar 9:16 --v 9",
+      "placeholders": [],
+      "author_handle": "@themacrosift",
+      "tweet_url": "https://x.com/themacrosift/status/2130750260935012587",
+      "media_local": "assets/cases/006-monochrome-cyberpunk-gloss-portrait.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-midjourney-v9-prompts/cases/006-monochrome-cyberpunk-gloss-portrait.webp",
+      "likes": 19,
+      "views": 476,
+      "added_at": "2026-12-12",
+      "model": "Midjourney V9",
+      "i18n": {
+        "zh-CN": {
+          "title": "单色赛博高光银发棚拍人像"
+        },
+        "zh-TW": {
+          "title": "單色賽博高光銀髮棚拍人像"
+        },
+        "ja": {
+          "title": "モノクローム・シルバーヘアのサイバーパンクスタジオ人物"
+        },
+        "ko": {
+          "title": "모노크롬 실버 헤어 사이버펑크 스튜디오 인물 화보"
+        },
+        "es": {
+          "title": "Retrato de Estudio Futurista Monocromático de Alto Brillo"
+        },
+        "pt": {
+          "title": "Retrato de Estúdio Futurista Monocromático de Alto Brilho"
+        },
+        "de": {
+          "title": "Monochromes futuristisches Hochglanz-Studioporträt"
+        },
+        "fr": {
+          "title": "Portrait Studio Futuriste Monochrome Haute Brillance"
+        },
+        "ru": {
+          "title": "Монохромный футуристический студийный портрет"
+        },
+        "tr": {
+          "title": "Monokrom Parlak Fütüristik Stüdyo Portresi"
+        }
+      }
+    },
+    {
+      "id": "004-snowy-pine-forest-red-fox-editorial",
+      "title": "Winter Pine Forest Emerald Coat & Red Fox",
+      "category": "Portrait & Editorial",
+      "prompt": "A striking woman with flowing copper-red hair and warm hazel eyes smiling confidently over her shoulder in a sunlit snowy pine forest, wearing a stylish fitted emerald green winter coat with soft faux-fur trim, leather gloves and gold hoop earrings, a fluffy red fox sitting calmly beside her on a snow-dusted trail looking toward the camera, golden afternoon sunlight catching her hair and creating a soft bokeh glow on the snow, classy glamorous winter portrait, cinematic lighting, photorealistic, ultra detailed 8k. No houses or buildings. No text. Vertical 9:16.",
+      "placeholders": [],
+      "author_handle": "@JasonHeatony7",
+      "tweet_url": "https://x.com/JasonHeatony7/status/2131293934580113666",
+      "media_local": "assets/cases/004-snowy-pine-forest-red-fox-editorial.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-midjourney-v9-prompts/cases/004-snowy-pine-forest-red-fox-editorial.webp",
+      "likes": 16,
+      "views": 360,
+      "added_at": "2026-12-12",
+      "model": "Midjourney V9",
+      "i18n": {
+        "zh-CN": {
+          "title": "冬日雪松林祖母绿大衣与赤狐人像大片"
+        },
+        "zh-TW": {
+          "title": "冬日雪松林祖母綠大衣與赤狐人像大片"
+        },
+        "ja": {
+          "title": "雪の松林とエメラルドコート＆赤狐のウィンターエディトリアル"
+        },
+        "ko": {
+          "title": "눈 덮인 소나무 숲 에메랄드 코트와 붉은 여우 화보"
+        },
+        "es": {
+          "title": "Editorial de Invierno en Bosque Nevado con Zorro Rojo"
+        },
+        "pt": {
+          "title": "Editorial de Inverno em Floresta Nevada com Raposa Vermelha"
+        },
+        "de": {
+          "title": "Winter-Editorial im verschneiten Kiefernwald mit Rotfuchs"
+        },
+        "fr": {
+          "title": "Éditorial d'Hiver en Forêt Enneigée avec Renard Roux"
+        },
+        "ru": {
+          "title": "Зимний эдиториал в заснеженном лесу с рыжей лисой"
+        },
+        "tr": {
+          "title": "Karlı Çam Ormanında Zümrüt Palto ve Kızıl Tilki Editoryali"
+        }
+      }
+    },
+    {
+      "id": "034-glitchcore-fragmented-pixels-thinking",
+      "title": "Glitchcore Fragmented Pixels Portrait (--thinking)",
+      "category": "Commercial Photography",
+      "prompt": "Dua Lipa exploding with regression degradation glitch distortion digital decay and broken fragmented pixels, white background --ar 3:4 --raw --stylize 150 --hd --thinking --v 9",
+      "placeholders": [],
+      "author_handle": "@michaelrabone",
+      "tweet_url": "https://x.com/michaelrabone/status/2131358433374790112",
+      "media_local": "assets/cases/034-glitchcore-fragmented-pixels-thinking.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-midjourney-v9-prompts/cases/034-glitchcore-fragmented-pixels-thinking.webp",
+      "likes": 1389,
+      "views": 49776,
+      "added_at": "2026-12-12",
+      "model": "Midjourney V9",
+      "i18n": {
+        "zh-CN": {
+          "title": "故障艺术像素崩解棚拍人像（--thinking）"
+        },
+        "zh-TW": {
+          "title": "故障藝術像素崩解棚拍人像（--thinking）"
+        },
+        "ja": {
+          "title": "グリッチコア・ピクセル崩壊ポートレート（--thinking）"
+        },
+        "ko": {
+          "title": "글리치코어 픽셀 붕괴 포트레이트 (--thinking)"
+        },
+        "es": {
+          "title": "Retrato Glitchcore de Píxeles Fragmentados (--thinking)"
+        },
+        "pt": {
+          "title": "Retrato Glitchcore de Pixels Fragmentados (--thinking)"
+        },
+        "de": {
+          "title": "Glitchcore-Porträt mit fragmentierten Pixeln (--thinking)"
+        },
+        "fr": {
+          "title": "Portrait Glitchcore aux Pixels Fragmentés (--thinking)"
+        },
+        "ru": {
+          "title": "Глитчкор-портрет с распадающимися пикселями (--thinking)"
+        },
+        "tr": {
+          "title": "Glitchcore Parçalanmış Piksel Portresi (--thinking)"
+        }
+      }
+    },
+    {
+      "id": "036-semantic-triangulation-ice-giant",
+      "title": "Semantic Triangulation Outer-System Ice Giant",
+      "category": "Commercial Photography",
+      "prompt": "full-disk outer-system ice giant, smooth methane-blue and deep cobalt atmosphere, broad low-contrast cyan gradients, soft indigo shadow fields, thin high-altitude haze, very subtle wide atmospheric bands with no sharp edges; white drifting methane-ice clouds stretched into elongated cold streaks by high-speed wind shear, faint cold storm smear only; soft global shading with no directional light source, cold-only illumination, clean optics, photoreal atmospheric volume, soft cold gradients; strict cold palette limited to blue, cyan, white and indigo.",
+      "placeholders": [],
+      "author_handle": "@NEXUS_TO_NOVA",
+      "tweet_url": "https://x.com/NEXUS_TO_NOVA/status/2131029386128228520",
+      "media_local": "assets/cases/036-semantic-triangulation-ice-giant.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-midjourney-v9-prompts/cases/036-semantic-triangulation-ice-giant.webp",
+      "likes": 35,
+      "views": 1751,
+      "added_at": "2026-12-12",
+      "model": "Midjourney V9",
+      "i18n": {
+        "zh-CN": {
+          "title": "语义三角定位法：外太阳系冰巨星光学实拍感"
+        },
+        "zh-TW": {
+          "title": "語義三角定位法：外太陽系冰巨星光學實拍感"
+        },
+        "ja": {
+          "title": "セマンティック三角測量による外太陽系氷惑星"
+        },
+        "ko": {
+          "title": "시맨틱 삼각측량 기법: 외태양계 얼음 거대 행성"
+        },
+        "es": {
+          "title": "Gigante de Hielo Exterior por Triangulación Semántica"
+        },
+        "pt": {
+          "title": "Gigante de Gelo Exterior por Triangulação Semântica"
+        },
+        "de": {
+          "title": "Eisriese im äußeren Sonnensystem via semantischer Triangulation"
+        },
+        "fr": {
+          "title": "Géante de Glace par Triangulation Sémantique"
+        },
+        "ru": {
+          "title": "Ледяной гигант методом семантической триангуляции"
+        },
+        "tr": {
+          "title": "Anlamsal Üçgenleme ile Dış Sistem Buz Devi Gezegen"
+        }
+      }
+    },
+    {
+      "id": "037-macro-bw-snail-water-droplets",
+      "title": "Super-Macro B&W Snail & Water Droplets (--thinking)",
+      "category": "Commercial Photography",
+      "prompt": "Super macro close-up black and white photo of a snail with water droplets --ar 3:2 --raw --stylize 250 --hd --thinking --v 9",
+      "placeholders": [],
+      "author_handle": "@michaelrabone",
+      "tweet_url": "https://x.com/michaelrabone/status/2131698083427975645",
+      "media_local": "assets/cases/037-macro-bw-snail-water-droplets.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-midjourney-v9-prompts/cases/037-macro-bw-snail-water-droplets.webp",
+      "likes": 12,
+      "views": 551,
+      "added_at": "2026-12-12",
+      "model": "Midjourney V9",
+      "i18n": {
+        "zh-CN": {
+          "title": "超级微距黑白蜗牛与水珠光影（--thinking）"
+        },
+        "zh-TW": {
+          "title": "超級微距黑白蝸牛與水珠光影（--thinking）"
+        },
+        "ja": {
+          "title": "スーパーマクロ白黒写真：水滴とカタツムリ（--thinking）"
+        },
+        "ko": {
+          "title": "슈퍼 매크로 흑백 사진: 물방울과 달팽이 (--thinking)"
+        },
+        "es": {
+          "title": "Fotografía Supermacro en Blanco y Negro de Caracol con Gotas (--thinking)"
+        },
+        "pt": {
+          "title": "Foto Supermacro em Preto e Branco de Caracol com Gotas (--thinking)"
+        },
+        "de": {
+          "title": "Super-Makro Schwarz-Weiß-Foto einer Schnecke mit Wassertropfen (--thinking)"
+        },
+        "fr": {
+          "title": "Photo Super-Macro Noir et Blanc d'Escargot aux Gouttelettes (--thinking)"
+        },
+        "ru": {
+          "title": "Чёрно-белое супермакро улитки с каплями воды (--thinking)"
+        },
+        "tr": {
+          "title": "Su Damlacıklı Siyah-Beyaz Süper Makro Salyangoz (--thinking)"
+        }
+      }
+    },
+    {
+      "id": "005-floating-couture-tulle-gown",
+      "title": "Floating Cream Tulle & Wine Silk Couture Gown",
+      "category": "Commercial Photography",
+      "prompt": "Ethereal concept art, a floor-length gown floating unsupported in a shaft of cold north-window light, no mannequin and no hanger — the dress holds itself upright, inside it, pale light and drifting mist instead of a body, four sheer cream tulle tiers, the fabric so thin the light passes clean through and the far side glows, opacity deepening from pale cream at the waist to warm ivory at the hem, the gown is cream, but three things are deep wine: the duchess satin bow at the nape, the ribbon binding each tier, and the embroidered butterflies trailing across the tulle, single-strand silk-thread embroidery in wine, plum and antique gold, apple-blossom sprigs with gold bead stamens catching sparks of light, thin veils of fog drifting around the hem, dust motes suspended in the beams, deep slate-blue plaster wall behind, wooden floor falling into shadow, 85mm, f/8, ultra-fine fabric detail, cream and wine against cold blue, quiet and orphic --ar 2:3 --stylize 450",
+      "placeholders": [],
+      "author_handle": "@binyuan_ai",
+      "tweet_url": "https://x.com/binyuan_ai/status/2131180999526740161",
+      "media_local": "assets/cases/005-floating-couture-tulle-gown.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-midjourney-v9-prompts/cases/005-floating-couture-tulle-gown.webp",
+      "likes": 0,
+      "views": 42,
+      "added_at": "2026-12-12",
+      "model": "Midjourney V9",
+      "i18n": {
+        "zh-CN": {
+          "title": "北窗冷光中悬浮的奶油薄纱酒红丝绣高定礼服"
+        },
+        "zh-TW": {
+          "title": "北窗冷光中懸浮的奶油薄紗酒紅絲繡高訂禮服"
+        },
+        "ja": {
+          "title": "北窓の光に浮かぶクリームチュール＆ワイン刺繍クチュールドレス"
+        },
+        "ko": {
+          "title": "차가운 창빛 속 공중에 떠 있는 크림 튤 오트쿠튀르 드레스"
+        },
+        "es": {
+          "title": "Vestido de Alta Costura de Tul Crema Flotante"
+        },
+        "pt": {
+          "title": "Vestido Alta-Costura de Tule Creme Flutuante"
+        },
+        "de": {
+          "title": "Schwebendes Couture-Tüllkleid im kühlen Nordlicht"
+        },
+        "fr": {
+          "title": "Robe Haute Couture en Tulle Crème en Lévitation"
+        },
+        "ru": {
+          "title": "Парящее кутюрное платье из кремового тюля в холодном свете"
+        },
+        "tr": {
+          "title": "Soğuk Pencere Işığında Süzülen Krem Tül Haute Couture Elbise"
+        }
+      }
+    },
+    {
+      "id": "007-1950s-super-panavision-cinema",
+      "title": "1950s Super Panavision 70 Color Film Still",
+      "category": "Cinematic & Sci-Fi",
+      "prompt": "Screengrab from a fictional 1950s film, [Character], [Action], [Camera], [Angle], [Lighting], [Color]. Live-action 1950s color cinema, Super Panavision 70 look, practical sets, fine film grain, subtle halation and natural skin texture. --ar 16:9 --raw",
+      "placeholders": [
+        "Character",
+        "Action",
+        "Camera",
+        "Angle",
+        "Lighting",
+        "Color"
+      ],
+      "author_handle": "@MayorKingAI",
+      "tweet_url": "https://x.com/MayorKingAI/status/2131075710697779275",
+      "media_local": "assets/cases/007-1950s-super-panavision-cinema.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-midjourney-v9-prompts/cases/007-1950s-super-panavision-cinema.webp",
+      "likes": 411,
+      "views": 12463,
+      "added_at": "2026-12-12",
+      "model": "Midjourney V9",
+      "i18n": {
+        "zh-CN": {
+          "title": "1950年代 Super Panavision 70 胶片电影剧照模板"
+        },
+        "zh-TW": {
+          "title": "1950年代 Super Panavision 70 膠片電影劇照範本"
+        },
+        "ja": {
+          "title": "1950年代 Super Panavision 70 カラー映画スチル"
+        },
+        "ko": {
+          "title": "1950년대 슈퍼 파나비전 70 컬러 영화 스틸컷"
+        },
+        "es": {
+          "title": "Fotograma de Cine en Color Super Panavision 70 de los 50"
+        },
+        "pt": {
+          "title": "Cena de Cinema em Cores Super Panavision 70 dos Anos 50"
+        },
+        "de": {
+          "title": "1950er Super-Panavision-70 Farbfilm-Standbild"
+        },
+        "fr": {
+          "title": "Image de Film Couleur Super Panavision 70 des Années 50"
+        },
+        "ru": {
+          "title": "Кадр цветного кино 1950-х Super Panavision 70"
+        },
+        "tr": {
+          "title": "1950'ler Super Panavision 70 Renkli Sinema Karesi"
+        }
+      }
+    },
+    {
+      "id": "008-1980s-scifi-astronaut-saturn-window",
+      "title": "1980s Sci-Fi Astronaut Watching Saturn's Rings",
+      "category": "Cinematic & Sci-Fi",
+      "prompt": "An authentic cinematic film still of a weary female astronaut sitting beside the observation window of an aging spacecraft, silently watching Saturn's rings, condensation on the glass, intimate profile shot, authentic 1980s science fiction cinematography, practical special effects, physical production design, petroleum-blue and burnt-copper tones, deep charcoal shadows, warm ivory highlights, anamorphic Panavision lenses, Kodak 35mm film, organic film grain, subtle halation, realistic imperfect textures, natural acting, understated cinematic lighting --ar 16:9 --hd",
+      "placeholders": [],
+      "author_handle": "@92digitalartArt",
+      "tweet_url": "https://x.com/92digitalartArt/status/2130997162821513661",
+      "media_local": "assets/cases/008-1980s-scifi-astronaut-saturn-window.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-midjourney-v9-prompts/cases/008-1980s-scifi-astronaut-saturn-window.webp",
+      "likes": 51,
+      "views": 1245,
+      "added_at": "2026-12-12",
+      "model": "Midjourney V9",
+      "i18n": {
+        "zh-CN": {
+          "title": "1980年代科幻电影剧照：凝望土星环的宇航员"
+        },
+        "zh-TW": {
+          "title": "1980年代科幻電影劇照：凝望土星環的太空人"
+        },
+        "ja": {
+          "title": "1980年代SF映画スチル：土星の環を見つめる宇宙飛行士"
+        },
+        "ko": {
+          "title": "1980년대 SF 영화 스틸: 토성 고리를 바라보는 우주비행사"
+        },
+        "es": {
+          "title": "Escena Sci-Fi de los 80: Astronauta Observando los Anillos de Saturno"
+        },
+        "pt": {
+          "title": "Cena Sci-Fi dos Anos 80: Astronauta Observando os Anéis de Saturno"
+        },
+        "de": {
+          "title": "1980er Sci-Fi-Filmstill: Astronautin vor den Ringen des Saturn"
+        },
+        "fr": {
+          "title": "Plan Sci-Fi Années 80 : Astronaute Contemplant les Anneaux de Saturne"
+        },
+        "ru": {
+          "title": "Кадр фантастики 1980-х: астронавт у иллюминатора напротив колец Сатурна"
+        },
+        "tr": {
+          "title": "1980'ler Bilim Kurgu Karesi: Satürn Halkalarını İzleyen Astronot"
+        }
+      }
+    },
+    {
+      "id": "009-tokyo-neon-rain-night-street",
+      "title": "Cinematic Tokyo Neon Night Street Reflections",
+      "category": "Cinematic & Sci-Fi",
+      "prompt": "Cinematic night street in Tokyo, neon light from signs on buildings, reflection off window --chaos 15 --ar 16:9 --raw --profile e6p12fm --stylize 200 --hd --v 9",
+      "placeholders": [],
+      "author_handle": "@jamesyeung18",
+      "tweet_url": "https://x.com/jamesyeung18/status/2131717382729277779",
+      "media_local": "assets/cases/009-tokyo-neon-rain-night-street.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-midjourney-v9-prompts/cases/009-tokyo-neon-rain-night-street.webp",
+      "likes": 30,
+      "views": 769,
+      "added_at": "2026-12-12",
+      "model": "Midjourney V9",
+      "i18n": {
+        "zh-CN": {
+          "title": "电影感东京雨夜霓虹街景与橱窗倒影"
+        },
+        "zh-TW": {
+          "title": "電影感東京雨夜霓虹街景與櫥窗倒影"
+        },
+        "ja": {
+          "title": "シネマティックな東京のネオン夜景と窓の反射"
+        },
+        "ko": {
+          "title": "시네마틱 도쿄 네온 밤거리와 창문 반사"
+        },
+        "es": {
+          "title": "Calle Nocturna Cinematográfica de Tokio con Reflejos de Neón"
+        },
+        "pt": {
+          "title": "Rua Noturna Cinematográfica de Tóquio com Reflexos de Neon"
+        },
+        "de": {
+          "title": "Filmische Nachtstraße in Tokio mit Neonreflexionen"
+        },
+        "fr": {
+          "title": "Rue Nocturne Cinématographique de Tokyo aux Reflets Néon"
+        },
+        "ru": {
+          "title": "Кинематографичная ночная улица Токио с неоновыми отражениями"
+        },
+        "tr": {
+          "title": "Sinematik Tokyo Neon Gece Sokağı ve Cam Yansımaları"
+        }
+      }
+    },
+    {
+      "id": "010-1990s-scifi-alien-planet-arrival",
+      "title": "1990s Sci-Fi Desolate Alien Planet Arrival",
+      "category": "Cinematic & Sci-Fi",
+      "prompt": "An authentic cinematic film still of a 32-year-old female astronaut with short dark brown hair, pale olive skin and a small scar above her left eyebrow, wearing a weathered ivory spacesuit with dark teal panels, stepping down the metal ramp of her spacecraft onto a desolate alien planet, enormous unidentified structures emerging from the distant fog, ground-level full-body wide shot, authentic 1990s science fiction cinema, practical special effects, physical production design, desaturated petroleum-blue and muted-bronze tones, deep charcoal shadows, lunar-silver highlights, Panavision anamorphic lenses, Kodak 35mm film, organic film grain, subtle optical halation, realistic imperfect textures, natural acting, understated cinematic lighting, ultra-photorealistic --ar 16:9 --hd",
+      "placeholders": [],
+      "author_handle": "@92digitalartArt",
+      "tweet_url": "https://x.com/92digitalartArt/status/2131039962116112598",
+      "media_local": "assets/cases/010-1990s-scifi-alien-planet-arrival.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-midjourney-v9-prompts/cases/010-1990s-scifi-alien-planet-arrival.webp",
+      "likes": 17,
+      "views": 452,
+      "added_at": "2026-12-12",
+      "model": "Midjourney V9",
+      "i18n": {
+        "zh-CN": {
+          "title": "1990年代科幻电影剧照：降临荒芜异星巨构"
+        },
+        "zh-TW": {
+          "title": "1990年代科幻電影劇照：降臨荒蕪異星巨構"
+        },
+        "ja": {
+          "title": "1990年代SF映画スチル：未知の惑星への着陸"
+        },
+        "ko": {
+          "title": "1990년대 SF 영화 스틸: 황량한 외계 행성 도착"
+        },
+        "es": {
+          "title": "Cine Sci-Fi de los 90: Llegada a un Planeta Alienígena Desolado"
+        },
+        "pt": {
+          "title": "Cinema Sci-Fi dos Anos 90: Chegada a um Planeta Alienígena"
+        },
+        "de": {
+          "title": "1990er Sci-Fi-Filmstill: Ankunft auf einem fremden Planeten"
+        },
+        "fr": {
+          "title": "Cinéma Sci-Fi Années 90 : Arrivée sur une Planète Extraterrestre"
+        },
+        "ru": {
+          "title": "Кадр фантастики 1990-х: высадка на пустынной чужой планете"
+        },
+        "tr": {
+          "title": "1990'lar Bilim Kurgu Karesi: Issız Uzaylı Gezegenine İniş"
+        }
+      }
+    },
+    {
+      "id": "011-1970s-modular-spaceship-interior",
+      "title": "1970s Retro Modular Spaceship Control Deck",
+      "category": "Cinematic & Sci-Fi",
+      "prompt": "cramped modular spaceship interior, bolted panel walls, moulded white fibreglass shells, grid signage and stencilled labels, a worker mid-task at a control console, warm practical work light, worn surfaces, 1970s sci-fi film still --ar 16:9 --sref 1999499033 --sw 150 --v 9 --raw",
+      "placeholders": [],
+      "author_handle": "@D_the_Designer",
+      "tweet_url": "https://x.com/D_the_Designer/status/2130813493347856838",
+      "media_local": "assets/cases/011-1970s-modular-spaceship-interior.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-midjourney-v9-prompts/cases/011-1970s-modular-spaceship-interior.webp",
+      "likes": 13,
+      "views": 460,
+      "added_at": "2026-12-12",
+      "model": "Midjourney V9",
+      "i18n": {
+        "zh-CN": {
+          "title": "1970年代复古模块化飞船控制舱室内景"
+        },
+        "zh-TW": {
+          "title": "1970年代復古模組化飛船控制艙室內景"
+        },
+        "ja": {
+          "title": "1970年代レトロ・モジュラー宇宙船コントロール室"
+        },
+        "ko": {
+          "title": "1970년대 레트로 모듈형 우주선 제어실 내부"
+        },
+        "es": {
+          "title": "Interior de Nave Espacial Modular Retro de los 70"
+        },
+        "pt": {
+          "title": "Interior de Nave Espacial Modular Retrô dos Anos 70"
+        },
+        "de": {
+          "title": "1970er Retro-Raumschiff-Kontrollraum im Modulstil"
+        },
+        "fr": {
+          "title": "Intérieur de Vaisseau Spatial Modulaire Rétro Années 70"
+        },
+        "ru": {
+          "title": "Интерьер модульного космического корабля в стиле 1970-х"
+        },
+        "tr": {
+          "title": "1970'ler Retro Modüler Uzay Gemisi Kontrol Odası"
+        }
+      }
+    },
+    {
+      "id": "012-song-dynasty-qingming-festival",
+      "title": "Song Dynasty Rainbow Bridge Historical Epic",
+      "category": "Cinematic & Sci-Fi",
+      "prompt": "Along the River During the Qingming Festival, wooden rainbow bridge crowded with Song dynasty people, a cargo boat struggling to pass underneath, bustling market stalls, spring daylight, ultra detailed historical reconstruction --ar 16:9 --stylize 160 --v 9 --thinking",
+      "placeholders": [],
+      "author_handle": "@Moneychin1990",
+      "tweet_url": "https://x.com/Moneychin1990/status/2130802744911139126",
+      "media_local": "assets/cases/012-song-dynasty-qingming-festival.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-midjourney-v9-prompts/cases/012-song-dynasty-qingming-festival.webp",
+      "likes": 9,
+      "views": 390,
+      "added_at": "2026-12-12",
+      "model": "Midjourney V9",
+      "i18n": {
+        "zh-CN": {
+          "title": "《清明上河图》宋代虹桥市井历史实景重建"
+        },
+        "zh-TW": {
+          "title": "《清明上河圖》宋代虹橋市井歷史實景重建"
+        },
+        "ja": {
+          "title": "宋代『清明上河図』虹橋と賑わう市場の歴史再現"
+        },
+        "ko": {
+          "title": "송나라 청명상하도 무지개다리 역사적 실사 복원"
+        },
+        "es": {
+          "title": "Reconstrucción Histórica del Puente Arcoíris de la Dinastía Song"
+        },
+        "pt": {
+          "title": "Reconstrução Histórica da Ponte Arco-Íris da Dinastia Song"
+        },
+        "de": {
+          "title": "Historische Rekonstruktion der Song-Dynastie Regenbogenbrücke"
+        },
+        "fr": {
+          "title": "Reconstitution Historique du Pont Arc-en-Ciel de la Dynastie Song"
+        },
+        "ru": {
+          "title": "Историческая реконструкция Радужного моста эпохи Сун"
+        },
+        "tr": {
+          "title": "Song Hanedanı Gökkuşağı Köprüsü Tarihi Canlandırması"
+        }
+      }
+    },
+    {
+      "id": "038-fractal-infinity-mirror-black-hole",
+      "title": "Fractal Infinity Mirror Black Hole (--sref Mix)",
+      "category": "Cinematic & Sci-Fi",
+      "prompt": "a black hole reflected within a Fractal Infinity Mirror, creating endlessly repeating patterns and dimensions. Use shimmering black and white to produce a mesmerizing visual effect. --chaos 5 --ar 16:9 --raw --sref 2360416530::0.7 1005041335 2570294554::0.7 4083768204 --profile 8izhrk9 --sw 50 --v 9",
+      "placeholders": [],
+      "author_handle": "@mberndtgen",
+      "tweet_url": "https://x.com/mberndtgen/status/2131388288355152115",
+      "media_local": "assets/cases/038-fractal-infinity-mirror-black-hole.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-midjourney-v9-prompts/cases/038-fractal-infinity-mirror-black-hole.webp",
+      "likes": 7,
+      "views": 85,
+      "added_at": "2026-12-12",
+      "model": "Midjourney V9",
+      "i18n": {
+        "zh-CN": {
+          "title": "分形无限镜黑洞多维反射（--sref 混合配方）"
+        },
+        "zh-TW": {
+          "title": "分形無限鏡黑洞多維反射（--sref 混合配方）"
+        },
+        "ja": {
+          "title": "フラクタル無限鏡に映るブラックホール（--sref配合）"
+        },
+        "ko": {
+          "title": "프랙탈 무한 거울 속 블랙홀 다차원 반사 (--sref 레시피)"
+        },
+        "es": {
+          "title": "Agujero Negro en Espejo Infinito Fractal (Receta --sref)"
+        },
+        "pt": {
+          "title": "Buraco Negro em Espelho Infinito Fractal (Receita --sref)"
+        },
+        "de": {
+          "title": "Schwarzes Loch im fraktalen Unendlichkeitsspiegel (--sref-Mix)"
+        },
+        "fr": {
+          "title": "Trou Noir dans un Miroir Infini Fractal (Recette --sref)"
+        },
+        "ru": {
+          "title": "Чёрная дыра во фрактальном зеркале бесконечности (--sref)"
+        },
+        "tr": {
+          "title": "Fraktal Sonsuzluk Aynasında Kara Delik (--sref Tarifi)"
+        }
+      }
+    },
+    {
+      "id": "014-black-hole-astrophysics-notebook",
+      "title": "Astrophysics Black Hole Illustrated Field Journal",
+      "category": "Poster & Typography",
+      "prompt": "a magnificent theoretical physicist's artistic research notebook page investigating black holes, breathtaking central watercolor illustration of a gravitational singularity surrounded by a luminous distorted accretion disk, elegant spacetime curvature diagrams, handwritten mathematical equations, delicate orbital trajectories, gravitational lensing sketches, miniature thought experiments, expressive ink and graphite linework, deep indigo, black, amber and violet pigments, textured ivory paper, sophisticated fusion of astrophysics and fine art --ar 3:4 --v 9",
+      "placeholders": [],
+      "author_handle": "@Artedeingenio",
+      "tweet_url": "https://x.com/Artedeingenio/status/2131329187881349439",
+      "media_local": "assets/cases/014-black-hole-astrophysics-notebook.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-midjourney-v9-prompts/cases/014-black-hole-astrophysics-notebook.webp",
+      "likes": 49,
+      "views": 2212,
+      "added_at": "2026-12-12",
+      "model": "Midjourney V9",
+      "i18n": {
+        "zh-CN": {
+          "title": "天体物理学家黑洞手绘科研笔记页"
+        },
+        "zh-TW": {
+          "title": "天體物理學家黑洞手繪科研筆記頁"
+        },
+        "ja": {
+          "title": "理論物理学者のブラックホール研究ノートイラスト"
+        },
+        "ko": {
+          "title": "천체물리학자의 블랙홀 일러스트 연구 노트 페이지"
+        },
+        "es": {
+          "title": "Cuaderno de Investigación Ilustrado de Astrofísica sobre Agujeros Negros"
+        },
+        "pt": {
+          "title": "Caderno de Pesquisa Ilustrado de Astrofísica sobre Buracos Negros"
+        },
+        "de": {
+          "title": "Illustriertes Astrophysik-Forschungsnotizbuch über Schwarze Löcher"
+        },
+        "fr": {
+          "title": "Carnet de Recherche Illustré d'Astrophysique sur les Trous Noirs"
+        },
+        "ru": {
+          "title": "Иллюстрированный научный дневник астрофизика о чёрных дырах"
+        },
+        "tr": {
+          "title": "Astrofizik Kara Delik İllüstrasyonlu Araştırma Defteri"
+        }
+      }
+    },
+    {
+      "id": "015-mars-terraforming-field-notebook",
+      "title": "Mars Terraforming Planetary Science Notebook",
+      "category": "Poster & Typography",
+      "prompt": "an exquisitely illustrated planetary scientist's field notebook page documenting the terraforming of Mars, magnificent central watercolor illustration of a futuristic greenhouse ecosystem inside a transparent dome, cross-sectional architectural diagrams, experimental botanical specimens, atmospheric processing systems, miniature Martian landscapes, handwritten research observations, chemical formulas and technical measurements, rich terracotta, turquoise and botanical green pigments, delicate ink and graphite drawings, textured ivory paper, sophisticated speculative science illustration --ar 3:4 --v 9",
+      "placeholders": [],
+      "author_handle": "@Artedeingenio",
+      "tweet_url": "https://x.com/Artedeingenio/status/2131329187881349439",
+      "media_local": "assets/cases/015-mars-terraforming-field-notebook.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-midjourney-v9-prompts/cases/015-mars-terraforming-field-notebook.webp",
+      "likes": 49,
+      "views": 2212,
+      "added_at": "2026-12-12",
+      "model": "Midjourney V9",
+      "i18n": {
+        "zh-CN": {
+          "title": "火星地球化改造行星科学插画手账"
+        },
+        "zh-TW": {
+          "title": "火星地球化改造行星科學插畫手帳"
+        },
+        "ja": {
+          "title": "火星テラフォーミング惑星科学フィールドノート"
+        },
+        "ko": {
+          "title": "화성 테라포밍 행성과학 일러스트 필드 저널"
+        },
+        "es": {
+          "title": "Diario de Campo Científico Ilustrado de Terraformación de Marte"
+        },
+        "pt": {
+          "title": "Diário de Campo Científico Ilustrado de Terraformação de Marte"
+        },
+        "de": {
+          "title": "Illustriertes Feldbuch zur Terraforming-Forschung auf dem Mars"
+        },
+        "fr": {
+          "title": "Carnet de Terrain Scientifique Illustré sur la Terraformation de Mars"
+        },
+        "ru": {
+          "title": "Иллюстрированный полевой журнал терраформирования Марса"
+        },
+        "tr": {
+          "title": "Mars Terraformasyonu Gezegen Bilimi Saha Defteri"
+        }
+      }
+    },
+    {
+      "id": "013-1903-wright-brothers-workbench-newspaper",
+      "title": "1903 Inventor Workbench & Full Newspaper Copy",
+      "category": "Poster & Typography",
+      "prompt": "A cluttered inventor's workbench in a wooden bicycle workshop in Dayton, Ohio, December 1903, lit by a single oil lamp and pale winter light from a frosted window. In the center, a large hand-drawn technical diagram of a biplane glider on yellowed paper, with labeled arrows reading \"WING WARPING\", \"ELEVATOR\" and \"PROPELLER 8 FT\", measurements in neat ink handwriting and a small cross-section of a wing. Next to it, a folded newspaper whose front page headline reads \"THE SKY WAS ONLY THE START\", followed by a fully readable paragraph: \"Two brothers from Ohio claim a powered machine carried a man through the air for twelve seconds over the sands of Kitty Hawk. Few believe it. They say this is only the beginning.\" Scattered around: brass calipers, tiny screws, a spool of piano wire, wood shavings curling on the boards, a coffee cup leaving a ring stain on the diagram, a pair of round spectacles reflecting the lamp flame, and a small wooden propeller model with visible wood grain. Dust floating in the light beam, cracks in the varnish, fingerprints in the grease. Photorealistic, shot on a 50mm lens at f/2.8, shallow depth of field, warm amber and cold blue color contrast, museum-quality detail",
+      "placeholders": [],
+      "author_handle": "@dvorahfr",
+      "tweet_url": "https://x.com/dvorahfr/status/2130950427868844317",
+      "media_local": "assets/cases/013-1903-wright-brothers-workbench-newspaper.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-midjourney-v9-prompts/cases/013-1903-wright-brothers-workbench-newspaper.webp",
+      "likes": 48,
+      "views": 3528,
+      "added_at": "2026-12-12",
+      "model": "Midjourney V9",
+      "i18n": {
+        "zh-CN": {
+          "title": "1903年发明家工作台与完整可读报纸段落排版"
+        },
+        "zh-TW": {
+          "title": "1903年發明家工作台與完整可讀報紙段落排版"
+        },
+        "ja": {
+          "title": "1903年発明家の作業台と読める新聞記事・設計図"
+        },
+        "ko": {
+          "title": "1903년 발명가의 작업대와 가독성 높은 신문 본문 타이포그래피"
+        },
+        "es": {
+          "title": "Mesa de Inventor de 1903 con Periódico Legible y Diagrama"
+        },
+        "pt": {
+          "title": "Bancada de Inventor de 1903 com Jornal Legível e Diagrama"
+        },
+        "de": {
+          "title": "Erfinder-Werkbank von 1903 mit lesbarem Zeitungsartikel"
+        },
+        "fr": {
+          "title": "Établi d'Inventeur 1903 avec Journal Lisible et Schéma Technique"
+        },
+        "ru": {
+          "title": "Верстак изобретателя 1903 года с читаемым газетным текстом"
+        },
+        "tr": {
+          "title": "1903 Mucit Tezgahı ve Okunabilir Gazete Paragrafı"
+        }
+      }
+    },
+    {
+      "id": "016-phoenix-rising-typographic-poster",
+      "title": "Phoenix Rising Black-on-White Typographic Poster",
+      "category": "Poster & Typography",
+      "prompt": "Black-on-white typographic illustration, plain white background. The phrase \"BURNING WAS NEVER MY END IT WAS MY METHOD\" forms a rising phoenix with spread wings, the upswept wings built from bold flame-like stretched letters curving upward, the tail of trailing words streaming below, the crested head made of sharp ascending type, a few thin fire lines licking off the wing tips. Dramatic, epic, high contrast. --ar 16:9 --profile ez4s3cn --stylize 0 --hd --v 9",
+      "placeholders": [],
+      "author_handle": "@umesh_ai",
+      "tweet_url": "https://x.com/umesh_ai/status/2130874051778502736",
+      "media_local": "assets/cases/016-phoenix-rising-typographic-poster.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-midjourney-v9-prompts/cases/016-phoenix-rising-typographic-poster.webp",
+      "likes": 15,
+      "views": 1440,
+      "added_at": "2026-12-12",
+      "model": "Midjourney V9",
+      "i18n": {
+        "zh-CN": {
+          "title": "黑白高对比度「浴火凤凰」文字图形海报"
+        },
+        "zh-TW": {
+          "title": "黑白高對比度「浴火鳳凰」文字圖形海報"
+        },
+        "ja": {
+          "title": "白黒ハイコントラストの鳳凰タイポグラフィポスター"
+        },
+        "ko": {
+          "title": "흑백 고대비 불사조 타이포그래피 포스터"
+        },
+        "es": {
+          "title": "Póster Tipográfico en Blanco y Negro del Fénix Renaciendo"
+        },
+        "pt": {
+          "title": "Pôster Tipográfico Preto e Branco da Fênix Renascendo"
+        },
+        "de": {
+          "title": "Schwarz-Weiß-Typografieposter: Aufsteigender Phönix"
+        },
+        "fr": {
+          "title": "Affiche Typographique Noir et Blanc du Phénix Renaissant"
+        },
+        "ru": {
+          "title": "Чёрно-белый типографический постер «Восстающий Феникс»"
+        },
+        "tr": {
+          "title": "Siyah-Beyaz Yükselen Anka Kuşu Tipografik Poster"
+        }
+      }
+    },
+    {
+      "id": "017-worlds-best-reaper-office-mug",
+      "title": "Office Break Room \"World's Best Reaper\" Photo",
+      "category": "Poster & Typography",
+      "prompt": "HD photo, fluorescent-lit office break room, Death taking a coffee break while reading a folded newspaper, keeping the newspaper in the right hand and a mug of coffee in the left hand, ceramic mug labeled \"World's Best Reaper\", coworkers microwaving lunch beside him without concern, Leica SL3, 50mm APO lens, Kodak Portra 800, dry humor, documentary realism --ar 17:22 --raw --stylize 250 --hd --thinking --v 9",
+      "placeholders": [],
+      "author_handle": "@youseememiami",
+      "tweet_url": "https://x.com/youseememiami/status/2131376583998927210",
+      "media_local": "assets/cases/017-worlds-best-reaper-office-mug.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-midjourney-v9-prompts/cases/017-worlds-best-reaper-office-mug.webp",
+      "likes": 7,
+      "views": 584,
+      "added_at": "2026-12-12",
+      "model": "Midjourney V9",
+      "i18n": {
+        "zh-CN": {
+          "title": "死神茶水间摸鱼与「World's Best Reaper」马克杯纪实摄影"
+        },
+        "zh-TW": {
+          "title": "死神茶水間摸魚與「World's Best Reaper」馬克杯紀實攝影"
+        },
+        "ja": {
+          "title": "休憩室の死神と「World's Best Reaper」マグカップのドキュメンタリー写真"
+        },
+        "ko": {
+          "title": "사무실 휴게실 사신과 'World's Best Reaper' 머그컵 다큐 사진"
+        },
+        "es": {
+          "title": "Foto Documental de la Muerte en Pausa con Taza Tipográfica"
+        },
+        "pt": {
+          "title": "Foto Documental da Morte no Intervalo com Caneca Tipográfica"
+        },
+        "de": {
+          "title": "Dokumentarfoto im Pausenraum mit bedruckter Kaffeetasse"
+        },
+        "fr": {
+          "title": "Photo Documentaire en Salle de Pause avec Mug Typographique"
+        },
+        "ru": {
+          "title": "Документальное фото в офисной кухне с надписью на кружке"
+        },
+        "tr": {
+          "title": "Ofis Mola Odasında Yazılı Kupalı Belgesel Fotoğraf"
+        }
+      }
+    },
+    {
+      "id": "018-alien-battlefield-marshal-concept",
+      "title": "Alien Battlefield Marshal Full-Body Concept",
+      "category": "Character & Concept Design",
+      "prompt": "An alien battlefield marshal with a transparent cylindrical throat containing rapidly rotating vocal membranes, producing visible pressure ripples in dusty air. Four narrow eyes sit vertically along a reinforced facial ridge. Heavy charcoal skin contrasts with a delicate glasslike neck. One hand calmly rests on a sonic artillery staff. Ruined command platform, harsh sunlight, sharp environmental detail, authoritative full-body portrait.",
+      "placeholders": [],
+      "author_handle": "@Alin_Reaper05",
+      "tweet_url": "https://x.com/Alin_Reaper05/status/2131007674997207203",
+      "media_local": "assets/cases/018-alien-battlefield-marshal-concept.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-midjourney-v9-prompts/cases/018-alien-battlefield-marshal-concept.webp",
+      "likes": 204,
+      "views": 6085,
+      "added_at": "2026-12-12",
+      "model": "Midjourney V9",
+      "i18n": {
+        "zh-CN": {
+          "title": "外星战场元帅全身概念角色设计"
+        },
+        "zh-TW": {
+          "title": "外星戰場元帥全身概念角色設計"
+        },
+        "ja": {
+          "title": "異星戦場元帥の全身コンセプトキャラクターデザイン"
+        },
+        "ko": {
+          "title": "외계 전장 원수 전신 콘셉트 캐릭터 디자인"
+        },
+        "es": {
+          "title": "Arte Conceptual de Cuerpo Completo: Mariscal Alienígena"
+        },
+        "pt": {
+          "title": "Concept Art de Corpo Inteiro: Marechal Alienígena"
+        },
+        "de": {
+          "title": "Ganzkörper-Konzeptkunst: Außerirdischer Feldmarschall"
+        },
+        "fr": {
+          "title": "Concept Art en Pied : Maréchal Extraterrestre"
+        },
+        "ru": {
+          "title": "Концепт-арт в полный рост: инопланетный маршал"
+        },
+        "tr": {
+          "title": "Tam Boy Konsept Tasarım: Uzaylı Savaş Mareşali"
+        }
+      }
+    },
+    {
+      "id": "019-manga-character-sheet-sketch",
+      "title": "Multi-Angle Manga Character Sheet Sketch",
+      "category": "Character & Concept Design",
+      "prompt": "Character sheet sketch of a [subject], featuring multiple angles and expressive facial variations, drawn in pencil and ballpoint pen on a clean white background. Soft pastel color palette, sharp linework, high contrast, hand-drawn manga style.",
+      "placeholders": [
+        "subject"
+      ],
+      "author_handle": "@azed_ai",
+      "tweet_url": "https://x.com/azed_ai/status/2131344046346158299",
+      "media_local": "assets/cases/019-manga-character-sheet-sketch.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-midjourney-v9-prompts/cases/019-manga-character-sheet-sketch.webp",
+      "likes": 93,
+      "views": 5511,
+      "added_at": "2026-12-12",
+      "model": "Midjourney V9",
+      "i18n": {
+        "zh-CN": {
+          "title": "铅笔与圆珠笔手绘多角度漫画角色设定表"
+        },
+        "zh-TW": {
+          "title": "鉛筆與原子筆手繪多角度漫畫角色設定表"
+        },
+        "ja": {
+          "title": "鉛筆＆ボールペン手描き多角度マンガキャラクターシート"
+        },
+        "ko": {
+          "title": "연필 & 볼펜 손그림 다각도 만화 캐릭터 시트"
+        },
+        "es": {
+          "title": "Hoja de Personaje Manga Multivista a Lápiz y Bolígrafo"
+        },
+        "pt": {
+          "title": "Folha de Personagem Mangá em Múltiplos Ângulos a Lápis"
+        },
+        "de": {
+          "title": "Mehrwinkel-Manga-Charakterbogen in Bleistift & Kugelschreiber"
+        },
+        "fr": {
+          "title": "Planche de Personnage Manga Multi-angles au Crayon et Stylo"
+        },
+        "ru": {
+          "title": "Чаршит манга-персонажа с разных ракурсов карандашом и ручкой"
+        },
+        "tr": {
+          "title": "Kurşun ve Tükenmez Kalem Çok Açılı Manga Karakter Sayfası"
+        }
+      }
+    },
+    {
+      "id": "020-giant-mechs-ancient-ruins-ue5",
+      "title": "Giant Mechs Approaching Ancient Forest Ruins",
+      "category": "Character & Concept Design",
+      "prompt": "A group of giant mechs, their metallic bodies covered in intricate designs and glowing blue lights, walk through the lush green grass near towering mountains, their massive feet causing ripples on the ground, as they approach an ancient ruin surrounded by dense forests, in the style of Unreal Engine 5.",
+      "placeholders": [],
+      "author_handle": "@Alin_Reaper05",
+      "tweet_url": "https://x.com/Alin_Reaper05/status/2130916631790465429",
+      "media_local": "assets/cases/020-giant-mechs-ancient-ruins-ue5.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-midjourney-v9-prompts/cases/020-giant-mechs-ancient-ruins-ue5.webp",
+      "likes": 54,
+      "views": 1110,
+      "added_at": "2026-12-12",
+      "model": "Midjourney V9",
+      "i18n": {
+        "zh-CN": {
+          "title": "虚幻引擎 5 风格巨型机甲步入远古森林遗迹"
+        },
+        "zh-TW": {
+          "title": "虛幻引擎 5 風格巨型機甲步入遠古森林遺跡"
+        },
+        "ja": {
+          "title": "UE5スタイル：古代森林遺跡へ向かう巨大メカ群"
+        },
+        "ko": {
+          "title": "언리얼 엔진 5 스타일: 고대 숲 유적으로 행진하는 거대 메카"
+        },
+        "es": {
+          "title": "Mechas Gigantes Acercándose a Ruinas Antiguas Estilo UE5"
+        },
+        "pt": {
+          "title": "Mechas Gigantes Aproximando-se de Ruínas Antigas Estilo UE5"
+        },
+        "de": {
+          "title": "Gigantische Mechs vor antiken Waldruinen im UE5-Stil"
+        },
+        "fr": {
+          "title": "Mechas Géants Approchant des Ruines Antiques Style UE5"
+        },
+        "ru": {
+          "title": "Гигантские мехи у древних лесных руин в стиле Unreal Engine 5"
+        },
+        "tr": {
+          "title": "Antik Orman Harabelerine Yürüyen Dev Mekalar (UE5 Tarzı)"
+        }
+      }
+    },
+    {
+      "id": "021-ceremonial-gold-mask-headdress",
+      "title": "Ceremonial Gold Mask & Feathered Headdress",
+      "category": "Character & Concept Design",
+      "prompt": "a side profile portrait of a person wearing a detailed, monstrous mask and an elaborate headdress against a plain, light blue background. the mask features a metallic gold and black lower half with a prominent mouth full of long, pointed, golden teeth. the upper half is blue and silver, with two dark, oval eye cutouts. the headdress is composed of golden straw like spikes extending outwards, topped with a voluminous, fluffy pink feather or wool element that stands tall. the person wears a dark high collared garment with red and gold text patterns. the lighting is soft and even, highlighting the textures of the mask and headdress. --chaos 17 --ar 9:16 --raw --profile rfrdv3o --stylize 1000 --hd --v 9",
+      "placeholders": [],
+      "author_handle": "@bri_guy_ai",
+      "tweet_url": "https://x.com/bri_guy_ai/status/2131045260348293492",
+      "media_local": "assets/cases/021-ceremonial-gold-mask-headdress.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-midjourney-v9-prompts/cases/021-ceremonial-gold-mask-headdress.webp",
+      "likes": 48,
+      "views": 1613,
+      "added_at": "2026-12-12",
+      "model": "Midjourney V9",
+      "i18n": {
+        "zh-CN": {
+          "title": "金属暗金仪式面具与羽毛头饰侧面人像"
+        },
+        "zh-TW": {
+          "title": "金屬暗金儀式面具與羽毛頭飾側面人像"
+        },
+        "ja": {
+          "title": "黄金の儀式仮面と羽根飾りの横顔ポートレート"
+        },
+        "ko": {
+          "title": "황금 의식 가면과 깃털 머리장식 측면 인물 콘셉트"
+        },
+        "es": {
+          "title": "Retrato de Perfil con Máscara Dorada Ceremonial y Tocado"
+        },
+        "pt": {
+          "title": "Retrato de Perfil com Máscara Dourada Cerimonial e Adorno"
+        },
+        "de": {
+          "title": "Seitenprofil mit zeremonieller Goldmaske und Kopfschmuck"
+        },
+        "fr": {
+          "title": "Portrait de Profil avec Masque Doré Cérémoniel et Coiffe"
+        },
+        "ru": {
+          "title": "Профильный портрет в ритуальной золотой маске и головном уборе"
+        },
+        "tr": {
+          "title": "Törensel Altın Maske ve Tüylü Başlık Profil Portresi"
+        }
+      }
+    },
+    {
+      "id": "022-exoplanet-crosshatch-explorer",
+      "title": "Crosshatched Sci-Fi Exoplanet Explorer",
+      "category": "Character & Concept Design",
+      "prompt": "detailed illustration, fine lines and crosshatching, bizarre sci-fi rugged exoplanet otherworldly landscape, back view of explorer in spacesuit in foreground, nebulae sky --chaos 5 --ar 4:3 --v 9",
+      "placeholders": [],
+      "author_handle": "@canyonmoongal",
+      "tweet_url": "https://x.com/canyonmoongal/status/2130807803644379478",
+      "media_local": "assets/cases/022-exoplanet-crosshatch-explorer.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-midjourney-v9-prompts/cases/022-exoplanet-crosshatch-explorer.webp",
+      "likes": 11,
+      "views": 252,
+      "added_at": "2026-12-12",
+      "model": "Midjourney V9",
+      "i18n": {
+        "zh-CN": {
+          "title": "精细排线钢笔画：异星崎岖地貌宇航探险者"
+        },
+        "zh-TW": {
+          "title": "精細排線鋼筆畫：異星崎嶇地貌太空探險者"
+        },
+        "ja": {
+          "title": "緻密なクロスハッチング線画：未知の惑星の探検家"
+        },
+        "ko": {
+          "title": "정밀 크로스해칭 펜화: 외계 행성 우주 탐험가"
+        },
+        "es": {
+          "title": "Ilustración con Tramado Fino: Explorador en Exoplaneta"
+        },
+        "pt": {
+          "title": "Ilustração em Hachura Fina: Explorador em Exoplaneta"
+        },
+        "de": {
+          "title": "Kreuzschraffur-Illustration: Entdecker auf einem Exoplaneten"
+        },
+        "fr": {
+          "title": "Illustration aux Hachures Fines : Explorateur sur un Exoplanète"
+        },
+        "ru": {
+          "title": "Детальная штриховая иллюстрация: исследователь экзопланеты"
+        },
+        "tr": {
+          "title": "İnce Tarama Çizim: Ötegezegen Uzay Kaşifi"
+        }
+      }
+    },
+    {
+      "id": "023-italian-coastal-village-sketch",
+      "title": "Italian Coastal Village Watercolor Urban Sketch",
+      "category": "Architecture & Interior",
+      "prompt": "a charming Italian coastal village overlooking the Mediterranean, colorful weathered houses, narrow cobblestone streets, striped awnings, flower pots and a little Vespa, spontaneous travel sketchbook illustration, expressive black ink lines, loose watercolor washes, imperfect perspective, unfinished edges, delicate pencil annotations, warm textured ivory paper, authentic on-location urban sketching, Mediterranean summer atmosphere --ar 1:1 --v 9",
+      "placeholders": [],
+      "author_handle": "@Artedeingenio",
+      "tweet_url": "https://x.com/Artedeingenio/status/2130987337517785589",
+      "media_local": "assets/cases/023-italian-coastal-village-sketch.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-midjourney-v9-prompts/cases/023-italian-coastal-village-sketch.webp",
+      "likes": 303,
+      "views": 14283,
+      "added_at": "2026-12-12",
+      "model": "Midjourney V9",
+      "i18n": {
+        "zh-CN": {
+          "title": "地中海意大利海滨小镇钢笔水彩城市速写"
+        },
+        "zh-TW": {
+          "title": "地中海義大利海濱小鎮鋼筆水彩城市速寫"
+        },
+        "ja": {
+          "title": "地中海イタリア海辺の町の水彩アーバンスケッチ"
+        },
+        "ko": {
+          "title": "지중해 이탈리아 해안 마을 수채화 어반 스케치"
+        },
+        "es": {
+          "title": "Boceto Urbano en Acuarela de un Pueblo Costero Italiano"
+        },
+        "pt": {
+          "title": "Esboço Urbano em Aquarela de Vila Costeira Italiana"
+        },
+        "de": {
+          "title": "Aquarell-Urban-Sketch eines italienischen Küstendorfs"
+        },
+        "fr": {
+          "title": "Croquis Urbain à l'Aquarelle d'un Village Côtier Italien"
+        },
+        "ru": {
+          "title": "Городской акварельный скетч итальянской прибрежной деревни"
+        },
+        "tr": {
+          "title": "İtalyan Sahil Kasabası Suluboya Kent Eskizi"
+        }
+      }
+    },
+    {
+      "id": "024-parisian-corner-cafe-sketch",
+      "title": "Sunday Morning Parisian Corner Café Sketch",
+      "category": "Architecture & Interior",
+      "prompt": "a bustling Parisian corner café on a Sunday morning, elegant architecture, wicker chairs, people reading newspapers, waiters carrying coffee, loose pen and ink urban sketch, delicate watercolor splashes, playful irregular outlines, selective color accents, unfinished architectural details, beautiful negative space, authentic handmade sketchbook illustration on cream paper --ar 1:1 --v 9",
+      "placeholders": [],
+      "author_handle": "@Artedeingenio",
+      "tweet_url": "https://x.com/Artedeingenio/status/2130987337517785589",
+      "media_local": "assets/cases/024-parisian-corner-cafe-sketch.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-midjourney-v9-prompts/cases/024-parisian-corner-cafe-sketch.webp",
+      "likes": 303,
+      "views": 14283,
+      "added_at": "2026-12-12",
+      "model": "Midjourney V9",
+      "i18n": {
+        "zh-CN": {
+          "title": "周日清晨巴黎街角咖啡馆手绘速写"
+        },
+        "zh-TW": {
+          "title": "週日清晨巴黎街角咖啡館手繪速寫"
+        },
+        "ja": {
+          "title": "日曜朝のパリ街角カフェのペン＆水彩スケッチ"
+        },
+        "ko": {
+          "title": "일요일 아침 파리 코너 카페 펜 & 수채화 스케치"
+        },
+        "es": {
+          "title": "Boceto Urbano de un Café Esquinero en París"
+        },
+        "pt": {
+          "title": "Esboço Urbano de um Café de Esquina em Paris"
+        },
+        "de": {
+          "title": "Sonntagmorgen-Skizze eines Pariser Eckcafés"
+        },
+        "fr": {
+          "title": "Croquis d'un Café d'Angle Parisien un Dimanche Matin"
+        },
+        "ru": {
+          "title": "Скетч парижского углового кафе воскресным утром"
+        },
+        "tr": {
+          "title": "Pazar Sabahı Paris Köşe Kafesi Kent Eskizi"
+        }
+      }
+    },
+    {
+      "id": "025-amsterdam-canal-houses-sketch",
+      "title": "Amsterdam Canal Houses Colored-Pencil Sketch",
+      "category": "Architecture & Interior",
+      "prompt": "Amsterdam canal houses leaning slightly toward the water, charming bicycles, little bridges, flower baskets and boats, playful architectural sketchbook illustration entirely drawn with colored pencils and graphite, visible pencil strokes, layered crosshatching, irregular outlines, warm paper texture, cheerful pastel colors, charming imperfect perspective, spontaneous travel diary aesthetic --ar 1:1 --v 9",
+      "placeholders": [],
+      "author_handle": "@Artedeingenio",
+      "tweet_url": "https://x.com/Artedeingenio/status/2131313018554474516",
+      "media_local": "assets/cases/025-amsterdam-canal-houses-sketch.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-midjourney-v9-prompts/cases/025-amsterdam-canal-houses-sketch.webp",
+      "likes": 85,
+      "views": 3514,
+      "added_at": "2026-12-12",
+      "model": "Midjourney V9",
+      "i18n": {
+        "zh-CN": {
+          "title": "阿姆斯特丹运河联排屋彩铅建筑速写"
+        },
+        "zh-TW": {
+          "title": "阿姆斯特丹運河聯排屋色鉛筆建築速寫"
+        },
+        "ja": {
+          "title": "アムステルダム運河沿いの家々・色鉛筆建築スケッチ"
+        },
+        "ko": {
+          "title": "암스테르담 운하 주택 색연필 건축 스케치"
+        },
+        "es": {
+          "title": "Boceto Arquitectónico a Lápices de Color de Casas en Ámsterdam"
+        },
+        "pt": {
+          "title": "Esboço Arquitetônico a Lápis de Cor de Casas em Amsterdã"
+        },
+        "de": {
+          "title": "Buntstift-Architekturskizze der Amsterdamer Grachtenhäuser"
+        },
+        "fr": {
+          "title": "Croquis Architectural aux Crayons de Couleur d'Amsterdam"
+        },
+        "ru": {
+          "title": "Архитектурный скетч домов у каналов Амстердама цветными карандашами"
+        },
+        "tr": {
+          "title": "Amsterdam Kanal Evleri Kuru Boya Mimari Eskizi"
+        }
+      }
+    },
+    {
+      "id": "027-charcoal-monumental-city-red-coat",
+      "title": "Charcoal Monumental Architecture & Red Coat",
+      "category": "Architecture & Interior",
+      "prompt": "a solitary figure wearing a vivid red coat walking through an immense imaginary city drawn entirely in charcoal, monumental abstract architecture, distorted staircases, elongated shadows, rough expressive marks, smudged graphite, erased highlights, monochromatic palette with a single scarlet accent, atmospheric negative space, minimalist visual poetry, powerful contemporary fine art illustration --ar 1:1 --v 9",
+      "placeholders": [],
+      "author_handle": "@Artedeingenio",
+      "tweet_url": "https://x.com/Artedeingenio/status/2131004333877772472",
+      "media_local": "assets/cases/027-charcoal-monumental-city-red-coat.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-midjourney-v9-prompts/cases/027-charcoal-monumental-city-red-coat.webp",
+      "likes": 42,
+      "views": 2408,
+      "added_at": "2026-12-12",
+      "model": "Midjourney V9",
+      "i18n": {
+        "zh-CN": {
+          "title": "炭笔巨构抽象建筑与一抹绯红大衣行者"
+        },
+        "zh-TW": {
+          "title": "炭筆巨構抽象建築與一抹緋紅大衣行者"
+        },
+        "ja": {
+          "title": "木炭画の巨大抽象都市と真紅のコートを纏う旅人"
+        },
+        "ko": {
+          "title": "목탄화 거대 추상 건축 도시와 붉은 코트 행인"
+        },
+        "es": {
+          "title": "Arquitectura Monumental al Carboncillo con Abrigo Rojo"
+        },
+        "pt": {
+          "title": "Arquitetura Monumental em Carvão com Casaco Vermelho"
+        },
+        "de": {
+          "title": "Monumentale Kohle-Architektur mit rotem Mantel"
+        },
+        "fr": {
+          "title": "Architecture Monumentale au Fusain et Manteau Rouge"
+        },
+        "ru": {
+          "title": "Монументальный угольный город и силуэт в алом пальто"
+        },
+        "tr": {
+          "title": "Kömür Kalem Anıtsal Şehir ve Kırmızı Paltolu Figür"
+        }
+      }
+    },
+    {
+      "id": "026-travelling-trunk-gothic-hotel-cutaway",
+      "title": "Travelling Trunk Gothic Seaside Hotel Cutaway",
+      "category": "Architecture & Interior",
+      "prompt": "An open petrol-blue travelling trunk containing a complete gothic seaside hotel, ivory towers and plum roofs rising from oxblood velvet lining, a huge round gold window glowing at the centre, tiny balconies and a spiralling staircase fitted into the case. The trunk rests on an empty stone promenade above a pale turquoise sea, its brass corners and leather handle visibly human-sized against the impossible interior. Three-quarter architectural cutaway, open lid forms a tall dark backdrop, the miniature hotel fills the composition. Surreal adult storybook illustration, precise architectural ink and thick tactile gouache, petrol blue, plum, butter yellow and warm ivory, early morning light, no people --v 9 --ar 4:5",
+      "placeholders": [],
+      "author_handle": "@tisch_eins",
+      "tweet_url": "https://x.com/tisch_eins/status/2131645245448237065",
+      "media_local": "assets/cases/026-travelling-trunk-gothic-hotel-cutaway.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-midjourney-v9-prompts/cases/026-travelling-trunk-gothic-hotel-cutaway.webp",
+      "likes": 6,
+      "views": 195,
+      "added_at": "2026-12-12",
+      "model": "Midjourney V9",
+      "i18n": {
+        "zh-CN": {
+          "title": "复古旅行箱里的哥特海滨酒店建筑剖面插画"
+        },
+        "zh-TW": {
+          "title": "復古旅行箱裡的哥德海濱酒店建築剖面插畫"
+        },
+        "ja": {
+          "title": "トランクの中のゴシック海辺ホテル建築断面イラスト"
+        },
+        "ko": {
+          "title": "여행용 트렁크 속 고딕 해변 호텔 건축 단면 일러스트"
+        },
+        "es": {
+          "title": "Corte Arquitectónico Surrealista: Hotel Gótico en un Baúl de Viaje"
+        },
+        "pt": {
+          "title": "Corte Arquitetônico Surrealista: Hotel Gótico em Baú de Viagem"
+        },
+        "de": {
+          "title": "Surrealer Architekturschnitt: Gotisches Küstenhotel im Reisekoffer"
+        },
+        "fr": {
+          "title": "Coupe Architecturale Surréaliste : Hôtel Gothique dans une Malle"
+        },
+        "ru": {
+          "title": "Сюрреалистичный архитектурный разрез: готический отель в чемодане"
+        },
+        "tr": {
+          "title": "Seyahat Sandığı İçinde Gotik Sahil Oteli Mimari Kesit"
+        }
+      }
+    },
+    {
+      "id": "028-loose-watercolor-drift-wash",
+      "title": "Loose Oversized Watercolor Drift Wash",
+      "category": "Stylized Illustration",
+      "prompt": "Abstract watercolor wash of a [subject], loose oversized brushstrokes, broad flowing color shapes, minimal detail, soft pigment bleeding, expressive wet-on-wet texture, simplified forms, airy composition, no linework, no outlines, white background",
+      "placeholders": [
+        "subject"
+      ],
+      "author_handle": "@azed_ai",
+      "tweet_url": "https://x.com/azed_ai/status/2130981390586155505",
+      "media_local": "assets/cases/028-loose-watercolor-drift-wash.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-midjourney-v9-prompts/cases/028-loose-watercolor-drift-wash.webp",
+      "likes": 297,
+      "views": 10018,
+      "added_at": "2026-12-12",
+      "model": "Midjourney V9",
+      "i18n": {
+        "zh-CN": {
+          "title": "写意大笔触湿画法水彩晕染模板"
+        },
+        "zh-TW": {
+          "title": "寫意大筆觸濕畫法水彩暈染範本"
+        },
+        "ja": {
+          "title": "大胆な筆致の滲み水彩ウォッシュイラスト"
+        },
+        "ko": {
+          "title": "자유로운 대담한 붓터치 수채화 번짐 스타일"
+        },
+        "es": {
+          "title": "Acuarela Abstracta Fluida de Pinceladas Amplias"
+        },
+        "pt": {
+          "title": "Aquarela Abstrata Fluida com Pinceladas Amplas"
+        },
+        "de": {
+          "title": "Lockere abstrakte Aquarell-Lavierung mit breiten Pinselstrichen"
+        },
+        "fr": {
+          "title": "Lavis Aquarelle Abstrait aux Larges Coups de Pinceau"
+        },
+        "ru": {
+          "title": "Свободная акварельная заливка широкими мазками"
+        },
+        "tr": {
+          "title": "Geniş Fırça Darbeli Akışkan Soyut Suluboya"
+        }
+      }
+    },
+    {
+      "id": "029-fragmented-identity-red-umbrella",
+      "title": "Fragmented Identity Geometric Fine-Art Portrait",
+      "category": "Stylized Illustration",
+      "prompt": "An experimental fine art portrait of a young woman holding a vivid red umbrella divided into several floating geometric fragments, each fragment revealing a different angle or subtle expression, realistic facial proportions preserved, delicate spatial separation, carefully controlled shadows, muted cinematic color palette, sophisticated conceptual photography.",
+      "placeholders": [],
+      "author_handle": "@AllaAisling",
+      "tweet_url": "https://x.com/AllaAisling/status/2131499766001357233",
+      "media_local": "assets/cases/029-fragmented-identity-red-umbrella.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-midjourney-v9-prompts/cases/029-fragmented-identity-red-umbrella.webp",
+      "likes": 147,
+      "views": 3956,
+      "added_at": "2026-12-12",
+      "model": "Midjourney V9",
+      "i18n": {
+        "zh-CN": {
+          "title": "悬浮几何碎片概念艺术人像（红伞）"
+        },
+        "zh-TW": {
+          "title": "懸浮幾何碎片概念藝術人像（紅傘）"
+        },
+        "ja": {
+          "title": "浮遊する幾何学断片のファインアート肖像（赤い傘）"
+        },
+        "ko": {
+          "title": "부유하는 기하학 조각 파인아트 인물화 (빨간 우산)"
+        },
+        "es": {
+          "title": "Retrato Artístico Conceptual de Identidad Fragmentada"
+        },
+        "pt": {
+          "title": "Retrato Artístico Conceitual de Identidade Fragmentada"
+        },
+        "de": {
+          "title": "Konzeptuelles Fine-Art-Porträt: Fragmentierte Identität"
+        },
+        "fr": {
+          "title": "Portrait Fine Art Conceptuel : Identité Fragmentée"
+        },
+        "ru": {
+          "title": "Концептуальный арт-портрет «Фрагментированная идентичность»"
+        },
+        "tr": {
+          "title": "Parçalanmış Kimlik Geometrik Güzel Sanatlar Portresi"
+        }
+      }
+    },
+    {
+      "id": "030-continuous-one-line-dancer",
+      "title": "Continuous One-Line Dancer & Vermilion Stroke",
+      "category": "Stylized Illustration",
+      "prompt": "an elegant contemporary dancer captured in a graceful expressive pose, drawn entirely with one uninterrupted black line, fluid sweeping curves, minimal continuous contour drawing, a single abstract vermilion brushstroke suggesting her dress, vast white negative space, refined minimalist fine art --ar 1:1 --v 9",
+      "placeholders": [],
+      "author_handle": "@Artedeingenio",
+      "tweet_url": "https://x.com/Artedeingenio/status/2131382550262407333",
+      "media_local": "assets/cases/030-continuous-one-line-dancer.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-midjourney-v9-prompts/cases/030-continuous-one-line-dancer.webp",
+      "likes": 69,
+      "views": 2702,
+      "added_at": "2026-12-12",
+      "model": "Midjourney V9",
+      "i18n": {
+        "zh-CN": {
+          "title": "极简一笔画现代舞者与朱红笔触"
+        },
+        "zh-TW": {
+          "title": "極簡一筆畫現代舞者與朱紅筆觸"
+        },
+        "ja": {
+          "title": "一筆書きコンテンポラリーダンサーと朱色の筆致"
+        },
+        "ko": {
+          "title": "원라인 미니멀 현대무용수와 주홍빛 붓터치"
+        },
+        "es": {
+          "title": "Bailarina en Línea Continua Minimalista con Trazo Bermellón"
+        },
+        "pt": {
+          "title": "Dançarina em Linha Contínua Minimalista com Pincelada Vermelhão"
+        },
+        "de": {
+          "title": "Minimalistische Ein-Linien-Tänzerin mit Zinnober-Pinselstrich"
+        },
+        "fr": {
+          "title": "Danseuse en Ligne Continue Minimaliste avec Touche Vermillon"
+        },
+        "ru": {
+          "title": "Минималистичная танцовщица одной линией с алым мазком"
+        },
+        "tr": {
+          "title": "Tek Çizgi Minimalist Dansçı ve Kızıl Fırça Darbesi"
+        }
+      }
+    },
+    {
+      "id": "031-neon-noir-dreamscape-paradox",
+      "title": "Neon Noir Dreamscape Surreal Paradox",
+      "category": "Stylized Illustration",
+      "prompt": "[SUBJECT] depicted in a Neon Noir Dreamscape Paradox, where surreal urban visions collide with pulsing neon colors. Infuse the scene with a dramatic mix of [COLOR1] and [COLOR2] that defy time and logic",
+      "placeholders": [
+        "SUBJECT",
+        "COLOR1",
+        "COLOR2"
+      ],
+      "author_handle": "@LudovicCreator",
+      "tweet_url": "https://x.com/LudovicCreator/status/2131388554949296360",
+      "media_local": "assets/cases/031-neon-noir-dreamscape-paradox.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-midjourney-v9-prompts/cases/031-neon-noir-dreamscape-paradox.webp",
+      "likes": 52,
+      "views": 1330,
+      "added_at": "2026-12-12",
+      "model": "Midjourney V9",
+      "i18n": {
+        "zh-CN": {
+          "title": "霓虹黑色电影超现实梦境悖论模板"
+        },
+        "zh-TW": {
+          "title": "霓虹黑色電影超現實夢境悖論範本"
+        },
+        "ja": {
+          "title": "ネオンノワール超現実ドリームスケープ・パラドックス"
+        },
+        "ko": {
+          "title": "네온 누아르 초현실 드림스케이프 패러독스"
+        },
+        "es": {
+          "title": "Paradoja de Paisaje Onírico Neon Noir Surrealista"
+        },
+        "pt": {
+          "title": "Paradoxo de Paisagem Onírica Neon Noir Surrealista"
+        },
+        "de": {
+          "title": "Surreales Neon-Noir Traumlandschafts-Paradoxon"
+        },
+        "fr": {
+          "title": "Paradoxe Onirique Surréaliste Néon Noir"
+        },
+        "ru": {
+          "title": "Сюрреалистичный неон-нуар парадокс сновидений"
+        },
+        "tr": {
+          "title": "Neon Noir Sürreal Rüya Paradoksu"
+        }
+      }
+    },
+    {
+      "id": "032-magical-childrens-book-floating-worlds",
+      "title": "Magical Children's Book Floating Story Worlds",
+      "category": "Stylized Illustration",
+      "prompt": "a girl lying on a rug reading a book, with scenes from the story floating above her castles, stars, whales illustrated in soft pastel tones with delicate pencil and airbrush details, magical and poetic children's book style --v 9",
+      "placeholders": [],
+      "author_handle": "@Artedeingenio",
+      "tweet_url": "https://x.com/Artedeingenio/status/2130766174203883543",
+      "media_local": "assets/cases/032-magical-childrens-book-floating-worlds.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-midjourney-v9-prompts/cases/032-magical-childrens-book-floating-worlds.webp",
+      "likes": 44,
+      "views": 4842,
+      "added_at": "2026-12-12",
+      "model": "Midjourney V9",
+      "i18n": {
+        "zh-CN": {
+          "title": "童话绘本风：书页上浮现城堡与鲸鱼的奇幻世界"
+        },
+        "zh-TW": {
+          "title": "童話繪本風：書頁上浮現城堡與鯨魚的奇幻世界"
+        },
+        "ja": {
+          "title": "幻想的な児童書スタイル：本から浮かび上がる城とクジラ"
+        },
+        "ko": {
+          "title": "동화책 일러스트: 책 위로 떠오르는 성과 고래의 마법 세계"
+        },
+        "es": {
+          "title": "Ilustración Mágica de Libro Infantil con Mundos Flotantes"
+        },
+        "pt": {
+          "title": "Ilustração Mágica de Livro Infantil com Mundos Flutuantes"
+        },
+        "de": {
+          "title": "Magische Kinderbuch-Illustration mit schwebenden Fantasiewelten"
+        },
+        "fr": {
+          "title": "Illustration Magique de Livre Jeunesse aux Mondes Flottants"
+        },
+        "ru": {
+          "title": "Волшебная иллюстрация детской книги с парящими мирами"
+        },
+        "tr": {
+          "title": "Büyülü Çocuk Kitabı: Süzülen Masal Dünyaları İllüstrasyonu"
+        }
+      }
+    },
+    {
+      "id": "033-sunlit-anime-school-staircase",
+      "title": "Golden Hour Japanese Anime School Staircase",
+      "category": "Stylized Illustration",
+      "prompt": "Japanese anime style, Medium shot, School building staircase landing after school with the setting sun streaming in through the window and dust dancing in the streaks of light, backlighting through the window to emphasize the silhouette, ultra-detailed landscape with lush depiction of forests, moss-covered stones, and weathered wooden textures, delicate play of light and shadow filtered through dense foliage and soft mist, warm ambient lighting that captures nostalgic atmosphere, dynamic sunlight shifting with the time of day, expressive cloudscapes with gentle gradients from pale blue to rich orange and deep violet, atmospheric perspective with fading colors and softened contrasts to convey depth and moisture in the air, subtle glow of light particles floating in humid environments, natural integration of vegetation entwined with aging architecture, lifelike rendering of everyday objects such as worn signboards, rustic pottery, and faded posters, cinematic composition that skillfully uses negative space to evoke emotional depth, intricate details in shadows and light reflections on water surfaces, glass panes, and dew-covered leaves, painterly yet realistic brushwork that enhances texture and material presence, immersive and story-rich background art style",
+      "placeholders": [],
+      "author_handle": "@old_pgmrs_will",
+      "tweet_url": "https://x.com/old_pgmrs_will/status/2131032909679304998",
+      "media_local": "assets/cases/033-sunlit-anime-school-staircase.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-midjourney-v9-prompts/cases/033-sunlit-anime-school-staircase.webp",
+      "likes": 8,
+      "views": 755,
+      "added_at": "2026-12-12",
+      "model": "Midjourney V9",
+      "i18n": {
+        "zh-CN": {
+          "title": "日式动画黄金夕阳放学后教学楼楼梯转角"
+        },
+        "zh-TW": {
+          "title": "日式動畫黃金夕陽放學後教學樓樓梯轉角"
+        },
+        "ja": {
+          "title": "放課後の夕陽が差し込む校舎階段の日本アニメ背景"
+        },
+        "ko": {
+          "title": "방과 후 노을이 스며드는 학교 계단 일본 애니메이션 배경"
+        },
+        "es": {
+          "title": "Escalera Escolar Estilo Anime Japonés al Atardecer"
+        },
+        "pt": {
+          "title": "Escadaria Escolar em Estilo Anime Japonês ao Pôr do Sol"
+        },
+        "de": {
+          "title": "Japanische Anime-Schultreppe in der goldenen Abendsonne"
+        },
+        "fr": {
+          "title": "Escalier d'École Style Anime Japonais à l'Heure Dorée"
+        },
+        "ru": {
+          "title": "Японская аниме-лестница в школе в лучах закатного солнца"
+        },
+        "tr": {
+          "title": "Altın Saat Japon Anime Okul Merdiveni Arka Planı"
+        }
+      }
+    }
+  ]
+}

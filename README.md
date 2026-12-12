@@ -1,0 +1,559 @@
+**English** · [简体中文](README_zh-CN.md) · [繁體中文](README_zh-TW.md) · [日本語](README_ja.md) · [한국어](README_ko.md) · [Español](README_es.md) · [Português](README_pt.md) · [Deutsch](README_de.md) · [Français](README_fr.md) · [Русский](README_ru.md) · [Türkçe](README_tr.md)
+
+# Awesome Midjourney v9 Prompts & Real Use Cases
+
+Curated, high-engagement **Midjourney v9** prompts with real visual previews, reusable placeholders, and original creator attribution — ready to run online on **[Nereo](https://www.nereo.io/midjourney-v9?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)**.
+
+**[Try Midjourney v9 Online on Nereo →](https://www.nereo.io/midjourney-v9?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)** · [Open Nereo AI Image Workspace](https://www.nereo.io/text-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)
+
+**38** curated cases across **7** categories · Updated **2026-12-12** · License: **CC BY 4.0**
+
+## Table of Contents
+
+- [Quick Start](#quick-start)
+- [Curated Prompt Gallery](#curated-prompt-gallery)
+  - [Portrait & Editorial (6)](#portrait-editorial-6)
+  - [Commercial Photography (4)](#commercial-photography-4)
+  - [Cinematic & Sci-Fi (7)](#cinematic-sci-fi-7)
+  - [Poster & Typography (5)](#poster-typography-5)
+  - [Character & Concept Design (5)](#character-concept-design-5)
+  - [Architecture & Interior (5)](#architecture-interior-5)
+  - [Stylized Illustration (6)](#stylized-illustration-6)
+- [Contributing](#contributing)
+- [Credits & Attribution](#credits-attribution)
+- [License](#license)
+
+## Quick Start
+
+1. Open **[Midjourney v9 on Nereo](https://www.nereo.io/midjourney-v9?utm_source=github&utm_medium=quickstart&utm_campaign=oss_midjourney_v9)** (no Discord queue or complex local setup).
+2. Copy any prompt below and replace placeholders like `{{BRAND_NAME}}` with your own subject or product.
+3. Generate in seconds, iterate with [Image-to-Image](https://www.nereo.io/image-to-image?utm_source=github&utm_medium=quickstart&utm_campaign=oss_midjourney_v9) or explore all [Nereo AI Models](https://www.nereo.io/ai-models?utm_source=github&utm_medium=quickstart&utm_campaign=oss_midjourney_v9).
+
+## Curated Prompt Gallery
+
+### Portrait & Editorial (6)
+
+#### 1. 90s Vintage Tennis Club Sportswear Editorial
+
+![90s Vintage Tennis Club Sportswear Editorial](assets/cases/001-90s-tennis-club-editorial.webp)
+
+**Prompt:**
+
+```text
+[Subject, outfit and candid courtside gesture], vintage American tennis club fashion editorial, Nike heritage sportswear campaign meets 90s lifestyle photography, faded green painted benches, terracotta-red hardcourt, chain-link fencing and old court lights against a muted blue sky, direct afternoon sunlight, crisp natural shadows, warm sun-kissed skin tones, slightly faded colors, subtle 35mm film grain, realistic skin and cotton textures, close low-angle framing, off-duty confidence, unstaged moment between sets --ar 4:5 --raw
+```
+
+- **Placeholders:** `{{Subject, outfit and candid courtside gesture}}`
+- **Original Creator:** [@MayorKingAI](https://x.com/MayorKingAI/status/2131372089902825533) · Likes: 183 · Views: 5,820
+- **[Try this prompt on Nereo →](https://www.nereo.io/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=001-90s-tennis-club-editorial)**
+
+#### 2. Macro Golden Sunlight Freckles Portrait
+
+![Macro Golden Sunlight Freckles Portrait](assets/cases/002-macro-freckles-golden-sunlight.webp)
+
+**Prompt:**
+
+```text
+Close-up photograph of both eyes and the bridge of the nose of a young woman with dense freckles, amber brown eyes, strands of auburn hair crossing one eye, low golden sunlight from the side making the iris glow, visible pores and peach fuzz, 100mm macro lens, natural film colour
+```
+
+- **Original Creator:** [@Nishit_alt](https://x.com/Nishit_alt/status/2131107092476162224) · Likes: 107 · Views: 5,502
+- **[Try this prompt on Nereo →](https://www.nereo.io/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=002-macro-freckles-golden-sunlight)**
+
+#### 3. Candid Fujifilm X100V First-Person Dinner Toast
+
+![Candid Fujifilm X100V First-Person Dinner Toast](assets/cases/003-candid-fujifilm-restaurant-toast.webp)
+
+**Prompt:**
+
+```text
+a happy young taiwan woman with neatly styled short hair, the wind in her hair, a loose white pleated silk dress, holds a glass of white wine in her hand, holding the hand of a man in a suit in restaurant (the camera shows the man in the suit from a first-person perspective, a shot from the point where they are holding hands), looking at the camera and smiling heartily. Setting: realistic live color photography, happy moment effect, high contrast, emotional, candid shot, fashion photography, cinematic lighting, dramatic backlight, shallow depth of field, strong bokeh, high resolution, fine film grain, Fujifilm X100V, 35mm lens
+```
+
+- **Original Creator:** [@BubbleBrain](https://x.com/BubbleBrain/status/2131225057536139659) · Likes: 83 · Views: 3,422
+- **[Try this prompt on Nereo →](https://www.nereo.io/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=003-candid-fujifilm-restaurant-toast)**
+
+#### 4. 4K Pore-Level Skin & DSLR Portrait (--thinking)
+
+![4K Pore-Level Skin & DSLR Portrait (--thinking)](assets/cases/035-4k-skin-texture-wizard-thinking.webp)
+
+**Prompt:**
+
+```text
+Gandalf wearing wizard hat in Lord of the Rings. Real human detailed natural looking skin and textures, visible pores, freckles, fine lines, small blemishes, subtle acne and pimple marks, scars, pore level detail, skin grain, real skin tones, peach fuzz facial hair softly catching the light, and realistic highlights on the skin. Natural outdoor lighting emphasise facial features. Photo taken on full-frame Canon DSLR camera with 85mm f/1.4 lens. --ar 3:2 --raw --stylize 150 --hd --thinking --v 9
+```
+
+- **Original Creator:** [@michaelrabone](https://x.com/michaelrabone/status/2130920459017322748) · Likes: 60 · Views: 3,415
+- **[Try this prompt on Nereo →](https://www.nereo.io/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=035-4k-skin-texture-wizard-thinking)**
+
+#### 5. Monochrome Sculpted Silver Hair Studio Portrait
+
+![Monochrome Sculpted Silver Hair Studio Portrait](assets/cases/006-monochrome-cyberpunk-gloss-portrait.webp)
+
+**Prompt:**
+
+```text
+A hyperrealistic portrait of a sinister woman with piercing white eyes, sculpted silver-white hair, and a glossy black dress. Her lips are painted in lustrous black, set against a minimalist black background. The overall aesthetic is monochromatic, highly stylized, futuristic, and cyberpunk, with dramatic cinematic lighting and intricate textural detail --chaos 34 --ar 9:16 --v 9
+```
+
+- **Original Creator:** [@themacrosift](https://x.com/themacrosift/status/2130750260935012587) · Likes: 19 · Views: 476
+- **[Try this prompt on Nereo →](https://www.nereo.io/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=006-monochrome-cyberpunk-gloss-portrait)**
+
+#### 6. Winter Pine Forest Emerald Coat & Red Fox
+
+![Winter Pine Forest Emerald Coat & Red Fox](assets/cases/004-snowy-pine-forest-red-fox-editorial.webp)
+
+**Prompt:**
+
+```text
+A striking woman with flowing copper-red hair and warm hazel eyes smiling confidently over her shoulder in a sunlit snowy pine forest, wearing a stylish fitted emerald green winter coat with soft faux-fur trim, leather gloves and gold hoop earrings, a fluffy red fox sitting calmly beside her on a snow-dusted trail looking toward the camera, golden afternoon sunlight catching her hair and creating a soft bokeh glow on the snow, classy glamorous winter portrait, cinematic lighting, photorealistic, ultra detailed 8k. No houses or buildings. No text. Vertical 9:16.
+```
+
+- **Original Creator:** [@JasonHeatony7](https://x.com/JasonHeatony7/status/2131293934580113666) · Likes: 16 · Views: 360
+- **[Try this prompt on Nereo →](https://www.nereo.io/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=004-snowy-pine-forest-red-fox-editorial)**
+
+### Commercial Photography (4)
+
+#### 1. Glitchcore Fragmented Pixels Portrait (--thinking)
+
+![Glitchcore Fragmented Pixels Portrait (--thinking)](assets/cases/034-glitchcore-fragmented-pixels-thinking.webp)
+
+**Prompt:**
+
+```text
+Dua Lipa exploding with regression degradation glitch distortion digital decay and broken fragmented pixels, white background --ar 3:4 --raw --stylize 150 --hd --thinking --v 9
+```
+
+- **Original Creator:** [@michaelrabone](https://x.com/michaelrabone/status/2131358433374790112) · Likes: 1,389 · Views: 49,776
+- **[Try this prompt on Nereo →](https://www.nereo.io/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=034-glitchcore-fragmented-pixels-thinking)**
+
+#### 2. Semantic Triangulation Outer-System Ice Giant
+
+![Semantic Triangulation Outer-System Ice Giant](assets/cases/036-semantic-triangulation-ice-giant.webp)
+
+**Prompt:**
+
+```text
+full-disk outer-system ice giant, smooth methane-blue and deep cobalt atmosphere, broad low-contrast cyan gradients, soft indigo shadow fields, thin high-altitude haze, very subtle wide atmospheric bands with no sharp edges; white drifting methane-ice clouds stretched into elongated cold streaks by high-speed wind shear, faint cold storm smear only; soft global shading with no directional light source, cold-only illumination, clean optics, photoreal atmospheric volume, soft cold gradients; strict cold palette limited to blue, cyan, white and indigo.
+```
+
+- **Original Creator:** [@NEXUS_TO_NOVA](https://x.com/NEXUS_TO_NOVA/status/2131029386128228520) · Likes: 35 · Views: 1,751
+- **[Try this prompt on Nereo →](https://www.nereo.io/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=036-semantic-triangulation-ice-giant)**
+
+#### 3. Super-Macro B&W Snail & Water Droplets (--thinking)
+
+![Super-Macro B&W Snail & Water Droplets (--thinking)](assets/cases/037-macro-bw-snail-water-droplets.webp)
+
+**Prompt:**
+
+```text
+Super macro close-up black and white photo of a snail with water droplets --ar 3:2 --raw --stylize 250 --hd --thinking --v 9
+```
+
+- **Original Creator:** [@michaelrabone](https://x.com/michaelrabone/status/2131698083427975645) · Likes: 12 · Views: 551
+- **[Try this prompt on Nereo →](https://www.nereo.io/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=037-macro-bw-snail-water-droplets)**
+
+#### 4. Floating Cream Tulle & Wine Silk Couture Gown
+
+![Floating Cream Tulle & Wine Silk Couture Gown](assets/cases/005-floating-couture-tulle-gown.webp)
+
+**Prompt:**
+
+```text
+Ethereal concept art, a floor-length gown floating unsupported in a shaft of cold north-window light, no mannequin and no hanger — the dress holds itself upright, inside it, pale light and drifting mist instead of a body, four sheer cream tulle tiers, the fabric so thin the light passes clean through and the far side glows, opacity deepening from pale cream at the waist to warm ivory at the hem, the gown is cream, but three things are deep wine: the duchess satin bow at the nape, the ribbon binding each tier, and the embroidered butterflies trailing across the tulle, single-strand silk-thread embroidery in wine, plum and antique gold, apple-blossom sprigs with gold bead stamens catching sparks of light, thin veils of fog drifting around the hem, dust motes suspended in the beams, deep slate-blue plaster wall behind, wooden floor falling into shadow, 85mm, f/8, ultra-fine fabric detail, cream and wine against cold blue, quiet and orphic --ar 2:3 --stylize 450
+```
+
+- **Original Creator:** [@binyuan_ai](https://x.com/binyuan_ai/status/2131180999526740161) · Likes: 0 · Views: 42
+- **[Try this prompt on Nereo →](https://www.nereo.io/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=005-floating-couture-tulle-gown)**
+
+### Cinematic & Sci-Fi (7)
+
+#### 1. 1950s Super Panavision 70 Color Film Still
+
+![1950s Super Panavision 70 Color Film Still](assets/cases/007-1950s-super-panavision-cinema.webp)
+
+**Prompt:**
+
+```text
+Screengrab from a fictional 1950s film, [Character], [Action], [Camera], [Angle], [Lighting], [Color]. Live-action 1950s color cinema, Super Panavision 70 look, practical sets, fine film grain, subtle halation and natural skin texture. --ar 16:9 --raw
+```
+
+- **Placeholders:** `{{Character}}`, `{{Action}}`, `{{Camera}}`, `{{Angle}}`, `{{Lighting}}`, `{{Color}}`
+- **Original Creator:** [@MayorKingAI](https://x.com/MayorKingAI/status/2131075710697779275) · Likes: 411 · Views: 12,463
+- **[Try this prompt on Nereo →](https://www.nereo.io/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=007-1950s-super-panavision-cinema)**
+
+#### 2. 1980s Sci-Fi Astronaut Watching Saturn's Rings
+
+![1980s Sci-Fi Astronaut Watching Saturn's Rings](assets/cases/008-1980s-scifi-astronaut-saturn-window.webp)
+
+**Prompt:**
+
+```text
+An authentic cinematic film still of a weary female astronaut sitting beside the observation window of an aging spacecraft, silently watching Saturn's rings, condensation on the glass, intimate profile shot, authentic 1980s science fiction cinematography, practical special effects, physical production design, petroleum-blue and burnt-copper tones, deep charcoal shadows, warm ivory highlights, anamorphic Panavision lenses, Kodak 35mm film, organic film grain, subtle halation, realistic imperfect textures, natural acting, understated cinematic lighting --ar 16:9 --hd
+```
+
+- **Original Creator:** [@92digitalartArt](https://x.com/92digitalartArt/status/2130997162821513661) · Likes: 51 · Views: 1,245
+- **[Try this prompt on Nereo →](https://www.nereo.io/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=008-1980s-scifi-astronaut-saturn-window)**
+
+#### 3. Cinematic Tokyo Neon Night Street Reflections
+
+![Cinematic Tokyo Neon Night Street Reflections](assets/cases/009-tokyo-neon-rain-night-street.webp)
+
+**Prompt:**
+
+```text
+Cinematic night street in Tokyo, neon light from signs on buildings, reflection off window --chaos 15 --ar 16:9 --raw --profile e6p12fm --stylize 200 --hd --v 9
+```
+
+- **Original Creator:** [@jamesyeung18](https://x.com/jamesyeung18/status/2131717382729277779) · Likes: 30 · Views: 769
+- **[Try this prompt on Nereo →](https://www.nereo.io/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=009-tokyo-neon-rain-night-street)**
+
+#### 4. 1990s Sci-Fi Desolate Alien Planet Arrival
+
+![1990s Sci-Fi Desolate Alien Planet Arrival](assets/cases/010-1990s-scifi-alien-planet-arrival.webp)
+
+**Prompt:**
+
+```text
+An authentic cinematic film still of a 32-year-old female astronaut with short dark brown hair, pale olive skin and a small scar above her left eyebrow, wearing a weathered ivory spacesuit with dark teal panels, stepping down the metal ramp of her spacecraft onto a desolate alien planet, enormous unidentified structures emerging from the distant fog, ground-level full-body wide shot, authentic 1990s science fiction cinema, practical special effects, physical production design, desaturated petroleum-blue and muted-bronze tones, deep charcoal shadows, lunar-silver highlights, Panavision anamorphic lenses, Kodak 35mm film, organic film grain, subtle optical halation, realistic imperfect textures, natural acting, understated cinematic lighting, ultra-photorealistic --ar 16:9 --hd
+```
+
+- **Original Creator:** [@92digitalartArt](https://x.com/92digitalartArt/status/2131039962116112598) · Likes: 17 · Views: 452
+- **[Try this prompt on Nereo →](https://www.nereo.io/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=010-1990s-scifi-alien-planet-arrival)**
+
+#### 5. 1970s Retro Modular Spaceship Control Deck
+
+![1970s Retro Modular Spaceship Control Deck](assets/cases/011-1970s-modular-spaceship-interior.webp)
+
+**Prompt:**
+
+```text
+cramped modular spaceship interior, bolted panel walls, moulded white fibreglass shells, grid signage and stencilled labels, a worker mid-task at a control console, warm practical work light, worn surfaces, 1970s sci-fi film still --ar 16:9 --sref 1999499033 --sw 150 --v 9 --raw
+```
+
+- **Original Creator:** [@D_the_Designer](https://x.com/D_the_Designer/status/2130813493347856838) · Likes: 13 · Views: 460
+- **[Try this prompt on Nereo →](https://www.nereo.io/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=011-1970s-modular-spaceship-interior)**
+
+#### 6. Song Dynasty Rainbow Bridge Historical Epic
+
+![Song Dynasty Rainbow Bridge Historical Epic](assets/cases/012-song-dynasty-qingming-festival.webp)
+
+**Prompt:**
+
+```text
+Along the River During the Qingming Festival, wooden rainbow bridge crowded with Song dynasty people, a cargo boat struggling to pass underneath, bustling market stalls, spring daylight, ultra detailed historical reconstruction --ar 16:9 --stylize 160 --v 9 --thinking
+```
+
+- **Original Creator:** [@Moneychin1990](https://x.com/Moneychin1990/status/2130802744911139126) · Likes: 9 · Views: 390
+- **[Try this prompt on Nereo →](https://www.nereo.io/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=012-song-dynasty-qingming-festival)**
+
+#### 7. Fractal Infinity Mirror Black Hole (--sref Mix)
+
+![Fractal Infinity Mirror Black Hole (--sref Mix)](assets/cases/038-fractal-infinity-mirror-black-hole.webp)
+
+**Prompt:**
+
+```text
+a black hole reflected within a Fractal Infinity Mirror, creating endlessly repeating patterns and dimensions. Use shimmering black and white to produce a mesmerizing visual effect. --chaos 5 --ar 16:9 --raw --sref 2360416530::0.7 1005041335 2570294554::0.7 4083768204 --profile 8izhrk9 --sw 50 --v 9
+```
+
+- **Original Creator:** [@mberndtgen](https://x.com/mberndtgen/status/2131388288355152115) · Likes: 7 · Views: 85
+- **[Try this prompt on Nereo →](https://www.nereo.io/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=038-fractal-infinity-mirror-black-hole)**
+
+### Poster & Typography (5)
+
+#### 1. Astrophysics Black Hole Illustrated Field Journal
+
+![Astrophysics Black Hole Illustrated Field Journal](assets/cases/014-black-hole-astrophysics-notebook.webp)
+
+**Prompt:**
+
+```text
+a magnificent theoretical physicist's artistic research notebook page investigating black holes, breathtaking central watercolor illustration of a gravitational singularity surrounded by a luminous distorted accretion disk, elegant spacetime curvature diagrams, handwritten mathematical equations, delicate orbital trajectories, gravitational lensing sketches, miniature thought experiments, expressive ink and graphite linework, deep indigo, black, amber and violet pigments, textured ivory paper, sophisticated fusion of astrophysics and fine art --ar 3:4 --v 9
+```
+
+- **Original Creator:** [@Artedeingenio](https://x.com/Artedeingenio/status/2131329187881349439) · Likes: 49 · Views: 2,212
+- **[Try this prompt on Nereo →](https://www.nereo.io/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=014-black-hole-astrophysics-notebook)**
+
+#### 2. Mars Terraforming Planetary Science Notebook
+
+![Mars Terraforming Planetary Science Notebook](assets/cases/015-mars-terraforming-field-notebook.webp)
+
+**Prompt:**
+
+```text
+an exquisitely illustrated planetary scientist's field notebook page documenting the terraforming of Mars, magnificent central watercolor illustration of a futuristic greenhouse ecosystem inside a transparent dome, cross-sectional architectural diagrams, experimental botanical specimens, atmospheric processing systems, miniature Martian landscapes, handwritten research observations, chemical formulas and technical measurements, rich terracotta, turquoise and botanical green pigments, delicate ink and graphite drawings, textured ivory paper, sophisticated speculative science illustration --ar 3:4 --v 9
+```
+
+- **Original Creator:** [@Artedeingenio](https://x.com/Artedeingenio/status/2131329187881349439) · Likes: 49 · Views: 2,212
+- **[Try this prompt on Nereo →](https://www.nereo.io/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=015-mars-terraforming-field-notebook)**
+
+#### 3. 1903 Inventor Workbench & Full Newspaper Copy
+
+![1903 Inventor Workbench & Full Newspaper Copy](assets/cases/013-1903-wright-brothers-workbench-newspaper.webp)
+
+**Prompt:**
+
+```text
+A cluttered inventor's workbench in a wooden bicycle workshop in Dayton, Ohio, December 1903, lit by a single oil lamp and pale winter light from a frosted window. In the center, a large hand-drawn technical diagram of a biplane glider on yellowed paper, with labeled arrows reading "WING WARPING", "ELEVATOR" and "PROPELLER 8 FT", measurements in neat ink handwriting and a small cross-section of a wing. Next to it, a folded newspaper whose front page headline reads "THE SKY WAS ONLY THE START", followed by a fully readable paragraph: "Two brothers from Ohio claim a powered machine carried a man through the air for twelve seconds over the sands of Kitty Hawk. Few believe it. They say this is only the beginning." Scattered around: brass calipers, tiny screws, a spool of piano wire, wood shavings curling on the boards, a coffee cup leaving a ring stain on the diagram, a pair of round spectacles reflecting the lamp flame, and a small wooden propeller model with visible wood grain. Dust floating in the light beam, cracks in the varnish, fingerprints in the grease. Photorealistic, shot on a 50mm lens at f/2.8, shallow depth of field, warm amber and cold blue color contrast, museum-quality detail
+```
+
+- **Original Creator:** [@dvorahfr](https://x.com/dvorahfr/status/2130950427868844317) · Likes: 48 · Views: 3,528
+- **[Try this prompt on Nereo →](https://www.nereo.io/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=013-1903-wright-brothers-workbench-newspaper)**
+
+#### 4. Phoenix Rising Black-on-White Typographic Poster
+
+![Phoenix Rising Black-on-White Typographic Poster](assets/cases/016-phoenix-rising-typographic-poster.webp)
+
+**Prompt:**
+
+```text
+Black-on-white typographic illustration, plain white background. The phrase "BURNING WAS NEVER MY END IT WAS MY METHOD" forms a rising phoenix with spread wings, the upswept wings built from bold flame-like stretched letters curving upward, the tail of trailing words streaming below, the crested head made of sharp ascending type, a few thin fire lines licking off the wing tips. Dramatic, epic, high contrast. --ar 16:9 --profile ez4s3cn --stylize 0 --hd --v 9
+```
+
+- **Original Creator:** [@umesh_ai](https://x.com/umesh_ai/status/2130874051778502736) · Likes: 15 · Views: 1,440
+- **[Try this prompt on Nereo →](https://www.nereo.io/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=016-phoenix-rising-typographic-poster)**
+
+#### 5. Office Break Room "World's Best Reaper" Photo
+
+![Office Break Room "World's Best Reaper" Photo](assets/cases/017-worlds-best-reaper-office-mug.webp)
+
+**Prompt:**
+
+```text
+HD photo, fluorescent-lit office break room, Death taking a coffee break while reading a folded newspaper, keeping the newspaper in the right hand and a mug of coffee in the left hand, ceramic mug labeled "World's Best Reaper", coworkers microwaving lunch beside him without concern, Leica SL3, 50mm APO lens, Kodak Portra 800, dry humor, documentary realism --ar 17:22 --raw --stylize 250 --hd --thinking --v 9
+```
+
+- **Original Creator:** [@youseememiami](https://x.com/youseememiami/status/2131376583998927210) · Likes: 7 · Views: 584
+- **[Try this prompt on Nereo →](https://www.nereo.io/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=017-worlds-best-reaper-office-mug)**
+
+### Character & Concept Design (5)
+
+#### 1. Alien Battlefield Marshal Full-Body Concept
+
+![Alien Battlefield Marshal Full-Body Concept](assets/cases/018-alien-battlefield-marshal-concept.webp)
+
+**Prompt:**
+
+```text
+An alien battlefield marshal with a transparent cylindrical throat containing rapidly rotating vocal membranes, producing visible pressure ripples in dusty air. Four narrow eyes sit vertically along a reinforced facial ridge. Heavy charcoal skin contrasts with a delicate glasslike neck. One hand calmly rests on a sonic artillery staff. Ruined command platform, harsh sunlight, sharp environmental detail, authoritative full-body portrait.
+```
+
+- **Original Creator:** [@Alin_Reaper05](https://x.com/Alin_Reaper05/status/2131007674997207203) · Likes: 204 · Views: 6,085
+- **[Try this prompt on Nereo →](https://www.nereo.io/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=018-alien-battlefield-marshal-concept)**
+
+#### 2. Multi-Angle Manga Character Sheet Sketch
+
+![Multi-Angle Manga Character Sheet Sketch](assets/cases/019-manga-character-sheet-sketch.webp)
+
+**Prompt:**
+
+```text
+Character sheet sketch of a [subject], featuring multiple angles and expressive facial variations, drawn in pencil and ballpoint pen on a clean white background. Soft pastel color palette, sharp linework, high contrast, hand-drawn manga style.
+```
+
+- **Placeholders:** `{{subject}}`
+- **Original Creator:** [@azed_ai](https://x.com/azed_ai/status/2131344046346158299) · Likes: 93 · Views: 5,511
+- **[Try this prompt on Nereo →](https://www.nereo.io/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=019-manga-character-sheet-sketch)**
+
+#### 3. Giant Mechs Approaching Ancient Forest Ruins
+
+![Giant Mechs Approaching Ancient Forest Ruins](assets/cases/020-giant-mechs-ancient-ruins-ue5.webp)
+
+**Prompt:**
+
+```text
+A group of giant mechs, their metallic bodies covered in intricate designs and glowing blue lights, walk through the lush green grass near towering mountains, their massive feet causing ripples on the ground, as they approach an ancient ruin surrounded by dense forests, in the style of Unreal Engine 5.
+```
+
+- **Original Creator:** [@Alin_Reaper05](https://x.com/Alin_Reaper05/status/2130916631790465429) · Likes: 54 · Views: 1,110
+- **[Try this prompt on Nereo →](https://www.nereo.io/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=020-giant-mechs-ancient-ruins-ue5)**
+
+#### 4. Ceremonial Gold Mask & Feathered Headdress
+
+![Ceremonial Gold Mask & Feathered Headdress](assets/cases/021-ceremonial-gold-mask-headdress.webp)
+
+**Prompt:**
+
+```text
+a side profile portrait of a person wearing a detailed, monstrous mask and an elaborate headdress against a plain, light blue background. the mask features a metallic gold and black lower half with a prominent mouth full of long, pointed, golden teeth. the upper half is blue and silver, with two dark, oval eye cutouts. the headdress is composed of golden straw like spikes extending outwards, topped with a voluminous, fluffy pink feather or wool element that stands tall. the person wears a dark high collared garment with red and gold text patterns. the lighting is soft and even, highlighting the textures of the mask and headdress. --chaos 17 --ar 9:16 --raw --profile rfrdv3o --stylize 1000 --hd --v 9
+```
+
+- **Original Creator:** [@bri_guy_ai](https://x.com/bri_guy_ai/status/2131045260348293492) · Likes: 48 · Views: 1,613
+- **[Try this prompt on Nereo →](https://www.nereo.io/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=021-ceremonial-gold-mask-headdress)**
+
+#### 5. Crosshatched Sci-Fi Exoplanet Explorer
+
+![Crosshatched Sci-Fi Exoplanet Explorer](assets/cases/022-exoplanet-crosshatch-explorer.webp)
+
+**Prompt:**
+
+```text
+detailed illustration, fine lines and crosshatching, bizarre sci-fi rugged exoplanet otherworldly landscape, back view of explorer in spacesuit in foreground, nebulae sky --chaos 5 --ar 4:3 --v 9
+```
+
+- **Original Creator:** [@canyonmoongal](https://x.com/canyonmoongal/status/2130807803644379478) · Likes: 11 · Views: 252
+- **[Try this prompt on Nereo →](https://www.nereo.io/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=022-exoplanet-crosshatch-explorer)**
+
+### Architecture & Interior (5)
+
+#### 1. Italian Coastal Village Watercolor Urban Sketch
+
+![Italian Coastal Village Watercolor Urban Sketch](assets/cases/023-italian-coastal-village-sketch.webp)
+
+**Prompt:**
+
+```text
+a charming Italian coastal village overlooking the Mediterranean, colorful weathered houses, narrow cobblestone streets, striped awnings, flower pots and a little Vespa, spontaneous travel sketchbook illustration, expressive black ink lines, loose watercolor washes, imperfect perspective, unfinished edges, delicate pencil annotations, warm textured ivory paper, authentic on-location urban sketching, Mediterranean summer atmosphere --ar 1:1 --v 9
+```
+
+- **Original Creator:** [@Artedeingenio](https://x.com/Artedeingenio/status/2130987337517785589) · Likes: 303 · Views: 14,283
+- **[Try this prompt on Nereo →](https://www.nereo.io/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=023-italian-coastal-village-sketch)**
+
+#### 2. Sunday Morning Parisian Corner Café Sketch
+
+![Sunday Morning Parisian Corner Café Sketch](assets/cases/024-parisian-corner-cafe-sketch.webp)
+
+**Prompt:**
+
+```text
+a bustling Parisian corner café on a Sunday morning, elegant architecture, wicker chairs, people reading newspapers, waiters carrying coffee, loose pen and ink urban sketch, delicate watercolor splashes, playful irregular outlines, selective color accents, unfinished architectural details, beautiful negative space, authentic handmade sketchbook illustration on cream paper --ar 1:1 --v 9
+```
+
+- **Original Creator:** [@Artedeingenio](https://x.com/Artedeingenio/status/2130987337517785589) · Likes: 303 · Views: 14,283
+- **[Try this prompt on Nereo →](https://www.nereo.io/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=024-parisian-corner-cafe-sketch)**
+
+#### 3. Amsterdam Canal Houses Colored-Pencil Sketch
+
+![Amsterdam Canal Houses Colored-Pencil Sketch](assets/cases/025-amsterdam-canal-houses-sketch.webp)
+
+**Prompt:**
+
+```text
+Amsterdam canal houses leaning slightly toward the water, charming bicycles, little bridges, flower baskets and boats, playful architectural sketchbook illustration entirely drawn with colored pencils and graphite, visible pencil strokes, layered crosshatching, irregular outlines, warm paper texture, cheerful pastel colors, charming imperfect perspective, spontaneous travel diary aesthetic --ar 1:1 --v 9
+```
+
+- **Original Creator:** [@Artedeingenio](https://x.com/Artedeingenio/status/2131313018554474516) · Likes: 85 · Views: 3,514
+- **[Try this prompt on Nereo →](https://www.nereo.io/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=025-amsterdam-canal-houses-sketch)**
+
+#### 4. Charcoal Monumental Architecture & Red Coat
+
+![Charcoal Monumental Architecture & Red Coat](assets/cases/027-charcoal-monumental-city-red-coat.webp)
+
+**Prompt:**
+
+```text
+a solitary figure wearing a vivid red coat walking through an immense imaginary city drawn entirely in charcoal, monumental abstract architecture, distorted staircases, elongated shadows, rough expressive marks, smudged graphite, erased highlights, monochromatic palette with a single scarlet accent, atmospheric negative space, minimalist visual poetry, powerful contemporary fine art illustration --ar 1:1 --v 9
+```
+
+- **Original Creator:** [@Artedeingenio](https://x.com/Artedeingenio/status/2131004333877772472) · Likes: 42 · Views: 2,408
+- **[Try this prompt on Nereo →](https://www.nereo.io/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=027-charcoal-monumental-city-red-coat)**
+
+#### 5. Travelling Trunk Gothic Seaside Hotel Cutaway
+
+![Travelling Trunk Gothic Seaside Hotel Cutaway](assets/cases/026-travelling-trunk-gothic-hotel-cutaway.webp)
+
+**Prompt:**
+
+```text
+An open petrol-blue travelling trunk containing a complete gothic seaside hotel, ivory towers and plum roofs rising from oxblood velvet lining, a huge round gold window glowing at the centre, tiny balconies and a spiralling staircase fitted into the case. The trunk rests on an empty stone promenade above a pale turquoise sea, its brass corners and leather handle visibly human-sized against the impossible interior. Three-quarter architectural cutaway, open lid forms a tall dark backdrop, the miniature hotel fills the composition. Surreal adult storybook illustration, precise architectural ink and thick tactile gouache, petrol blue, plum, butter yellow and warm ivory, early morning light, no people --v 9 --ar 4:5
+```
+
+- **Original Creator:** [@tisch_eins](https://x.com/tisch_eins/status/2131645245448237065) · Likes: 6 · Views: 195
+- **[Try this prompt on Nereo →](https://www.nereo.io/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=026-travelling-trunk-gothic-hotel-cutaway)**
+
+### Stylized Illustration (6)
+
+#### 1. Loose Oversized Watercolor Drift Wash
+
+![Loose Oversized Watercolor Drift Wash](assets/cases/028-loose-watercolor-drift-wash.webp)
+
+**Prompt:**
+
+```text
+Abstract watercolor wash of a [subject], loose oversized brushstrokes, broad flowing color shapes, minimal detail, soft pigment bleeding, expressive wet-on-wet texture, simplified forms, airy composition, no linework, no outlines, white background
+```
+
+- **Placeholders:** `{{subject}}`
+- **Original Creator:** [@azed_ai](https://x.com/azed_ai/status/2130981390586155505) · Likes: 297 · Views: 10,018
+- **[Try this prompt on Nereo →](https://www.nereo.io/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=028-loose-watercolor-drift-wash)**
+
+#### 2. Fragmented Identity Geometric Fine-Art Portrait
+
+![Fragmented Identity Geometric Fine-Art Portrait](assets/cases/029-fragmented-identity-red-umbrella.webp)
+
+**Prompt:**
+
+```text
+An experimental fine art portrait of a young woman holding a vivid red umbrella divided into several floating geometric fragments, each fragment revealing a different angle or subtle expression, realistic facial proportions preserved, delicate spatial separation, carefully controlled shadows, muted cinematic color palette, sophisticated conceptual photography.
+```
+
+- **Original Creator:** [@AllaAisling](https://x.com/AllaAisling/status/2131499766001357233) · Likes: 147 · Views: 3,956
+- **[Try this prompt on Nereo →](https://www.nereo.io/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=029-fragmented-identity-red-umbrella)**
+
+#### 3. Continuous One-Line Dancer & Vermilion Stroke
+
+![Continuous One-Line Dancer & Vermilion Stroke](assets/cases/030-continuous-one-line-dancer.webp)
+
+**Prompt:**
+
+```text
+an elegant contemporary dancer captured in a graceful expressive pose, drawn entirely with one uninterrupted black line, fluid sweeping curves, minimal continuous contour drawing, a single abstract vermilion brushstroke suggesting her dress, vast white negative space, refined minimalist fine art --ar 1:1 --v 9
+```
+
+- **Original Creator:** [@Artedeingenio](https://x.com/Artedeingenio/status/2131382550262407333) · Likes: 69 · Views: 2,702
+- **[Try this prompt on Nereo →](https://www.nereo.io/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=030-continuous-one-line-dancer)**
+
+#### 4. Neon Noir Dreamscape Surreal Paradox
+
+![Neon Noir Dreamscape Surreal Paradox](assets/cases/031-neon-noir-dreamscape-paradox.webp)
+
+**Prompt:**
+
+```text
+[SUBJECT] depicted in a Neon Noir Dreamscape Paradox, where surreal urban visions collide with pulsing neon colors. Infuse the scene with a dramatic mix of [COLOR1] and [COLOR2] that defy time and logic
+```
+
+- **Placeholders:** `{{SUBJECT}}`, `{{COLOR1}}`, `{{COLOR2}}`
+- **Original Creator:** [@LudovicCreator](https://x.com/LudovicCreator/status/2131388554949296360) · Likes: 52 · Views: 1,330
+- **[Try this prompt on Nereo →](https://www.nereo.io/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=031-neon-noir-dreamscape-paradox)**
+
+#### 5. Magical Children's Book Floating Story Worlds
+
+![Magical Children's Book Floating Story Worlds](assets/cases/032-magical-childrens-book-floating-worlds.webp)
+
+**Prompt:**
+
+```text
+a girl lying on a rug reading a book, with scenes from the story floating above her castles, stars, whales illustrated in soft pastel tones with delicate pencil and airbrush details, magical and poetic children's book style --v 9
+```
+
+- **Original Creator:** [@Artedeingenio](https://x.com/Artedeingenio/status/2130766174203883543) · Likes: 44 · Views: 4,842
+- **[Try this prompt on Nereo →](https://www.nereo.io/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=032-magical-childrens-book-floating-worlds)**
+
+#### 6. Golden Hour Japanese Anime School Staircase
+
+![Golden Hour Japanese Anime School Staircase](assets/cases/033-sunlit-anime-school-staircase.webp)
+
+**Prompt:**
+
+```text
+Japanese anime style, Medium shot, School building staircase landing after school with the setting sun streaming in through the window and dust dancing in the streaks of light, backlighting through the window to emphasize the silhouette, ultra-detailed landscape with lush depiction of forests, moss-covered stones, and weathered wooden textures, delicate play of light and shadow filtered through dense foliage and soft mist, warm ambient lighting that captures nostalgic atmosphere, dynamic sunlight shifting with the time of day, expressive cloudscapes with gentle gradients from pale blue to rich orange and deep violet, atmospheric perspective with fading colors and softened contrasts to convey depth and moisture in the air, subtle glow of light particles floating in humid environments, natural integration of vegetation entwined with aging architecture, lifelike rendering of everyday objects such as worn signboards, rustic pottery, and faded posters, cinematic composition that skillfully uses negative space to evoke emotional depth, intricate details in shadows and light reflections on water surfaces, glass panes, and dew-covered leaves, painterly yet realistic brushwork that enhances texture and material presence, immersive and story-rich background art style
+```
+
+- **Original Creator:** [@old_pgmrs_will](https://x.com/old_pgmrs_will/status/2131032909679304998) · Likes: 8 · Views: 755
+- **[Try this prompt on Nereo →](https://www.nereo.io/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=033-sunlit-anime-school-staircase)**
+
+## Contributing
+
+Have a great prompt or visual showcase? Submit a new case using the [Submit Case Issue Template](.github/ISSUE_TEMPLATE/submit-case.yml) or open a Pull Request.
+
+## Credits & Attribution
+
+All original prompts and showcase visuals are credited to their respective creators on X. See [CREDITS.md](CREDITS.md) for the full creator directory and attribution policy.
+
+Using an AI coding agent or MCP? Read [llms-install.md](llms-install.md) for agent integration.
+
+## License
+
+Curated documentation and prompt metadata are licensed under [CC BY 4.0](LICENSE). See [NOTICE](NOTICE) for third-party attribution details.

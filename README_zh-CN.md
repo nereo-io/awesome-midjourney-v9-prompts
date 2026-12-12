@@ -1,0 +1,559 @@
+[English](README.md) · **简体中文** · [繁體中文](README_zh-TW.md) · [日本語](README_ja.md) · [한국어](README_ko.md) · [Español](README_es.md) · [Português](README_pt.md) · [Deutsch](README_de.md) · [Français](README_fr.md) · [Русский](README_ru.md) · [Türkçe](README_tr.md)
+
+# 精选 Midjourney v9 提示词与实战案例库
+
+精选 X 社区高赞 **Midjourney v9** 实战提示词，附带高清预览图、可替换占位符与原作者真实署名 — 可在 **[Nereo 官网](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)** 一键在线生图。
+
+**[立即在 Nereo 在线体验 Midjourney v9 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)** · [打开 Nereo AI 生图工作台](https://www.nereo.io/zh/text-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)
+
+共收录 **38** 个精选案例 · 覆盖 **7** 个场景分类 · 更新日期：**2026-12-12** · 协议：**CC BY 4.0**
+
+## 目录导航
+
+- [快速开始](#快速开始)
+- [精选提示词案例](#精选提示词案例)
+  - [商业人像与杂志大片 (6)](#商业人像与杂志大片-6)
+  - [商业与广告摄影 (4)](#商业与广告摄影-4)
+  - [电影感与科幻场景 (7)](#电影感与科幻场景-7)
+  - [海报设计与字体排版 (5)](#海报设计与字体排版-5)
+  - [角色与概念设计 (5)](#角色与概念设计-5)
+  - [建筑与室内空间 (5)](#建筑与室内空间-5)
+  - [风格化插画与艺术 (6)](#风格化插画与艺术-6)
+- [参与贡献](#参与贡献)
+- [致谢与署名](#致谢与署名)
+- [开源协议](#开源协议)
+
+## 快速开始
+
+1. 打开 **[Nereo Midjourney v9 在线生图页](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=quickstart&utm_campaign=oss_midjourney_v9)**（无需本地部署或排队）。
+2. 复制下方任意案例的提示词，将 `{{BRAND_NAME}}` 等占位符替换为你的主题或产品名。
+3. 一键生成高清成图，还可继续使用 [图生图编辑](https://www.nereo.io/zh/image-to-image?utm_source=github&utm_medium=quickstart&utm_campaign=oss_midjourney_v9) 或浏览全部 [Nereo AI 模型](https://www.nereo.io/zh/ai-models?utm_source=github&utm_medium=quickstart&utm_campaign=oss_midjourney_v9)。
+
+## 精选提示词案例
+
+### 商业人像与杂志大片 (6)
+
+#### 1. 90年代复古网球俱乐部运动时尚大片
+
+![90年代复古网球俱乐部运动时尚大片](assets/cases/001-90s-tennis-club-editorial.webp)
+
+**提示词:**
+
+```text
+[Subject, outfit and candid courtside gesture], vintage American tennis club fashion editorial, Nike heritage sportswear campaign meets 90s lifestyle photography, faded green painted benches, terracotta-red hardcourt, chain-link fencing and old court lights against a muted blue sky, direct afternoon sunlight, crisp natural shadows, warm sun-kissed skin tones, slightly faded colors, subtle 35mm film grain, realistic skin and cotton textures, close low-angle framing, off-duty confidence, unstaged moment between sets --ar 4:5 --raw
+```
+
+- **可替换变量:** `{{Subject, outfit and candid courtside gesture}}`
+- **原作者:** [@MayorKingAI](https://x.com/MayorKingAI/status/2131372089902825533) · 点赞：183 · 浏览：5,820
+- **[在 Nereo 试跑此提示词 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=001-90s-tennis-club-editorial)**
+
+#### 2. 微距金色侧光雀斑双眸特写人像
+
+![微距金色侧光雀斑双眸特写人像](assets/cases/002-macro-freckles-golden-sunlight.webp)
+
+**提示词:**
+
+```text
+Close-up photograph of both eyes and the bridge of the nose of a young woman with dense freckles, amber brown eyes, strands of auburn hair crossing one eye, low golden sunlight from the side making the iris glow, visible pores and peach fuzz, 100mm macro lens, natural film colour
+```
+
+- **原作者:** [@Nishit_alt](https://x.com/Nishit_alt/status/2131107092476162224) · 点赞：107 · 浏览：5,502
+- **[在 Nereo 试跑此提示词 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=002-macro-freckles-golden-sunlight)**
+
+#### 3. 富士 X100V 第一视角餐厅举杯抓拍
+
+![富士 X100V 第一视角餐厅举杯抓拍](assets/cases/003-candid-fujifilm-restaurant-toast.webp)
+
+**提示词:**
+
+```text
+a happy young taiwan woman with neatly styled short hair, the wind in her hair, a loose white pleated silk dress, holds a glass of white wine in her hand, holding the hand of a man in a suit in restaurant (the camera shows the man in the suit from a first-person perspective, a shot from the point where they are holding hands), looking at the camera and smiling heartily. Setting: realistic live color photography, happy moment effect, high contrast, emotional, candid shot, fashion photography, cinematic lighting, dramatic backlight, shallow depth of field, strong bokeh, high resolution, fine film grain, Fujifilm X100V, 35mm lens
+```
+
+- **原作者:** [@BubbleBrain](https://x.com/BubbleBrain/status/2131225057536139659) · 点赞：83 · 浏览：3,422
+- **[在 Nereo 试跑此提示词 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=003-candid-fujifilm-restaurant-toast)**
+
+#### 4. 4K 毛孔级真实皮肤与单反自然光人像（--thinking）
+
+![4K 毛孔级真实皮肤与单反自然光人像（--thinking）](assets/cases/035-4k-skin-texture-wizard-thinking.webp)
+
+**提示词:**
+
+```text
+Gandalf wearing wizard hat in Lord of the Rings. Real human detailed natural looking skin and textures, visible pores, freckles, fine lines, small blemishes, subtle acne and pimple marks, scars, pore level detail, skin grain, real skin tones, peach fuzz facial hair softly catching the light, and realistic highlights on the skin. Natural outdoor lighting emphasise facial features. Photo taken on full-frame Canon DSLR camera with 85mm f/1.4 lens. --ar 3:2 --raw --stylize 150 --hd --thinking --v 9
+```
+
+- **原作者:** [@michaelrabone](https://x.com/michaelrabone/status/2130920459017322748) · 点赞：60 · 浏览：3,415
+- **[在 Nereo 试跑此提示词 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=035-4k-skin-texture-wizard-thinking)**
+
+#### 5. 单色赛博高光银发棚拍人像
+
+![单色赛博高光银发棚拍人像](assets/cases/006-monochrome-cyberpunk-gloss-portrait.webp)
+
+**提示词:**
+
+```text
+A hyperrealistic portrait of a sinister woman with piercing white eyes, sculpted silver-white hair, and a glossy black dress. Her lips are painted in lustrous black, set against a minimalist black background. The overall aesthetic is monochromatic, highly stylized, futuristic, and cyberpunk, with dramatic cinematic lighting and intricate textural detail --chaos 34 --ar 9:16 --v 9
+```
+
+- **原作者:** [@themacrosift](https://x.com/themacrosift/status/2130750260935012587) · 点赞：19 · 浏览：476
+- **[在 Nereo 试跑此提示词 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=006-monochrome-cyberpunk-gloss-portrait)**
+
+#### 6. 冬日雪松林祖母绿大衣与赤狐人像大片
+
+![冬日雪松林祖母绿大衣与赤狐人像大片](assets/cases/004-snowy-pine-forest-red-fox-editorial.webp)
+
+**提示词:**
+
+```text
+A striking woman with flowing copper-red hair and warm hazel eyes smiling confidently over her shoulder in a sunlit snowy pine forest, wearing a stylish fitted emerald green winter coat with soft faux-fur trim, leather gloves and gold hoop earrings, a fluffy red fox sitting calmly beside her on a snow-dusted trail looking toward the camera, golden afternoon sunlight catching her hair and creating a soft bokeh glow on the snow, classy glamorous winter portrait, cinematic lighting, photorealistic, ultra detailed 8k. No houses or buildings. No text. Vertical 9:16.
+```
+
+- **原作者:** [@JasonHeatony7](https://x.com/JasonHeatony7/status/2131293934580113666) · 点赞：16 · 浏览：360
+- **[在 Nereo 试跑此提示词 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=004-snowy-pine-forest-red-fox-editorial)**
+
+### 商业与广告摄影 (4)
+
+#### 1. 故障艺术像素崩解棚拍人像（--thinking）
+
+![故障艺术像素崩解棚拍人像（--thinking）](assets/cases/034-glitchcore-fragmented-pixels-thinking.webp)
+
+**提示词:**
+
+```text
+Dua Lipa exploding with regression degradation glitch distortion digital decay and broken fragmented pixels, white background --ar 3:4 --raw --stylize 150 --hd --thinking --v 9
+```
+
+- **原作者:** [@michaelrabone](https://x.com/michaelrabone/status/2131358433374790112) · 点赞：1,389 · 浏览：49,776
+- **[在 Nereo 试跑此提示词 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=034-glitchcore-fragmented-pixels-thinking)**
+
+#### 2. 语义三角定位法：外太阳系冰巨星光学实拍感
+
+![语义三角定位法：外太阳系冰巨星光学实拍感](assets/cases/036-semantic-triangulation-ice-giant.webp)
+
+**提示词:**
+
+```text
+full-disk outer-system ice giant, smooth methane-blue and deep cobalt atmosphere, broad low-contrast cyan gradients, soft indigo shadow fields, thin high-altitude haze, very subtle wide atmospheric bands with no sharp edges; white drifting methane-ice clouds stretched into elongated cold streaks by high-speed wind shear, faint cold storm smear only; soft global shading with no directional light source, cold-only illumination, clean optics, photoreal atmospheric volume, soft cold gradients; strict cold palette limited to blue, cyan, white and indigo.
+```
+
+- **原作者:** [@NEXUS_TO_NOVA](https://x.com/NEXUS_TO_NOVA/status/2131029386128228520) · 点赞：35 · 浏览：1,751
+- **[在 Nereo 试跑此提示词 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=036-semantic-triangulation-ice-giant)**
+
+#### 3. 超级微距黑白蜗牛与水珠光影（--thinking）
+
+![超级微距黑白蜗牛与水珠光影（--thinking）](assets/cases/037-macro-bw-snail-water-droplets.webp)
+
+**提示词:**
+
+```text
+Super macro close-up black and white photo of a snail with water droplets --ar 3:2 --raw --stylize 250 --hd --thinking --v 9
+```
+
+- **原作者:** [@michaelrabone](https://x.com/michaelrabone/status/2131698083427975645) · 点赞：12 · 浏览：551
+- **[在 Nereo 试跑此提示词 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=037-macro-bw-snail-water-droplets)**
+
+#### 4. 北窗冷光中悬浮的奶油薄纱酒红丝绣高定礼服
+
+![北窗冷光中悬浮的奶油薄纱酒红丝绣高定礼服](assets/cases/005-floating-couture-tulle-gown.webp)
+
+**提示词:**
+
+```text
+Ethereal concept art, a floor-length gown floating unsupported in a shaft of cold north-window light, no mannequin and no hanger — the dress holds itself upright, inside it, pale light and drifting mist instead of a body, four sheer cream tulle tiers, the fabric so thin the light passes clean through and the far side glows, opacity deepening from pale cream at the waist to warm ivory at the hem, the gown is cream, but three things are deep wine: the duchess satin bow at the nape, the ribbon binding each tier, and the embroidered butterflies trailing across the tulle, single-strand silk-thread embroidery in wine, plum and antique gold, apple-blossom sprigs with gold bead stamens catching sparks of light, thin veils of fog drifting around the hem, dust motes suspended in the beams, deep slate-blue plaster wall behind, wooden floor falling into shadow, 85mm, f/8, ultra-fine fabric detail, cream and wine against cold blue, quiet and orphic --ar 2:3 --stylize 450
+```
+
+- **原作者:** [@binyuan_ai](https://x.com/binyuan_ai/status/2131180999526740161) · 点赞：0 · 浏览：42
+- **[在 Nereo 试跑此提示词 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=005-floating-couture-tulle-gown)**
+
+### 电影感与科幻场景 (7)
+
+#### 1. 1950年代 Super Panavision 70 胶片电影剧照模板
+
+![1950年代 Super Panavision 70 胶片电影剧照模板](assets/cases/007-1950s-super-panavision-cinema.webp)
+
+**提示词:**
+
+```text
+Screengrab from a fictional 1950s film, [Character], [Action], [Camera], [Angle], [Lighting], [Color]. Live-action 1950s color cinema, Super Panavision 70 look, practical sets, fine film grain, subtle halation and natural skin texture. --ar 16:9 --raw
+```
+
+- **可替换变量:** `{{Character}}`, `{{Action}}`, `{{Camera}}`, `{{Angle}}`, `{{Lighting}}`, `{{Color}}`
+- **原作者:** [@MayorKingAI](https://x.com/MayorKingAI/status/2131075710697779275) · 点赞：411 · 浏览：12,463
+- **[在 Nereo 试跑此提示词 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=007-1950s-super-panavision-cinema)**
+
+#### 2. 1980年代科幻电影剧照：凝望土星环的宇航员
+
+![1980年代科幻电影剧照：凝望土星环的宇航员](assets/cases/008-1980s-scifi-astronaut-saturn-window.webp)
+
+**提示词:**
+
+```text
+An authentic cinematic film still of a weary female astronaut sitting beside the observation window of an aging spacecraft, silently watching Saturn's rings, condensation on the glass, intimate profile shot, authentic 1980s science fiction cinematography, practical special effects, physical production design, petroleum-blue and burnt-copper tones, deep charcoal shadows, warm ivory highlights, anamorphic Panavision lenses, Kodak 35mm film, organic film grain, subtle halation, realistic imperfect textures, natural acting, understated cinematic lighting --ar 16:9 --hd
+```
+
+- **原作者:** [@92digitalartArt](https://x.com/92digitalartArt/status/2130997162821513661) · 点赞：51 · 浏览：1,245
+- **[在 Nereo 试跑此提示词 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=008-1980s-scifi-astronaut-saturn-window)**
+
+#### 3. 电影感东京雨夜霓虹街景与橱窗倒影
+
+![电影感东京雨夜霓虹街景与橱窗倒影](assets/cases/009-tokyo-neon-rain-night-street.webp)
+
+**提示词:**
+
+```text
+Cinematic night street in Tokyo, neon light from signs on buildings, reflection off window --chaos 15 --ar 16:9 --raw --profile e6p12fm --stylize 200 --hd --v 9
+```
+
+- **原作者:** [@jamesyeung18](https://x.com/jamesyeung18/status/2131717382729277779) · 点赞：30 · 浏览：769
+- **[在 Nereo 试跑此提示词 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=009-tokyo-neon-rain-night-street)**
+
+#### 4. 1990年代科幻电影剧照：降临荒芜异星巨构
+
+![1990年代科幻电影剧照：降临荒芜异星巨构](assets/cases/010-1990s-scifi-alien-planet-arrival.webp)
+
+**提示词:**
+
+```text
+An authentic cinematic film still of a 32-year-old female astronaut with short dark brown hair, pale olive skin and a small scar above her left eyebrow, wearing a weathered ivory spacesuit with dark teal panels, stepping down the metal ramp of her spacecraft onto a desolate alien planet, enormous unidentified structures emerging from the distant fog, ground-level full-body wide shot, authentic 1990s science fiction cinema, practical special effects, physical production design, desaturated petroleum-blue and muted-bronze tones, deep charcoal shadows, lunar-silver highlights, Panavision anamorphic lenses, Kodak 35mm film, organic film grain, subtle optical halation, realistic imperfect textures, natural acting, understated cinematic lighting, ultra-photorealistic --ar 16:9 --hd
+```
+
+- **原作者:** [@92digitalartArt](https://x.com/92digitalartArt/status/2131039962116112598) · 点赞：17 · 浏览：452
+- **[在 Nereo 试跑此提示词 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=010-1990s-scifi-alien-planet-arrival)**
+
+#### 5. 1970年代复古模块化飞船控制舱室内景
+
+![1970年代复古模块化飞船控制舱室内景](assets/cases/011-1970s-modular-spaceship-interior.webp)
+
+**提示词:**
+
+```text
+cramped modular spaceship interior, bolted panel walls, moulded white fibreglass shells, grid signage and stencilled labels, a worker mid-task at a control console, warm practical work light, worn surfaces, 1970s sci-fi film still --ar 16:9 --sref 1999499033 --sw 150 --v 9 --raw
+```
+
+- **原作者:** [@D_the_Designer](https://x.com/D_the_Designer/status/2130813493347856838) · 点赞：13 · 浏览：460
+- **[在 Nereo 试跑此提示词 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=011-1970s-modular-spaceship-interior)**
+
+#### 6. 《清明上河图》宋代虹桥市井历史实景重建
+
+![《清明上河图》宋代虹桥市井历史实景重建](assets/cases/012-song-dynasty-qingming-festival.webp)
+
+**提示词:**
+
+```text
+Along the River During the Qingming Festival, wooden rainbow bridge crowded with Song dynasty people, a cargo boat struggling to pass underneath, bustling market stalls, spring daylight, ultra detailed historical reconstruction --ar 16:9 --stylize 160 --v 9 --thinking
+```
+
+- **原作者:** [@Moneychin1990](https://x.com/Moneychin1990/status/2130802744911139126) · 点赞：9 · 浏览：390
+- **[在 Nereo 试跑此提示词 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=012-song-dynasty-qingming-festival)**
+
+#### 7. 分形无限镜黑洞多维反射（--sref 混合配方）
+
+![分形无限镜黑洞多维反射（--sref 混合配方）](assets/cases/038-fractal-infinity-mirror-black-hole.webp)
+
+**提示词:**
+
+```text
+a black hole reflected within a Fractal Infinity Mirror, creating endlessly repeating patterns and dimensions. Use shimmering black and white to produce a mesmerizing visual effect. --chaos 5 --ar 16:9 --raw --sref 2360416530::0.7 1005041335 2570294554::0.7 4083768204 --profile 8izhrk9 --sw 50 --v 9
+```
+
+- **原作者:** [@mberndtgen](https://x.com/mberndtgen/status/2131388288355152115) · 点赞：7 · 浏览：85
+- **[在 Nereo 试跑此提示词 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=038-fractal-infinity-mirror-black-hole)**
+
+### 海报设计与字体排版 (5)
+
+#### 1. 天体物理学家黑洞手绘科研笔记页
+
+![天体物理学家黑洞手绘科研笔记页](assets/cases/014-black-hole-astrophysics-notebook.webp)
+
+**提示词:**
+
+```text
+a magnificent theoretical physicist's artistic research notebook page investigating black holes, breathtaking central watercolor illustration of a gravitational singularity surrounded by a luminous distorted accretion disk, elegant spacetime curvature diagrams, handwritten mathematical equations, delicate orbital trajectories, gravitational lensing sketches, miniature thought experiments, expressive ink and graphite linework, deep indigo, black, amber and violet pigments, textured ivory paper, sophisticated fusion of astrophysics and fine art --ar 3:4 --v 9
+```
+
+- **原作者:** [@Artedeingenio](https://x.com/Artedeingenio/status/2131329187881349439) · 点赞：49 · 浏览：2,212
+- **[在 Nereo 试跑此提示词 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=014-black-hole-astrophysics-notebook)**
+
+#### 2. 火星地球化改造行星科学插画手账
+
+![火星地球化改造行星科学插画手账](assets/cases/015-mars-terraforming-field-notebook.webp)
+
+**提示词:**
+
+```text
+an exquisitely illustrated planetary scientist's field notebook page documenting the terraforming of Mars, magnificent central watercolor illustration of a futuristic greenhouse ecosystem inside a transparent dome, cross-sectional architectural diagrams, experimental botanical specimens, atmospheric processing systems, miniature Martian landscapes, handwritten research observations, chemical formulas and technical measurements, rich terracotta, turquoise and botanical green pigments, delicate ink and graphite drawings, textured ivory paper, sophisticated speculative science illustration --ar 3:4 --v 9
+```
+
+- **原作者:** [@Artedeingenio](https://x.com/Artedeingenio/status/2131329187881349439) · 点赞：49 · 浏览：2,212
+- **[在 Nereo 试跑此提示词 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=015-mars-terraforming-field-notebook)**
+
+#### 3. 1903年发明家工作台与完整可读报纸段落排版
+
+![1903年发明家工作台与完整可读报纸段落排版](assets/cases/013-1903-wright-brothers-workbench-newspaper.webp)
+
+**提示词:**
+
+```text
+A cluttered inventor's workbench in a wooden bicycle workshop in Dayton, Ohio, December 1903, lit by a single oil lamp and pale winter light from a frosted window. In the center, a large hand-drawn technical diagram of a biplane glider on yellowed paper, with labeled arrows reading "WING WARPING", "ELEVATOR" and "PROPELLER 8 FT", measurements in neat ink handwriting and a small cross-section of a wing. Next to it, a folded newspaper whose front page headline reads "THE SKY WAS ONLY THE START", followed by a fully readable paragraph: "Two brothers from Ohio claim a powered machine carried a man through the air for twelve seconds over the sands of Kitty Hawk. Few believe it. They say this is only the beginning." Scattered around: brass calipers, tiny screws, a spool of piano wire, wood shavings curling on the boards, a coffee cup leaving a ring stain on the diagram, a pair of round spectacles reflecting the lamp flame, and a small wooden propeller model with visible wood grain. Dust floating in the light beam, cracks in the varnish, fingerprints in the grease. Photorealistic, shot on a 50mm lens at f/2.8, shallow depth of field, warm amber and cold blue color contrast, museum-quality detail
+```
+
+- **原作者:** [@dvorahfr](https://x.com/dvorahfr/status/2130950427868844317) · 点赞：48 · 浏览：3,528
+- **[在 Nereo 试跑此提示词 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=013-1903-wright-brothers-workbench-newspaper)**
+
+#### 4. 黑白高对比度「浴火凤凰」文字图形海报
+
+![黑白高对比度「浴火凤凰」文字图形海报](assets/cases/016-phoenix-rising-typographic-poster.webp)
+
+**提示词:**
+
+```text
+Black-on-white typographic illustration, plain white background. The phrase "BURNING WAS NEVER MY END IT WAS MY METHOD" forms a rising phoenix with spread wings, the upswept wings built from bold flame-like stretched letters curving upward, the tail of trailing words streaming below, the crested head made of sharp ascending type, a few thin fire lines licking off the wing tips. Dramatic, epic, high contrast. --ar 16:9 --profile ez4s3cn --stylize 0 --hd --v 9
+```
+
+- **原作者:** [@umesh_ai](https://x.com/umesh_ai/status/2130874051778502736) · 点赞：15 · 浏览：1,440
+- **[在 Nereo 试跑此提示词 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=016-phoenix-rising-typographic-poster)**
+
+#### 5. 死神茶水间摸鱼与「World's Best Reaper」马克杯纪实摄影
+
+![死神茶水间摸鱼与「World's Best Reaper」马克杯纪实摄影](assets/cases/017-worlds-best-reaper-office-mug.webp)
+
+**提示词:**
+
+```text
+HD photo, fluorescent-lit office break room, Death taking a coffee break while reading a folded newspaper, keeping the newspaper in the right hand and a mug of coffee in the left hand, ceramic mug labeled "World's Best Reaper", coworkers microwaving lunch beside him without concern, Leica SL3, 50mm APO lens, Kodak Portra 800, dry humor, documentary realism --ar 17:22 --raw --stylize 250 --hd --thinking --v 9
+```
+
+- **原作者:** [@youseememiami](https://x.com/youseememiami/status/2131376583998927210) · 点赞：7 · 浏览：584
+- **[在 Nereo 试跑此提示词 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=017-worlds-best-reaper-office-mug)**
+
+### 角色与概念设计 (5)
+
+#### 1. 外星战场元帅全身概念角色设计
+
+![外星战场元帅全身概念角色设计](assets/cases/018-alien-battlefield-marshal-concept.webp)
+
+**提示词:**
+
+```text
+An alien battlefield marshal with a transparent cylindrical throat containing rapidly rotating vocal membranes, producing visible pressure ripples in dusty air. Four narrow eyes sit vertically along a reinforced facial ridge. Heavy charcoal skin contrasts with a delicate glasslike neck. One hand calmly rests on a sonic artillery staff. Ruined command platform, harsh sunlight, sharp environmental detail, authoritative full-body portrait.
+```
+
+- **原作者:** [@Alin_Reaper05](https://x.com/Alin_Reaper05/status/2131007674997207203) · 点赞：204 · 浏览：6,085
+- **[在 Nereo 试跑此提示词 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=018-alien-battlefield-marshal-concept)**
+
+#### 2. 铅笔与圆珠笔手绘多角度漫画角色设定表
+
+![铅笔与圆珠笔手绘多角度漫画角色设定表](assets/cases/019-manga-character-sheet-sketch.webp)
+
+**提示词:**
+
+```text
+Character sheet sketch of a [subject], featuring multiple angles and expressive facial variations, drawn in pencil and ballpoint pen on a clean white background. Soft pastel color palette, sharp linework, high contrast, hand-drawn manga style.
+```
+
+- **可替换变量:** `{{subject}}`
+- **原作者:** [@azed_ai](https://x.com/azed_ai/status/2131344046346158299) · 点赞：93 · 浏览：5,511
+- **[在 Nereo 试跑此提示词 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=019-manga-character-sheet-sketch)**
+
+#### 3. 虚幻引擎 5 风格巨型机甲步入远古森林遗迹
+
+![虚幻引擎 5 风格巨型机甲步入远古森林遗迹](assets/cases/020-giant-mechs-ancient-ruins-ue5.webp)
+
+**提示词:**
+
+```text
+A group of giant mechs, their metallic bodies covered in intricate designs and glowing blue lights, walk through the lush green grass near towering mountains, their massive feet causing ripples on the ground, as they approach an ancient ruin surrounded by dense forests, in the style of Unreal Engine 5.
+```
+
+- **原作者:** [@Alin_Reaper05](https://x.com/Alin_Reaper05/status/2130916631790465429) · 点赞：54 · 浏览：1,110
+- **[在 Nereo 试跑此提示词 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=020-giant-mechs-ancient-ruins-ue5)**
+
+#### 4. 金属暗金仪式面具与羽毛头饰侧面人像
+
+![金属暗金仪式面具与羽毛头饰侧面人像](assets/cases/021-ceremonial-gold-mask-headdress.webp)
+
+**提示词:**
+
+```text
+a side profile portrait of a person wearing a detailed, monstrous mask and an elaborate headdress against a plain, light blue background. the mask features a metallic gold and black lower half with a prominent mouth full of long, pointed, golden teeth. the upper half is blue and silver, with two dark, oval eye cutouts. the headdress is composed of golden straw like spikes extending outwards, topped with a voluminous, fluffy pink feather or wool element that stands tall. the person wears a dark high collared garment with red and gold text patterns. the lighting is soft and even, highlighting the textures of the mask and headdress. --chaos 17 --ar 9:16 --raw --profile rfrdv3o --stylize 1000 --hd --v 9
+```
+
+- **原作者:** [@bri_guy_ai](https://x.com/bri_guy_ai/status/2131045260348293492) · 点赞：48 · 浏览：1,613
+- **[在 Nereo 试跑此提示词 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=021-ceremonial-gold-mask-headdress)**
+
+#### 5. 精细排线钢笔画：异星崎岖地貌宇航探险者
+
+![精细排线钢笔画：异星崎岖地貌宇航探险者](assets/cases/022-exoplanet-crosshatch-explorer.webp)
+
+**提示词:**
+
+```text
+detailed illustration, fine lines and crosshatching, bizarre sci-fi rugged exoplanet otherworldly landscape, back view of explorer in spacesuit in foreground, nebulae sky --chaos 5 --ar 4:3 --v 9
+```
+
+- **原作者:** [@canyonmoongal](https://x.com/canyonmoongal/status/2130807803644379478) · 点赞：11 · 浏览：252
+- **[在 Nereo 试跑此提示词 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=022-exoplanet-crosshatch-explorer)**
+
+### 建筑与室内空间 (5)
+
+#### 1. 地中海意大利海滨小镇钢笔水彩城市速写
+
+![地中海意大利海滨小镇钢笔水彩城市速写](assets/cases/023-italian-coastal-village-sketch.webp)
+
+**提示词:**
+
+```text
+a charming Italian coastal village overlooking the Mediterranean, colorful weathered houses, narrow cobblestone streets, striped awnings, flower pots and a little Vespa, spontaneous travel sketchbook illustration, expressive black ink lines, loose watercolor washes, imperfect perspective, unfinished edges, delicate pencil annotations, warm textured ivory paper, authentic on-location urban sketching, Mediterranean summer atmosphere --ar 1:1 --v 9
+```
+
+- **原作者:** [@Artedeingenio](https://x.com/Artedeingenio/status/2130987337517785589) · 点赞：303 · 浏览：14,283
+- **[在 Nereo 试跑此提示词 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=023-italian-coastal-village-sketch)**
+
+#### 2. 周日清晨巴黎街角咖啡馆手绘速写
+
+![周日清晨巴黎街角咖啡馆手绘速写](assets/cases/024-parisian-corner-cafe-sketch.webp)
+
+**提示词:**
+
+```text
+a bustling Parisian corner café on a Sunday morning, elegant architecture, wicker chairs, people reading newspapers, waiters carrying coffee, loose pen and ink urban sketch, delicate watercolor splashes, playful irregular outlines, selective color accents, unfinished architectural details, beautiful negative space, authentic handmade sketchbook illustration on cream paper --ar 1:1 --v 9
+```
+
+- **原作者:** [@Artedeingenio](https://x.com/Artedeingenio/status/2130987337517785589) · 点赞：303 · 浏览：14,283
+- **[在 Nereo 试跑此提示词 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=024-parisian-corner-cafe-sketch)**
+
+#### 3. 阿姆斯特丹运河联排屋彩铅建筑速写
+
+![阿姆斯特丹运河联排屋彩铅建筑速写](assets/cases/025-amsterdam-canal-houses-sketch.webp)
+
+**提示词:**
+
+```text
+Amsterdam canal houses leaning slightly toward the water, charming bicycles, little bridges, flower baskets and boats, playful architectural sketchbook illustration entirely drawn with colored pencils and graphite, visible pencil strokes, layered crosshatching, irregular outlines, warm paper texture, cheerful pastel colors, charming imperfect perspective, spontaneous travel diary aesthetic --ar 1:1 --v 9
+```
+
+- **原作者:** [@Artedeingenio](https://x.com/Artedeingenio/status/2131313018554474516) · 点赞：85 · 浏览：3,514
+- **[在 Nereo 试跑此提示词 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=025-amsterdam-canal-houses-sketch)**
+
+#### 4. 炭笔巨构抽象建筑与一抹绯红大衣行者
+
+![炭笔巨构抽象建筑与一抹绯红大衣行者](assets/cases/027-charcoal-monumental-city-red-coat.webp)
+
+**提示词:**
+
+```text
+a solitary figure wearing a vivid red coat walking through an immense imaginary city drawn entirely in charcoal, monumental abstract architecture, distorted staircases, elongated shadows, rough expressive marks, smudged graphite, erased highlights, monochromatic palette with a single scarlet accent, atmospheric negative space, minimalist visual poetry, powerful contemporary fine art illustration --ar 1:1 --v 9
+```
+
+- **原作者:** [@Artedeingenio](https://x.com/Artedeingenio/status/2131004333877772472) · 点赞：42 · 浏览：2,408
+- **[在 Nereo 试跑此提示词 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=027-charcoal-monumental-city-red-coat)**
+
+#### 5. 复古旅行箱里的哥特海滨酒店建筑剖面插画
+
+![复古旅行箱里的哥特海滨酒店建筑剖面插画](assets/cases/026-travelling-trunk-gothic-hotel-cutaway.webp)
+
+**提示词:**
+
+```text
+An open petrol-blue travelling trunk containing a complete gothic seaside hotel, ivory towers and plum roofs rising from oxblood velvet lining, a huge round gold window glowing at the centre, tiny balconies and a spiralling staircase fitted into the case. The trunk rests on an empty stone promenade above a pale turquoise sea, its brass corners and leather handle visibly human-sized against the impossible interior. Three-quarter architectural cutaway, open lid forms a tall dark backdrop, the miniature hotel fills the composition. Surreal adult storybook illustration, precise architectural ink and thick tactile gouache, petrol blue, plum, butter yellow and warm ivory, early morning light, no people --v 9 --ar 4:5
+```
+
+- **原作者:** [@tisch_eins](https://x.com/tisch_eins/status/2131645245448237065) · 点赞：6 · 浏览：195
+- **[在 Nereo 试跑此提示词 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=026-travelling-trunk-gothic-hotel-cutaway)**
+
+### 风格化插画与艺术 (6)
+
+#### 1. 写意大笔触湿画法水彩晕染模板
+
+![写意大笔触湿画法水彩晕染模板](assets/cases/028-loose-watercolor-drift-wash.webp)
+
+**提示词:**
+
+```text
+Abstract watercolor wash of a [subject], loose oversized brushstrokes, broad flowing color shapes, minimal detail, soft pigment bleeding, expressive wet-on-wet texture, simplified forms, airy composition, no linework, no outlines, white background
+```
+
+- **可替换变量:** `{{subject}}`
+- **原作者:** [@azed_ai](https://x.com/azed_ai/status/2130981390586155505) · 点赞：297 · 浏览：10,018
+- **[在 Nereo 试跑此提示词 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=028-loose-watercolor-drift-wash)**
+
+#### 2. 悬浮几何碎片概念艺术人像（红伞）
+
+![悬浮几何碎片概念艺术人像（红伞）](assets/cases/029-fragmented-identity-red-umbrella.webp)
+
+**提示词:**
+
+```text
+An experimental fine art portrait of a young woman holding a vivid red umbrella divided into several floating geometric fragments, each fragment revealing a different angle or subtle expression, realistic facial proportions preserved, delicate spatial separation, carefully controlled shadows, muted cinematic color palette, sophisticated conceptual photography.
+```
+
+- **原作者:** [@AllaAisling](https://x.com/AllaAisling/status/2131499766001357233) · 点赞：147 · 浏览：3,956
+- **[在 Nereo 试跑此提示词 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=029-fragmented-identity-red-umbrella)**
+
+#### 3. 极简一笔画现代舞者与朱红笔触
+
+![极简一笔画现代舞者与朱红笔触](assets/cases/030-continuous-one-line-dancer.webp)
+
+**提示词:**
+
+```text
+an elegant contemporary dancer captured in a graceful expressive pose, drawn entirely with one uninterrupted black line, fluid sweeping curves, minimal continuous contour drawing, a single abstract vermilion brushstroke suggesting her dress, vast white negative space, refined minimalist fine art --ar 1:1 --v 9
+```
+
+- **原作者:** [@Artedeingenio](https://x.com/Artedeingenio/status/2131382550262407333) · 点赞：69 · 浏览：2,702
+- **[在 Nereo 试跑此提示词 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=030-continuous-one-line-dancer)**
+
+#### 4. 霓虹黑色电影超现实梦境悖论模板
+
+![霓虹黑色电影超现实梦境悖论模板](assets/cases/031-neon-noir-dreamscape-paradox.webp)
+
+**提示词:**
+
+```text
+[SUBJECT] depicted in a Neon Noir Dreamscape Paradox, where surreal urban visions collide with pulsing neon colors. Infuse the scene with a dramatic mix of [COLOR1] and [COLOR2] that defy time and logic
+```
+
+- **可替换变量:** `{{SUBJECT}}`, `{{COLOR1}}`, `{{COLOR2}}`
+- **原作者:** [@LudovicCreator](https://x.com/LudovicCreator/status/2131388554949296360) · 点赞：52 · 浏览：1,330
+- **[在 Nereo 试跑此提示词 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=031-neon-noir-dreamscape-paradox)**
+
+#### 5. 童话绘本风：书页上浮现城堡与鲸鱼的奇幻世界
+
+![童话绘本风：书页上浮现城堡与鲸鱼的奇幻世界](assets/cases/032-magical-childrens-book-floating-worlds.webp)
+
+**提示词:**
+
+```text
+a girl lying on a rug reading a book, with scenes from the story floating above her castles, stars, whales illustrated in soft pastel tones with delicate pencil and airbrush details, magical and poetic children's book style --v 9
+```
+
+- **原作者:** [@Artedeingenio](https://x.com/Artedeingenio/status/2130766174203883543) · 点赞：44 · 浏览：4,842
+- **[在 Nereo 试跑此提示词 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=032-magical-childrens-book-floating-worlds)**
+
+#### 6. 日式动画黄金夕阳放学后教学楼楼梯转角
+
+![日式动画黄金夕阳放学后教学楼楼梯转角](assets/cases/033-sunlit-anime-school-staircase.webp)
+
+**提示词:**
+
+```text
+Japanese anime style, Medium shot, School building staircase landing after school with the setting sun streaming in through the window and dust dancing in the streaks of light, backlighting through the window to emphasize the silhouette, ultra-detailed landscape with lush depiction of forests, moss-covered stones, and weathered wooden textures, delicate play of light and shadow filtered through dense foliage and soft mist, warm ambient lighting that captures nostalgic atmosphere, dynamic sunlight shifting with the time of day, expressive cloudscapes with gentle gradients from pale blue to rich orange and deep violet, atmospheric perspective with fading colors and softened contrasts to convey depth and moisture in the air, subtle glow of light particles floating in humid environments, natural integration of vegetation entwined with aging architecture, lifelike rendering of everyday objects such as worn signboards, rustic pottery, and faded posters, cinematic composition that skillfully uses negative space to evoke emotional depth, intricate details in shadows and light reflections on water surfaces, glass panes, and dew-covered leaves, painterly yet realistic brushwork that enhances texture and material presence, immersive and story-rich background art style
+```
+
+- **原作者:** [@old_pgmrs_will](https://x.com/old_pgmrs_will/status/2131032909679304998) · 点赞：8 · 浏览：755
+- **[在 Nereo 试跑此提示词 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=033-sunlit-anime-school-staircase)**
+
+## 参与贡献
+
+欢迎分享你的高质量案例！请通过 [案例投稿表单](.github/ISSUE_TEMPLATE/submit-case.yml) 提交 Issue 或直接发起 PR。
+
+## 致谢与署名
+
+本仓库所有案例均保留 X 原作者真实署名与原帖链接，完整创作者名单请查看 [CREDITS.md](CREDITS.md)。
+
+如果你在用 AI Agent 或 MCP 工作流，请查看 [llms-install.md](llms-install.md)。
+
+## 开源协议
+
+本仓库整理内容采用 [CC BY 4.0](LICENSE) 协议发布，第三方署名说明见 [NOTICE](NOTICE)。

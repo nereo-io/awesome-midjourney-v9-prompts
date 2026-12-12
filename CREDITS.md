@@ -1,0 +1,39 @@
+# Credits & Attribution — Midjourney v9 Prompts
+
+All prompts and preview images curated in this repository are credited to their original authors on X (Twitter).
+
+> Run these prompts online with [Midjourney v9 on Nereo](https://www.nereo.io/midjourney-v9?utm_source=github&utm_medium=credits&utm_campaign=oss_midjourney_v9).
+
+Total curated cases: **38** · Unique creators: **25**
+
+| Creator | X Profile | Cases | Featured Post |
+|---|---|---:|---|
+| `@Artedeingenio` | [https://x.com/Artedeingenio](https://x.com/Artedeingenio) | 8 | [Italian Coastal Village Watercolor Urban Sketch](https://x.com/Artedeingenio/status/2130987337517785589) |
+| `@michaelrabone` | [https://x.com/michaelrabone](https://x.com/michaelrabone) | 3 | [Glitchcore Fragmented Pixels Portrait (--thinking)](https://x.com/michaelrabone/status/2131358433374790112) |
+| `@92digitalartArt` | [https://x.com/92digitalartArt](https://x.com/92digitalartArt) | 2 | [1980s Sci-Fi Astronaut Watching Saturn's Rings](https://x.com/92digitalartArt/status/2130997162821513661) |
+| `@Alin_Reaper05` | [https://x.com/Alin_Reaper05](https://x.com/Alin_Reaper05) | 2 | [Alien Battlefield Marshal Full-Body Concept](https://x.com/Alin_Reaper05/status/2131007674997207203) |
+| `@azed_ai` | [https://x.com/azed_ai](https://x.com/azed_ai) | 2 | [Loose Oversized Watercolor Drift Wash](https://x.com/azed_ai/status/2130981390586155505) |
+| `@MayorKingAI` | [https://x.com/MayorKingAI](https://x.com/MayorKingAI) | 2 | [1950s Super Panavision 70 Color Film Still](https://x.com/MayorKingAI/status/2131075710697779275) |
+| `@AllaAisling` | [https://x.com/AllaAisling](https://x.com/AllaAisling) | 1 | [Fragmented Identity Geometric Fine-Art Portrait](https://x.com/AllaAisling/status/2131499766001357233) |
+| `@binyuan_ai` | [https://x.com/binyuan_ai](https://x.com/binyuan_ai) | 1 | [Floating Cream Tulle & Wine Silk Couture Gown](https://x.com/binyuan_ai/status/2131180999526740161) |
+| `@bri_guy_ai` | [https://x.com/bri_guy_ai](https://x.com/bri_guy_ai) | 1 | [Ceremonial Gold Mask & Feathered Headdress](https://x.com/bri_guy_ai/status/2131045260348293492) |
+| `@BubbleBrain` | [https://x.com/BubbleBrain](https://x.com/BubbleBrain) | 1 | [Candid Fujifilm X100V First-Person Dinner Toast](https://x.com/BubbleBrain/status/2131225057536139659) |
+| `@canyonmoongal` | [https://x.com/canyonmoongal](https://x.com/canyonmoongal) | 1 | [Crosshatched Sci-Fi Exoplanet Explorer](https://x.com/canyonmoongal/status/2130807803644379478) |
+| `@D_the_Designer` | [https://x.com/D_the_Designer](https://x.com/D_the_Designer) | 1 | [1970s Retro Modular Spaceship Control Deck](https://x.com/D_the_Designer/status/2130813493347856838) |
+| `@dvorahfr` | [https://x.com/dvorahfr](https://x.com/dvorahfr) | 1 | [1903 Inventor Workbench & Full Newspaper Copy](https://x.com/dvorahfr/status/2130950427868844317) |
+| `@jamesyeung18` | [https://x.com/jamesyeung18](https://x.com/jamesyeung18) | 1 | [Cinematic Tokyo Neon Night Street Reflections](https://x.com/jamesyeung18/status/2131717382729277779) |
+| `@JasonHeatony7` | [https://x.com/JasonHeatony7](https://x.com/JasonHeatony7) | 1 | [Winter Pine Forest Emerald Coat & Red Fox](https://x.com/JasonHeatony7/status/2131293934580113666) |
+| `@LudovicCreator` | [https://x.com/LudovicCreator](https://x.com/LudovicCreator) | 1 | [Neon Noir Dreamscape Surreal Paradox](https://x.com/LudovicCreator/status/2131388554949296360) |
+| `@mberndtgen` | [https://x.com/mberndtgen](https://x.com/mberndtgen) | 1 | [Fractal Infinity Mirror Black Hole (--sref Mix)](https://x.com/mberndtgen/status/2131388288355152115) |
+| `@Moneychin1990` | [https://x.com/Moneychin1990](https://x.com/Moneychin1990) | 1 | [Song Dynasty Rainbow Bridge Historical Epic](https://x.com/Moneychin1990/status/2130802744911139126) |
+| `@NEXUS_TO_NOVA` | [https://x.com/NEXUS_TO_NOVA](https://x.com/NEXUS_TO_NOVA) | 1 | [Semantic Triangulation Outer-System Ice Giant](https://x.com/NEXUS_TO_NOVA/status/2131029386128228520) |
+| `@Nishit_alt` | [https://x.com/Nishit_alt](https://x.com/Nishit_alt) | 1 | [Macro Golden Sunlight Freckles Portrait](https://x.com/Nishit_alt/status/2131107092476162224) |
+| `@old_pgmrs_will` | [https://x.com/old_pgmrs_will](https://x.com/old_pgmrs_will) | 1 | [Golden Hour Japanese Anime School Staircase](https://x.com/old_pgmrs_will/status/2131032909679304998) |
+| `@themacrosift` | [https://x.com/themacrosift](https://x.com/themacrosift) | 1 | [Monochrome Sculpted Silver Hair Studio Portrait](https://x.com/themacrosift/status/2130750260935012587) |
+| `@tisch_eins` | [https://x.com/tisch_eins](https://x.com/tisch_eins) | 1 | [Travelling Trunk Gothic Seaside Hotel Cutaway](https://x.com/tisch_eins/status/2131645245448237065) |
+| `@umesh_ai` | [https://x.com/umesh_ai](https://x.com/umesh_ai) | 1 | [Phoenix Rising Black-on-White Typographic Poster](https://x.com/umesh_ai/status/2130874051778502736) |
+| `@youseememiami` | [https://x.com/youseememiami](https://x.com/youseememiami) | 1 | [Office Break Room "World's Best Reaper" Photo](https://x.com/youseememiami/status/2131376583998927210) |
+
+## Attribution & Removal Policy
+
+If you are an original creator and want your prompt updated, re-attributed, or removed, please open a GitHub issue referencing your post URL and we will act promptly.
