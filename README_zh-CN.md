@@ -6,7 +6,7 @@
 
 **[立即在 Nereo 在线体验 Midjourney v9 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)** · [打开 Nereo AI 生图工作台](https://www.nereo.io/zh/text-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)
 
-共收录 **51** 个精选案例 · 覆盖 **7** 个场景分类 · 更新日期：**2026-12-15** · 协议：**CC BY 4.0**
+共收录 **52** 个精选案例 · 覆盖 **7** 个场景分类 · 更新日期：**2026-12-15** · 协议：**CC BY 4.0**
 
 ## 目录导航
 
@@ -18,7 +18,7 @@
   - [海报设计与字体排版 (5)](#海报设计与字体排版-5)
   - [角色与概念设计 (6)](#角色与概念设计-6)
   - [建筑与室内空间 (5)](#建筑与室内空间-5)
-  - [风格化插画与艺术 (10)](#风格化插画与艺术-10)
+  - [风格化插画与艺术 (11)](#风格化插画与艺术-11)
 - [参与贡献](#参与贡献)
 - [致谢与署名](#致谢与署名)
 - [开源协议](#开源协议)
@@ -587,7 +587,7 @@ An open petrol-blue travelling trunk containing a complete gothic seaside hotel,
 - **原作者:** [@tisch_eins](https://x.com/tisch_eins/status/2131645245448237065) · 点赞：6 · 浏览：195
 - **[在 Nereo 试跑此提示词 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=026-travelling-trunk-gothic-hotel-cutaway)**
 
-### 风格化插画与艺术 (10)
+### 风格化插画与艺术 (11)
 
 #### 1. 写意大笔触湿画法水彩晕染模板
 
@@ -723,6 +723,19 @@ anime film still. cyberpunk mystery. {{SUBJECT}}, detailed hand-painted backgrou
 - **可替换变量:** `{{SUBJECT}}`
 - **原作者:** [@92digitalartArt](https://x.com/92digitalartArt/status/2132813322785288687) · 点赞：21 · 浏览：506
 - **[在 Nereo 试跑此提示词 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=050-1990s-cyberpunk-mystery-anime-still)**
+
+#### 11. 1990s 独立另类动画插画：雨夜电车与风衣口袋涌出的退潮细沙
+
+![1990s 独立另类动画插画：雨夜电车与风衣口袋涌出的退潮细沙](assets/cases/052-1990s-alt-cartoon-tram-pocket-tide.webp)
+
+**提示词:**
+
+```text
+Bea, a 40-year-old tram commuter with a blunt dark bob, tortoiseshell glasses and a plum raincoat over a lime turtleneck, on a wet city tram with peach seats and a strange coat pocket, long low view down the tram aisle as a curling tongue of sand spills from Bea's open pocket and stops at three pairs of startled passengers' shoes, original 1990s alternative cartoon, angular graphic shapes, dry dark outlines, dusty plum and lime against rain-blue, wide peach flats, minimal facial lines, single complete illustration, no lettering, no logos, no watermark --v 9 --ar 4:5
+```
+
+- **原作者:** [@tisch_eins](https://x.com/tisch_eins/status/2132732424417050679) · 点赞：20 · 浏览：615
+- **[在 Nereo 试跑此提示词 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=052-1990s-alt-cartoon-tram-pocket-tide)**
 
 ## 参与贡献
 

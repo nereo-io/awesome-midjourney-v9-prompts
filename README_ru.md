@@ -6,7 +6,7 @@
 
 **[Попробовать Midjourney v9 онлайн в Nereo →](https://www.nereo.io/ru/midjourney-v9?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)** · [Открыть генератор изображений Nereo](https://www.nereo.io/ru/text-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)
 
-**51** отобранных кейсов · **7** категорий · Обновлено: **2026-12-15** · Лицензия: **CC BY 4.0**
+**52** отобранных кейсов · **7** категорий · Обновлено: **2026-12-15** · Лицензия: **CC BY 4.0**
 
 ## Содержание
 
@@ -18,7 +18,7 @@
   - [Постеры и типографика (5)](#постеры-и-типографика-5)
   - [Дизайн персонажей и концепт-арт (6)](#дизайн-персонажей-и-концепт-арт-6)
   - [Архитектура и интерьер (5)](#архитектура-и-интерьер-5)
-  - [Стилизованная иллюстрация (10)](#стилизованная-иллюстрация-10)
+  - [Стилизованная иллюстрация (11)](#стилизованная-иллюстрация-11)
 - [Как внести вклад](#как-внести-вклад)
 - [Благодарности и авторство](#благодарности-и-авторство)
 - [Лицензия](#лицензия)
@@ -587,7 +587,7 @@ An open petrol-blue travelling trunk containing a complete gothic seaside hotel,
 - **Автор оригинала:** [@tisch_eins](https://x.com/tisch_eins/status/2131645245448237065) · Лайки: 6 · Просмотры: 195
 - **[Запустить этот промпт в Nereo →](https://www.nereo.io/ru/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=026-travelling-trunk-gothic-hotel-cutaway)**
 
-### Стилизованная иллюстрация (10)
+### Стилизованная иллюстрация (11)
 
 #### 1. Свободная акварельная заливка широкими мазками
 
@@ -723,6 +723,19 @@ anime film still. cyberpunk mystery. {{SUBJECT}}, detailed hand-painted backgrou
 - **Плейсхолдеры:** `{{SUBJECT}}`
 - **Автор оригинала:** [@92digitalartArt](https://x.com/92digitalartArt/status/2132813322785288687) · Лайки: 21 · Просмотры: 506
 - **[Запустить этот промпт в Nereo →](https://www.nereo.io/ru/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=050-1990s-cyberpunk-mystery-anime-still)**
+
+#### 11. Альтернативный мультфильм 1990-х: трамвай в дождь и песок из кармана
+
+![Альтернативный мультфильм 1990-х: трамвай в дождь и песок из кармана](assets/cases/052-1990s-alt-cartoon-tram-pocket-tide.webp)
+
+**Промпт:**
+
+```text
+Bea, a 40-year-old tram commuter with a blunt dark bob, tortoiseshell glasses and a plum raincoat over a lime turtleneck, on a wet city tram with peach seats and a strange coat pocket, long low view down the tram aisle as a curling tongue of sand spills from Bea's open pocket and stops at three pairs of startled passengers' shoes, original 1990s alternative cartoon, angular graphic shapes, dry dark outlines, dusty plum and lime against rain-blue, wide peach flats, minimal facial lines, single complete illustration, no lettering, no logos, no watermark --v 9 --ar 4:5
+```
+
+- **Автор оригинала:** [@tisch_eins](https://x.com/tisch_eins/status/2132732424417050679) · Лайки: 20 · Просмотры: 615
+- **[Запустить этот промпт в Nereo →](https://www.nereo.io/ru/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=052-1990s-alt-cartoon-tram-pocket-tide)**
 
 ## Как внести вклад
 

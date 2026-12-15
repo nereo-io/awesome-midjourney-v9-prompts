@@ -6,7 +6,7 @@ Hochwertige **Midjourney v9**-Prompts aus der X-Community mit echten Vorschaubil
 
 **[Midjourney v9 online auf Nereo testen →](https://www.nereo.io/de/midjourney-v9?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)** · [Nereo KI-Bild-Workspace öffnen](https://www.nereo.io/de/text-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)
 
-**51** kuratierte Beispiele in **7** Kategorien · Stand: **2026-12-15** · Lizenz: **CC BY 4.0**
+**52** kuratierte Beispiele in **7** Kategorien · Stand: **2026-12-15** · Lizenz: **CC BY 4.0**
 
 ## Inhaltsverzeichnis
 
@@ -18,7 +18,7 @@ Hochwertige **Midjourney v9**-Prompts aus der X-Community mit echten Vorschaubil
   - [Poster & Typografie (5)](#poster-typografie-5)
   - [Charakter- & Konzeptdesign (6)](#charakter-konzeptdesign-6)
   - [Architektur & Innenarchitektur (5)](#architektur-innenarchitektur-5)
-  - [Stilisierte Illustration (10)](#stilisierte-illustration-10)
+  - [Stilisierte Illustration (11)](#stilisierte-illustration-11)
 - [Mitwirken](#mitwirken)
 - [Credits & Urhebernennung](#credits-urhebernennung)
 - [Lizenz](#lizenz)
@@ -587,7 +587,7 @@ An open petrol-blue travelling trunk containing a complete gothic seaside hotel,
 - **Originalautor:** [@tisch_eins](https://x.com/tisch_eins/status/2131645245448237065) · Likes: 6 · Aufrufe: 195
 - **[Diesen Prompt auf Nereo testen →](https://www.nereo.io/de/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=026-travelling-trunk-gothic-hotel-cutaway)**
 
-### Stilisierte Illustration (10)
+### Stilisierte Illustration (11)
 
 #### 1. Lockere abstrakte Aquarell-Lavierung mit breiten Pinselstrichen
 
@@ -723,6 +723,19 @@ anime film still. cyberpunk mystery. {{SUBJECT}}, detailed hand-painted backgrou
 - **Platzhalter:** `{{SUBJECT}}`
 - **Originalautor:** [@92digitalartArt](https://x.com/92digitalartArt/status/2132813322785288687) · Likes: 21 · Aufrufe: 506
 - **[Diesen Prompt auf Nereo testen →](https://www.nereo.io/de/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=050-1990s-cyberpunk-mystery-anime-still)**
+
+#### 11. 1990er Alternative-Cartoon-Illustration: Regen-Straßenbahn & Taschensand
+
+![1990er Alternative-Cartoon-Illustration: Regen-Straßenbahn & Taschensand](assets/cases/052-1990s-alt-cartoon-tram-pocket-tide.webp)
+
+**Prompt:**
+
+```text
+Bea, a 40-year-old tram commuter with a blunt dark bob, tortoiseshell glasses and a plum raincoat over a lime turtleneck, on a wet city tram with peach seats and a strange coat pocket, long low view down the tram aisle as a curling tongue of sand spills from Bea's open pocket and stops at three pairs of startled passengers' shoes, original 1990s alternative cartoon, angular graphic shapes, dry dark outlines, dusty plum and lime against rain-blue, wide peach flats, minimal facial lines, single complete illustration, no lettering, no logos, no watermark --v 9 --ar 4:5
+```
+
+- **Originalautor:** [@tisch_eins](https://x.com/tisch_eins/status/2132732424417050679) · Likes: 20 · Aufrufe: 615
+- **[Diesen Prompt auf Nereo testen →](https://www.nereo.io/de/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=052-1990s-alt-cartoon-tram-pocket-tide)**
 
 ## Mitwirken
 

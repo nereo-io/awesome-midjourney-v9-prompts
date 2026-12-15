@@ -6,7 +6,7 @@ X topluluğundan seçilmiş **Midjourney v9** istemleri, gerçek önizleme görs
 
 **[Midjourney v9 Modelini Nereo'da Çevrimiçi Dene →](https://www.nereo.io/tr/midjourney-v9?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)** · [Nereo Yapay Zeka Görsel Alanını Aç](https://www.nereo.io/tr/text-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)
 
-**7** kategoride **51** seçkin örnek · Güncelleme: **2026-12-15** · Lisans: **CC BY 4.0**
+**7** kategoride **52** seçkin örnek · Güncelleme: **2026-12-15** · Lisans: **CC BY 4.0**
 
 ## İçindekiler
 
@@ -18,7 +18,7 @@ X topluluğundan seçilmiş **Midjourney v9** istemleri, gerçek önizleme görs
   - [Poster ve Tipografi (5)](#poster-ve-tipografi-5)
   - [Karakter ve Konsept Tasarımı (6)](#karakter-ve-konsept-tasarımı-6)
   - [Mimari ve İç Mekan (5)](#mimari-ve-i̇ç-mekan-5)
-  - [Stilize İllüstrasyon (10)](#stilize-i̇llüstrasyon-10)
+  - [Stilize İllüstrasyon (11)](#stilize-i̇llüstrasyon-11)
 - [Katkıda Bulunma](#katkıda-bulunma)
 - [Kaynaklar ve Atıf](#kaynaklar-ve-atıf)
 - [Lisans](#lisans)
@@ -587,7 +587,7 @@ An open petrol-blue travelling trunk containing a complete gothic seaside hotel,
 - **Orijinal Yazar:** [@tisch_eins](https://x.com/tisch_eins/status/2131645245448237065) · Beğeni: 6 · Görüntülenme: 195
 - **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=026-travelling-trunk-gothic-hotel-cutaway)**
 
-### Stilize İllüstrasyon (10)
+### Stilize İllüstrasyon (11)
 
 #### 1. Geniş Fırça Darbeli Akışkan Soyut Suluboya
 
@@ -723,6 +723,19 @@ anime film still. cyberpunk mystery. {{SUBJECT}}, detailed hand-painted backgrou
 - **Yer Tutucular:** `{{SUBJECT}}`
 - **Orijinal Yazar:** [@92digitalartArt](https://x.com/92digitalartArt/status/2132813322785288687) · Beğeni: 21 · Görüntülenme: 506
 - **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=050-1990s-cyberpunk-mystery-anime-still)**
+
+#### 11. 1990'lar Alternatif Çizgi Film İllüstrasyonu: Yağmurlu Tramvay ve Cep Kumu
+
+![1990'lar Alternatif Çizgi Film İllüstrasyonu: Yağmurlu Tramvay ve Cep Kumu](assets/cases/052-1990s-alt-cartoon-tram-pocket-tide.webp)
+
+**İstem (Prompt):**
+
+```text
+Bea, a 40-year-old tram commuter with a blunt dark bob, tortoiseshell glasses and a plum raincoat over a lime turtleneck, on a wet city tram with peach seats and a strange coat pocket, long low view down the tram aisle as a curling tongue of sand spills from Bea's open pocket and stops at three pairs of startled passengers' shoes, original 1990s alternative cartoon, angular graphic shapes, dry dark outlines, dusty plum and lime against rain-blue, wide peach flats, minimal facial lines, single complete illustration, no lettering, no logos, no watermark --v 9 --ar 4:5
+```
+
+- **Orijinal Yazar:** [@tisch_eins](https://x.com/tisch_eins/status/2132732424417050679) · Beğeni: 20 · Görüntülenme: 615
+- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=052-1990s-alt-cartoon-tram-pocket-tide)**
 
 ## Katkıda Bulunma
 

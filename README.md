@@ -6,7 +6,7 @@ Curated, high-engagement **Midjourney v9** prompts with real visual previews, re
 
 **[Try Midjourney v9 Online on Nereo →](https://www.nereo.io/midjourney-v9?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)** · [Open Nereo AI Image Workspace](https://www.nereo.io/text-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)
 
-**51** curated cases across **7** categories · Updated **2026-12-15** · License: **CC BY 4.0**
+**52** curated cases across **7** categories · Updated **2026-12-15** · License: **CC BY 4.0**
 
 ## Table of Contents
 
@@ -18,7 +18,7 @@ Curated, high-engagement **Midjourney v9** prompts with real visual previews, re
   - [Poster & Typography (5)](#poster-typography-5)
   - [Character & Concept Design (6)](#character-concept-design-6)
   - [Architecture & Interior (5)](#architecture-interior-5)
-  - [Stylized Illustration (10)](#stylized-illustration-10)
+  - [Stylized Illustration (11)](#stylized-illustration-11)
 - [Contributing](#contributing)
 - [Credits & Attribution](#credits-attribution)
 - [License](#license)
@@ -587,7 +587,7 @@ An open petrol-blue travelling trunk containing a complete gothic seaside hotel,
 - **Original Creator:** [@tisch_eins](https://x.com/tisch_eins/status/2131645245448237065) · Likes: 6 · Views: 195
 - **[Try this prompt on Nereo →](https://www.nereo.io/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=026-travelling-trunk-gothic-hotel-cutaway)**
 
-### Stylized Illustration (10)
+### Stylized Illustration (11)
 
 #### 1. Loose Oversized Watercolor Drift Wash
 
@@ -723,6 +723,19 @@ anime film still. cyberpunk mystery. {{SUBJECT}}, detailed hand-painted backgrou
 - **Placeholders:** `{{SUBJECT}}`
 - **Original Creator:** [@92digitalartArt](https://x.com/92digitalartArt/status/2132813322785288687) · Likes: 21 · Views: 506
 - **[Try this prompt on Nereo →](https://www.nereo.io/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=050-1990s-cyberpunk-mystery-anime-still)**
+
+#### 11. 1990s Alternative Cartoon: Wet City Tram & Pocket Sand Tide
+
+![1990s Alternative Cartoon: Wet City Tram & Pocket Sand Tide](assets/cases/052-1990s-alt-cartoon-tram-pocket-tide.webp)
+
+**Prompt:**
+
+```text
+Bea, a 40-year-old tram commuter with a blunt dark bob, tortoiseshell glasses and a plum raincoat over a lime turtleneck, on a wet city tram with peach seats and a strange coat pocket, long low view down the tram aisle as a curling tongue of sand spills from Bea's open pocket and stops at three pairs of startled passengers' shoes, original 1990s alternative cartoon, angular graphic shapes, dry dark outlines, dusty plum and lime against rain-blue, wide peach flats, minimal facial lines, single complete illustration, no lettering, no logos, no watermark --v 9 --ar 4:5
+```
+
+- **Original Creator:** [@tisch_eins](https://x.com/tisch_eins/status/2132732424417050679) · Likes: 20 · Views: 615
+- **[Try this prompt on Nereo →](https://www.nereo.io/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=052-1990s-alt-cartoon-tram-pocket-tide)**
 
 ## Contributing
 

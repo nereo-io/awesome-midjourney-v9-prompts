@@ -2474,6 +2474,55 @@
           "title": "Yerçekimi Bilim Kurgu Destanı 70mm Anamorfik Film Karesi"
         }
       }
+    },
+    {
+      "id": "052-1990s-alt-cartoon-tram-pocket-tide",
+      "title": "1990s Alternative Cartoon: Wet City Tram & Pocket Sand Tide",
+      "category": "Stylized Illustration",
+      "prompt": "Bea, a 40-year-old tram commuter with a blunt dark bob, tortoiseshell glasses and a plum raincoat over a lime turtleneck, on a wet city tram with peach seats and a strange coat pocket, long low view down the tram aisle as a curling tongue of sand spills from Bea's open pocket and stops at three pairs of startled passengers' shoes, original 1990s alternative cartoon, angular graphic shapes, dry dark outlines, dusty plum and lime against rain-blue, wide peach flats, minimal facial lines, single complete illustration, no lettering, no logos, no watermark --v 9 --ar 4:5",
+      "placeholders": [],
+      "author_handle": "@tisch_eins",
+      "tweet_url": "https://x.com/tisch_eins/status/2132732424417050679",
+      "media_local": "assets/cases/052-1990s-alt-cartoon-tram-pocket-tide.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-midjourney-v9-prompts/cases/052-1990s-alt-cartoon-tram-pocket-tide.webp",
+      "likes": 20,
+      "views": 615,
+      "added_at": "2026-12-16",
+      "model": "Midjourney V9",
+      "source_media_url": "https://pbs.twimg.com/media/HZj81S-XMAAq768.jpg",
+      "aspect_ratio": "4:5",
+      "i18n": {
+        "zh-CN": {
+          "title": "1990s 独立另类动画插画：雨夜电车与风衣口袋涌出的退潮细沙"
+        },
+        "zh-TW": {
+          "title": "1990s 獨立另類動畫插畫：雨夜電車與風衣口袋湧出的退潮細沙"
+        },
+        "ja": {
+          "title": "1990年代オルタナティブアニメ插絵：雨の路面電車とポケットの砂浜"
+        },
+        "ko": {
+          "title": "1990년대 얼터너티브 카툰 일러스트: 비 오는 트램과 코트 주머니의 모래"
+        },
+        "es": {
+          "title": "Ilustración de animación alternativa años 90: tranvía lluvioso y arena del bolsillo"
+        },
+        "pt": {
+          "title": "Ilustração cartoon alternativo anos 90: bonde chuvoso e areia do bolso"
+        },
+        "de": {
+          "title": "1990er Alternative-Cartoon-Illustration: Regen-Straßenbahn & Taschensand"
+        },
+        "fr": {
+          "title": "Illustration dessin animé alternatif années 90 : tramway sous la pluie et sable"
+        },
+        "ru": {
+          "title": "Альтернативный мультфильм 1990-х: трамвай в дождь и песок из кармана"
+        },
+        "tr": {
+          "title": "1990'lar Alternatif Çizgi Film İllüstrasyonu: Yağmurlu Tramvay ve Cep Kumu"
+        }
+      }
     }
   ],
   "r2_cdn_base": "https://r2.nereo.io",

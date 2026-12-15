@@ -6,7 +6,7 @@ X 커뮤니티에서 검증된 **Midjourney v9** 고퀄리티 프롬프트와 �
 
 **[Nereo에서 Midjourney v9 온라인 체험하기 →](https://www.nereo.io/ko/midjourney-v9?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)** · [Nereo AI 이미지 워크스페이스 열기](https://www.nereo.io/ko/text-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)
 
-총 **51**개 엄선 사례 · **7**개 카테고리 · 업데이트: **2026-12-15** · 라이선스: **CC BY 4.0**
+총 **52**개 엄선 사례 · **7**개 카테고리 · 업데이트: **2026-12-15** · 라이선스: **CC BY 4.0**
 
 ## 목차
 
@@ -18,7 +18,7 @@ X 커뮤니티에서 검증된 **Midjourney v9** 고퀄리티 프롬프트와 �
   - [포스터 & 타이포그래피 (5)](#포스터-타이포그래피-5)
   - [캐릭터 & 콘셉트 디자인 (6)](#캐릭터-콘셉트-디자인-6)
   - [건축 & 인테리어 (5)](#건축-인테리어-5)
-  - [스타일화 일러스트레이션 (10)](#스타일화-일러스트레이션-10)
+  - [스타일화 일러스트레이션 (11)](#스타일화-일러스트레이션-11)
 - [기여하기](#기여하기)
 - [크레딧 및 출처](#크레딧-및-출처)
 - [라이선스](#라이선스)
@@ -587,7 +587,7 @@ An open petrol-blue travelling trunk containing a complete gothic seaside hotel,
 - **원작자:** [@tisch_eins](https://x.com/tisch_eins/status/2131645245448237065) · 좋아요: 6 · 조회수: 195
 - **[Nereo에서 이 프롬프트 실행 →](https://www.nereo.io/ko/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=026-travelling-trunk-gothic-hotel-cutaway)**
 
-### 스타일화 일러스트레이션 (10)
+### 스타일화 일러스트레이션 (11)
 
 #### 1. 자유로운 대담한 붓터치 수채화 번짐 스타일
 
@@ -723,6 +723,19 @@ anime film still. cyberpunk mystery. {{SUBJECT}}, detailed hand-painted backgrou
 - **치환 변수:** `{{SUBJECT}}`
 - **원작자:** [@92digitalartArt](https://x.com/92digitalartArt/status/2132813322785288687) · 좋아요: 21 · 조회수: 506
 - **[Nereo에서 이 프롬프트 실행 →](https://www.nereo.io/ko/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=050-1990s-cyberpunk-mystery-anime-still)**
+
+#### 11. 1990년대 얼터너티브 카툰 일러스트: 비 오는 트램과 코트 주머니의 모래
+
+![1990년대 얼터너티브 카툰 일러스트: 비 오는 트램과 코트 주머니의 모래](assets/cases/052-1990s-alt-cartoon-tram-pocket-tide.webp)
+
+**프롬프트:**
+
+```text
+Bea, a 40-year-old tram commuter with a blunt dark bob, tortoiseshell glasses and a plum raincoat over a lime turtleneck, on a wet city tram with peach seats and a strange coat pocket, long low view down the tram aisle as a curling tongue of sand spills from Bea's open pocket and stops at three pairs of startled passengers' shoes, original 1990s alternative cartoon, angular graphic shapes, dry dark outlines, dusty plum and lime against rain-blue, wide peach flats, minimal facial lines, single complete illustration, no lettering, no logos, no watermark --v 9 --ar 4:5
+```
+
+- **원작자:** [@tisch_eins](https://x.com/tisch_eins/status/2132732424417050679) · 좋아요: 20 · 조회수: 615
+- **[Nereo에서 이 프롬프트 실행 →](https://www.nereo.io/ko/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=052-1990s-alt-cartoon-tram-pocket-tide)**
 
 ## 기여하기
 
