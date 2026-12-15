@@ -2269,6 +2269,58 @@
           "title": "Çağdaş Amerikan Yol Filmi 35mm Çöl Film Karesi (Cooke S4 Lens)"
         }
       }
+    },
+    {
+      "id": "048-surreal-rolled-swimming-pool-sref",
+      "title": "Surreal Aerial Art Style Recipe (--sref 1165771804)",
+      "category": "Stylized Illustration",
+      "prompt": "{{PROMPT}} --chaos 30 --ar 3:5 --raw --sref 1165771804 --profile hfugbn2 --stylize 800 --hd --v 9",
+      "placeholders": [
+        "PROMPT"
+      ],
+      "author_handle": "@umesh_ai",
+      "tweet_url": "https://x.com/umesh_ai/status/2132812939229122926",
+      "media_local": "assets/cases/048-surreal-rolled-swimming-pool-sref.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-midjourney-v9-prompts/cases/048-surreal-rolled-swimming-pool-sref.webp",
+      "likes": 20,
+      "views": 639,
+      "added_at": "2026-12-15",
+      "model": "Midjourney V9",
+      "source_media_url": "https://pbs.twimg.com/media/HZlFoLIbMAAoxYz.jpg",
+      "aspect_ratio": "3:5",
+      "notes": "Reusable Midjourney V9 surrealism --sref 1165771804 + --raw + --hd recipe; replace {{PROMPT}} with any impossible architectural or landscape concept.",
+      "i18n": {
+        "zh-CN": {
+          "title": "超现实航拍视觉风格配方（--sref 1165771804 + --hd）"
+        },
+        "zh-TW": {
+          "title": "超現實航拍視覺風格配方（--sref 1165771804 + --hd）"
+        },
+        "ja": {
+          "title": "シュールレアリスム俯瞰アートスタイル配合（--sref 1165771804）"
+        },
+        "ko": {
+          "title": "초현실주의 항공 아트 스타일 레시피 (--sref 1165771804)"
+        },
+        "es": {
+          "title": "Receta de arte surrealista aéreo (--sref 1165771804 + --hd)"
+        },
+        "pt": {
+          "title": "Receita de arte surrealista aérea (--sref 1165771804 + --hd)"
+        },
+        "de": {
+          "title": "Surreales Luftbild-Kunst-Rezept (--sref 1165771804 + --hd)"
+        },
+        "fr": {
+          "title": "Recette d'art surréaliste aérien (--sref 1165771804 + --hd)"
+        },
+        "ru": {
+          "title": "Рецепт сюрреалистичного аэроснимка (--sref 1165771804 + --hd)"
+        },
+        "tr": {
+          "title": "Sürreal Havadan Sanat Tarzı Tarifi (--sref 1165771804 + --hd)"
+        }
+      }
     }
   ],
   "r2_cdn_base": "https://r2.nereo.io",

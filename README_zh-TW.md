@@ -6,7 +6,7 @@
 
 **[立即在 Nereo 線上體驗 Midjourney v9 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)** · [開啟 Nereo AI 生圖工作台](https://www.nereo.io/zh/text-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)
 
-共收錄 **47** 個精選案例 · 涵蓋 **7** 個分類 · 更新日期：**2026-12-15** · 授權：**CC BY 4.0**
+共收錄 **48** 個精選案例 · 涵蓋 **7** 個分類 · 更新日期：**2026-12-15** · 授權：**CC BY 4.0**
 
 ## 目錄導覽
 
@@ -18,7 +18,7 @@
   - [海報設計與字體排版 (5)](#海報設計與字體排版-5)
   - [角色與概念設計 (6)](#角色與概念設計-6)
   - [建築與室內空間 (5)](#建築與室內空間-5)
-  - [風格化插畫與藝術 (8)](#風格化插畫與藝術-8)
+  - [風格化插畫與藝術 (9)](#風格化插畫與藝術-9)
 - [參與貢獻](#參與貢獻)
 - [致謝與署名](#致謝與署名)
 - [授權條款](#授權條款)
@@ -559,7 +559,7 @@ An open petrol-blue travelling trunk containing a complete gothic seaside hotel,
 - **原作者:** [@tisch_eins](https://x.com/tisch_eins/status/2131645245448237065) · 按讚：6 · 瀏覽：195
 - **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=026-travelling-trunk-gothic-hotel-cutaway)**
 
-### 風格化插畫與藝術 (8)
+### 風格化插畫與藝術 (9)
 
 #### 1. 寫意大筆觸濕畫法水彩暈染範本
 
@@ -667,6 +667,20 @@ Inez, a 38-year-old harbor crane operator with a dark side braid, a saffron slee
 
 - **原作者:** [@tisch_eins](https://x.com/tisch_eins/status/2132370025294000473) · 按讚：23 · 瀏覽：728
 - **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=045-1980s-cartoon-cel-harbor-crane-rescue)**
+
+#### 9. 超現實航拍視覺風格配方（--sref 1165771804 + --hd）
+
+![超現實航拍視覺風格配方（--sref 1165771804 + --hd）](assets/cases/048-surreal-rolled-swimming-pool-sref.webp)
+
+**提示詞:**
+
+```text
+{{PROMPT}} --chaos 30 --ar 3:5 --raw --sref 1165771804 --profile hfugbn2 --stylize 800 --hd --v 9
+```
+
+- **可替換變數:** `{{PROMPT}}`
+- **原作者:** [@umesh_ai](https://x.com/umesh_ai/status/2132812939229122926) · 按讚：20 · 瀏覽：639
+- **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=048-surreal-rolled-swimming-pool-sref)**
 
 ## 參與貢獻
 

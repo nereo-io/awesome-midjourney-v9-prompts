@@ -6,7 +6,7 @@ X topluluğundan seçilmiş **Midjourney v9** istemleri, gerçek önizleme görs
 
 **[Midjourney v9 Modelini Nereo'da Çevrimiçi Dene →](https://www.nereo.io/tr/midjourney-v9?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)** · [Nereo Yapay Zeka Görsel Alanını Aç](https://www.nereo.io/tr/text-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)
 
-**7** kategoride **47** seçkin örnek · Güncelleme: **2026-12-15** · Lisans: **CC BY 4.0**
+**7** kategoride **48** seçkin örnek · Güncelleme: **2026-12-15** · Lisans: **CC BY 4.0**
 
 ## İçindekiler
 
@@ -18,7 +18,7 @@ X topluluğundan seçilmiş **Midjourney v9** istemleri, gerçek önizleme görs
   - [Poster ve Tipografi (5)](#poster-ve-tipografi-5)
   - [Karakter ve Konsept Tasarımı (6)](#karakter-ve-konsept-tasarımı-6)
   - [Mimari ve İç Mekan (5)](#mimari-ve-i̇ç-mekan-5)
-  - [Stilize İllüstrasyon (8)](#stilize-i̇llüstrasyon-8)
+  - [Stilize İllüstrasyon (9)](#stilize-i̇llüstrasyon-9)
 - [Katkıda Bulunma](#katkıda-bulunma)
 - [Kaynaklar ve Atıf](#kaynaklar-ve-atıf)
 - [Lisans](#lisans)
@@ -559,7 +559,7 @@ An open petrol-blue travelling trunk containing a complete gothic seaside hotel,
 - **Orijinal Yazar:** [@tisch_eins](https://x.com/tisch_eins/status/2131645245448237065) · Beğeni: 6 · Görüntülenme: 195
 - **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=026-travelling-trunk-gothic-hotel-cutaway)**
 
-### Stilize İllüstrasyon (8)
+### Stilize İllüstrasyon (9)
 
 #### 1. Geniş Fırça Darbeli Akışkan Soyut Suluboya
 
@@ -667,6 +667,20 @@ Inez, a 38-year-old harbor crane operator with a dark side braid, a saffron slee
 
 - **Orijinal Yazar:** [@tisch_eins](https://x.com/tisch_eins/status/2132370025294000473) · Beğeni: 23 · Görüntülenme: 728
 - **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=045-1980s-cartoon-cel-harbor-crane-rescue)**
+
+#### 9. Sürreal Havadan Sanat Tarzı Tarifi (--sref 1165771804 + --hd)
+
+![Sürreal Havadan Sanat Tarzı Tarifi (--sref 1165771804 + --hd)](assets/cases/048-surreal-rolled-swimming-pool-sref.webp)
+
+**İstem (Prompt):**
+
+```text
+{{PROMPT}} --chaos 30 --ar 3:5 --raw --sref 1165771804 --profile hfugbn2 --stylize 800 --hd --v 9
+```
+
+- **Yer Tutucular:** `{{PROMPT}}`
+- **Orijinal Yazar:** [@umesh_ai](https://x.com/umesh_ai/status/2132812939229122926) · Beğeni: 20 · Görüntülenme: 639
+- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=048-surreal-rolled-swimming-pool-sref)**
 
 ## Katkıda Bulunma
 

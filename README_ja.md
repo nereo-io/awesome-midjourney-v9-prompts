@@ -6,7 +6,7 @@ X コミュニティで話題の **Midjourney v9** プロンプトをプレビ�
 
 **[Nereo で Midjourney v9 をオンライン体験 →](https://www.nereo.io/ja/midjourney-v9?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)** · [Nereo AI 画像生成ワークスペースを開く](https://www.nereo.io/ja/text-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)
 
-**47** 件の厳選事例 · **7** カテゴリ · 更新日：**2026-12-15** · ライセンス：**CC BY 4.0**
+**48** 件の厳選事例 · **7** カテゴリ · 更新日：**2026-12-15** · ライセンス：**CC BY 4.0**
 
 ## 目次
 
@@ -18,7 +18,7 @@ X コミュニティで話題の **Midjourney v9** プロンプトをプレビ�
   - [ポスター・タイポグラフィ (5)](#ポスタータイポグラフィ-5)
   - [キャラクター・コンセプトデザイン (6)](#キャラクターコンセプトデザイン-6)
   - [建築・インテリア空間 (5)](#建築インテリア空間-5)
-  - [スタイライズドイラスト (8)](#スタイライズドイラスト-8)
+  - [スタイライズドイラスト (9)](#スタイライズドイラスト-9)
 - [コントリビューション](#コントリビューション)
 - [クレジット・帰属表記](#クレジット帰属表記)
 - [ライセンス](#ライセンス)
@@ -559,7 +559,7 @@ An open petrol-blue travelling trunk containing a complete gothic seaside hotel,
 - **原作者:** [@tisch_eins](https://x.com/tisch_eins/status/2131645245448237065) · いいね：6 · 閲覧数：195
 - **[このプロンプトを Nereo で試す →](https://www.nereo.io/ja/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=026-travelling-trunk-gothic-hotel-cutaway)**
 
-### スタイライズドイラスト (8)
+### スタイライズドイラスト (9)
 
 #### 1. 大胆な筆致の滲み水彩ウォッシュイラスト
 
@@ -667,6 +667,20 @@ Inez, a 38-year-old harbor crane operator with a dark side braid, a saffron slee
 
 - **原作者:** [@tisch_eins](https://x.com/tisch_eins/status/2132370025294000473) · いいね：23 · 閲覧数：728
 - **[このプロンプトを Nereo で試す →](https://www.nereo.io/ja/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=045-1980s-cartoon-cel-harbor-crane-rescue)**
+
+#### 9. シュールレアリスム俯瞰アートスタイル配合（--sref 1165771804）
+
+![シュールレアリスム俯瞰アートスタイル配合（--sref 1165771804）](assets/cases/048-surreal-rolled-swimming-pool-sref.webp)
+
+**プロンプト:**
+
+```text
+{{PROMPT}} --chaos 30 --ar 3:5 --raw --sref 1165771804 --profile hfugbn2 --stylize 800 --hd --v 9
+```
+
+- **プレースホルダー:** `{{PROMPT}}`
+- **原作者:** [@umesh_ai](https://x.com/umesh_ai/status/2132812939229122926) · いいね：20 · 閲覧数：639
+- **[このプロンプトを Nereo で試す →](https://www.nereo.io/ja/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=048-surreal-rolled-swimming-pool-sref)**
 
 ## コントリビューション
 

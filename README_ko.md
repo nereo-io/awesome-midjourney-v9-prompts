@@ -6,7 +6,7 @@ X 커뮤니티에서 검증된 **Midjourney v9** 고퀄리티 프롬프트와 �
 
 **[Nereo에서 Midjourney v9 온라인 체험하기 →](https://www.nereo.io/ko/midjourney-v9?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)** · [Nereo AI 이미지 워크스페이스 열기](https://www.nereo.io/ko/text-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)
 
-총 **47**개 엄선 사례 · **7**개 카테고리 · 업데이트: **2026-12-15** · 라이선스: **CC BY 4.0**
+총 **48**개 엄선 사례 · **7**개 카테고리 · 업데이트: **2026-12-15** · 라이선스: **CC BY 4.0**
 
 ## 목차
 
@@ -18,7 +18,7 @@ X 커뮤니티에서 검증된 **Midjourney v9** 고퀄리티 프롬프트와 �
   - [포스터 & 타이포그래피 (5)](#포스터-타이포그래피-5)
   - [캐릭터 & 콘셉트 디자인 (6)](#캐릭터-콘셉트-디자인-6)
   - [건축 & 인테리어 (5)](#건축-인테리어-5)
-  - [스타일화 일러스트레이션 (8)](#스타일화-일러스트레이션-8)
+  - [스타일화 일러스트레이션 (9)](#스타일화-일러스트레이션-9)
 - [기여하기](#기여하기)
 - [크레딧 및 출처](#크레딧-및-출처)
 - [라이선스](#라이선스)
@@ -559,7 +559,7 @@ An open petrol-blue travelling trunk containing a complete gothic seaside hotel,
 - **원작자:** [@tisch_eins](https://x.com/tisch_eins/status/2131645245448237065) · 좋아요: 6 · 조회수: 195
 - **[Nereo에서 이 프롬프트 실행 →](https://www.nereo.io/ko/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=026-travelling-trunk-gothic-hotel-cutaway)**
 
-### 스타일화 일러스트레이션 (8)
+### 스타일화 일러스트레이션 (9)
 
 #### 1. 자유로운 대담한 붓터치 수채화 번짐 스타일
 
@@ -667,6 +667,20 @@ Inez, a 38-year-old harbor crane operator with a dark side braid, a saffron slee
 
 - **원작자:** [@tisch_eins](https://x.com/tisch_eins/status/2132370025294000473) · 좋아요: 23 · 조회수: 728
 - **[Nereo에서 이 프롬프트 실행 →](https://www.nereo.io/ko/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=045-1980s-cartoon-cel-harbor-crane-rescue)**
+
+#### 9. 초현실주의 항공 아트 스타일 레시피 (--sref 1165771804)
+
+![초현실주의 항공 아트 스타일 레시피 (--sref 1165771804)](assets/cases/048-surreal-rolled-swimming-pool-sref.webp)
+
+**프롬프트:**
+
+```text
+{{PROMPT}} --chaos 30 --ar 3:5 --raw --sref 1165771804 --profile hfugbn2 --stylize 800 --hd --v 9
+```
+
+- **치환 변수:** `{{PROMPT}}`
+- **원작자:** [@umesh_ai](https://x.com/umesh_ai/status/2132812939229122926) · 좋아요: 20 · 조회수: 639
+- **[Nereo에서 이 프롬프트 실행 →](https://www.nereo.io/ko/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=048-surreal-rolled-swimming-pool-sref)**
 
 ## 기여하기
 

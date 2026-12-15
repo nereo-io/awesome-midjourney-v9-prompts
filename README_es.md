@@ -6,7 +6,7 @@ Colección curada de prompts de **Midjourney v9** con vistas previas reales, var
 
 **[Probar Midjourney v9 online en Nereo →](https://www.nereo.io/es/midjourney-v9?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)** · [Abrir el espacio de imágenes de Nereo](https://www.nereo.io/es/text-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)
 
-**47** casos curados en **7** categorías · Actualizado **2026-12-15** · Licencia: **CC BY 4.0**
+**48** casos curados en **7** categorías · Actualizado **2026-12-15** · Licencia: **CC BY 4.0**
 
 ## Tabla de Contenidos
 
@@ -18,7 +18,7 @@ Colección curada de prompts de **Midjourney v9** con vistas previas reales, var
   - [Póster y Tipografía (5)](#póster-y-tipografía-5)
   - [Diseño de Personajes y Concept Art (6)](#diseño-de-personajes-y-concept-art-6)
   - [Arquitectura e Interiores (5)](#arquitectura-e-interiores-5)
-  - [Ilustración Estilizada (8)](#ilustración-estilizada-8)
+  - [Ilustración Estilizada (9)](#ilustración-estilizada-9)
 - [Contribuir](#contribuir)
 - [Créditos y Atribución](#créditos-y-atribución)
 - [Licencia](#licencia)
@@ -559,7 +559,7 @@ An open petrol-blue travelling trunk containing a complete gothic seaside hotel,
 - **Autor original:** [@tisch_eins](https://x.com/tisch_eins/status/2131645245448237065) · Me gusta: 6 · Vistas: 195
 - **[Probar este prompt en Nereo →](https://www.nereo.io/es/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=026-travelling-trunk-gothic-hotel-cutaway)**
 
-### Ilustración Estilizada (8)
+### Ilustración Estilizada (9)
 
 #### 1. Acuarela Abstracta Fluida de Pinceladas Amplias
 
@@ -667,6 +667,20 @@ Inez, a 38-year-old harbor crane operator with a dark side braid, a saffron slee
 
 - **Autor original:** [@tisch_eins](https://x.com/tisch_eins/status/2132370025294000473) · Me gusta: 23 · Vistas: 728
 - **[Probar este prompt en Nereo →](https://www.nereo.io/es/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=045-1980s-cartoon-cel-harbor-crane-rescue)**
+
+#### 9. Receta de arte surrealista aéreo (--sref 1165771804 + --hd)
+
+![Receta de arte surrealista aéreo (--sref 1165771804 + --hd)](assets/cases/048-surreal-rolled-swimming-pool-sref.webp)
+
+**Prompt:**
+
+```text
+{{PROMPT}} --chaos 30 --ar 3:5 --raw --sref 1165771804 --profile hfugbn2 --stylize 800 --hd --v 9
+```
+
+- **Variables:** `{{PROMPT}}`
+- **Autor original:** [@umesh_ai](https://x.com/umesh_ai/status/2132812939229122926) · Me gusta: 20 · Vistas: 639
+- **[Probar este prompt en Nereo →](https://www.nereo.io/es/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=048-surreal-rolled-swimming-pool-sref)**
 
 ## Contribuir
 

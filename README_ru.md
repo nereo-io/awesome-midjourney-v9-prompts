@@ -6,7 +6,7 @@
 
 **[Попробовать Midjourney v9 онлайн в Nereo →](https://www.nereo.io/ru/midjourney-v9?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)** · [Открыть генератор изображений Nereo](https://www.nereo.io/ru/text-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)
 
-**47** отобранных кейсов · **7** категорий · Обновлено: **2026-12-15** · Лицензия: **CC BY 4.0**
+**48** отобранных кейсов · **7** категорий · Обновлено: **2026-12-15** · Лицензия: **CC BY 4.0**
 
 ## Содержание
 
@@ -18,7 +18,7 @@
   - [Постеры и типографика (5)](#постеры-и-типографика-5)
   - [Дизайн персонажей и концепт-арт (6)](#дизайн-персонажей-и-концепт-арт-6)
   - [Архитектура и интерьер (5)](#архитектура-и-интерьер-5)
-  - [Стилизованная иллюстрация (8)](#стилизованная-иллюстрация-8)
+  - [Стилизованная иллюстрация (9)](#стилизованная-иллюстрация-9)
 - [Как внести вклад](#как-внести-вклад)
 - [Благодарности и авторство](#благодарности-и-авторство)
 - [Лицензия](#лицензия)
@@ -559,7 +559,7 @@ An open petrol-blue travelling trunk containing a complete gothic seaside hotel,
 - **Автор оригинала:** [@tisch_eins](https://x.com/tisch_eins/status/2131645245448237065) · Лайки: 6 · Просмотры: 195
 - **[Запустить этот промпт в Nereo →](https://www.nereo.io/ru/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=026-travelling-trunk-gothic-hotel-cutaway)**
 
-### Стилизованная иллюстрация (8)
+### Стилизованная иллюстрация (9)
 
 #### 1. Свободная акварельная заливка широкими мазками
 
@@ -667,6 +667,20 @@ Inez, a 38-year-old harbor crane operator with a dark side braid, a saffron slee
 
 - **Автор оригинала:** [@tisch_eins](https://x.com/tisch_eins/status/2132370025294000473) · Лайки: 23 · Просмотры: 728
 - **[Запустить этот промпт в Nereo →](https://www.nereo.io/ru/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=045-1980s-cartoon-cel-harbor-crane-rescue)**
+
+#### 9. Рецепт сюрреалистичного аэроснимка (--sref 1165771804 + --hd)
+
+![Рецепт сюрреалистичного аэроснимка (--sref 1165771804 + --hd)](assets/cases/048-surreal-rolled-swimming-pool-sref.webp)
+
+**Промпт:**
+
+```text
+{{PROMPT}} --chaos 30 --ar 3:5 --raw --sref 1165771804 --profile hfugbn2 --stylize 800 --hd --v 9
+```
+
+- **Плейсхолдеры:** `{{PROMPT}}`
+- **Автор оригинала:** [@umesh_ai](https://x.com/umesh_ai/status/2132812939229122926) · Лайки: 20 · Просмотры: 639
+- **[Запустить этот промпт в Nereo →](https://www.nereo.io/ru/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=048-surreal-rolled-swimming-pool-sref)**
 
 ## Как внести вклад
 

@@ -6,7 +6,7 @@ Curated, high-engagement **Midjourney v9** prompts with real visual previews, re
 
 **[Try Midjourney v9 Online on Nereo →](https://www.nereo.io/midjourney-v9?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)** · [Open Nereo AI Image Workspace](https://www.nereo.io/text-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)
 
-**47** curated cases across **7** categories · Updated **2026-12-15** · License: **CC BY 4.0**
+**48** curated cases across **7** categories · Updated **2026-12-15** · License: **CC BY 4.0**
 
 ## Table of Contents
 
@@ -18,7 +18,7 @@ Curated, high-engagement **Midjourney v9** prompts with real visual previews, re
   - [Poster & Typography (5)](#poster-typography-5)
   - [Character & Concept Design (6)](#character-concept-design-6)
   - [Architecture & Interior (5)](#architecture-interior-5)
-  - [Stylized Illustration (8)](#stylized-illustration-8)
+  - [Stylized Illustration (9)](#stylized-illustration-9)
 - [Contributing](#contributing)
 - [Credits & Attribution](#credits-attribution)
 - [License](#license)
@@ -559,7 +559,7 @@ An open petrol-blue travelling trunk containing a complete gothic seaside hotel,
 - **Original Creator:** [@tisch_eins](https://x.com/tisch_eins/status/2131645245448237065) · Likes: 6 · Views: 195
 - **[Try this prompt on Nereo →](https://www.nereo.io/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=026-travelling-trunk-gothic-hotel-cutaway)**
 
-### Stylized Illustration (8)
+### Stylized Illustration (9)
 
 #### 1. Loose Oversized Watercolor Drift Wash
 
@@ -667,6 +667,20 @@ Inez, a 38-year-old harbor crane operator with a dark side braid, a saffron slee
 
 - **Original Creator:** [@tisch_eins](https://x.com/tisch_eins/status/2132370025294000473) · Likes: 23 · Views: 728
 - **[Try this prompt on Nereo →](https://www.nereo.io/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=045-1980s-cartoon-cel-harbor-crane-rescue)**
+
+#### 9. Surreal Aerial Art Style Recipe (--sref 1165771804)
+
+![Surreal Aerial Art Style Recipe (--sref 1165771804)](assets/cases/048-surreal-rolled-swimming-pool-sref.webp)
+
+**Prompt:**
+
+```text
+{{PROMPT}} --chaos 30 --ar 3:5 --raw --sref 1165771804 --profile hfugbn2 --stylize 800 --hd --v 9
+```
+
+- **Placeholders:** `{{PROMPT}}`
+- **Original Creator:** [@umesh_ai](https://x.com/umesh_ai/status/2132812939229122926) · Likes: 20 · Views: 639
+- **[Try this prompt on Nereo →](https://www.nereo.io/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=048-surreal-rolled-swimming-pool-sref)**
 
 ## Contributing
 
