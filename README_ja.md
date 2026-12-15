@@ -6,7 +6,7 @@ X コミュニティで話題の **Midjourney v9** プロンプトをプレビ�
 
 **[Nereo で Midjourney v9 をオンライン体験 →](https://www.nereo.io/ja/midjourney-v9?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)** · [Nereo AI 画像生成ワークスペースを開く](https://www.nereo.io/ja/text-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)
 
-**48** 件の厳選事例 · **7** カテゴリ · 更新日：**2026-12-15** · ライセンス：**CC BY 4.0**
+**50** 件の厳選事例 · **7** カテゴリ · 更新日：**2026-12-15** · ライセンス：**CC BY 4.0**
 
 ## 目次
 
@@ -14,11 +14,11 @@ X コミュニティで話題の **Midjourney v9** プロンプトをプレビ�
 - [プロンプト実例一覧](#プロンプト実例一覧)
   - [ポートレート・エディトリアル (7)](#ポートレートエディトリアル-7)
   - [コマーシャル写真 (5)](#コマーシャル写真-5)
-  - [シネマティック・SF (11)](#シネマティックsf-11)
+  - [シネマティック・SF (12)](#シネマティックsf-12)
   - [ポスター・タイポグラフィ (5)](#ポスタータイポグラフィ-5)
   - [キャラクター・コンセプトデザイン (6)](#キャラクターコンセプトデザイン-6)
   - [建築・インテリア空間 (5)](#建築インテリア空間-5)
-  - [スタイライズドイラスト (9)](#スタイライズドイラスト-9)
+  - [スタイライズドイラスト (10)](#スタイライズドイラスト-10)
 - [コントリビューション](#コントリビューション)
 - [クレジット・帰属表記](#クレジット帰属表記)
 - [ライセンス](#ライセンス)
@@ -194,7 +194,7 @@ Ethereal concept art, a floor-length gown floating unsupported in a shaft of col
 - **原作者:** [@MayorKingAI](https://x.com/MayorKingAI/status/2131746367852712434) · いいね：91 · 閲覧数：3,265
 - **[このプロンプトを Nereo で試す →](https://www.nereo.io/ja/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=043-sportswear-ukiyo-e-editorial-campaign)**
 
-### シネマティック・SF (11)
+### シネマティック・SF (12)
 
 #### 1. 1950年代 Super Panavision 70 カラー映画スチル
 
@@ -343,6 +343,20 @@ film still. Contemporary American road movie drama. {{SUBJECT}}, authentic human
 - **プレースホルダー:** `{{SUBJECT}}`
 - **原作者:** [@92digitalartArt](https://x.com/92digitalartArt/status/2132607819253764516) · いいね：33 · 閲覧数：1,243
 - **[このプロンプトを Nereo で試す →](https://www.nereo.io/ja/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=047-american-road-movie-cooke-s4-still)**
+
+#### 12. 海洋サバイバルドラマ35mm映画スチル（Zeiss＋海洋HEX配色）
+
+![海洋サバイバルドラマ35mm映画スチル（Zeiss＋海洋HEX配色）](assets/cases/049-maritime-survival-drama-film-still.webp)
+
+**プロンプト:**
+
+```text
+film still. Maritime survival drama. {{SUBJECT}}, authentic human expressions, believable physical details, realistic skin and material textures, natural environmental imperfections, ultra realistic photographic detail. Color palette: #243B49, #526B72, #A9B6B4, #C4A044, #E1E5DF. Rugged cinematic contrast, deep slate-blue shadows, desaturated ocean-gray midtones, restrained mustard-yellow accents, soft pearl-white highlights, motivated overcast natural lighting and subdued practical illumination, minimal optical bloom and delicate silver halation, fine organic 35mm film grain, authentic Zeiss Supreme Prime spherical lens character, realistic optical depth of field, natural atmospheric separation, controlled highlight roll-off, sophisticated maritime cinematic film grading --v 9
+```
+
+- **プレースホルダー:** `{{SUBJECT}}`
+- **原作者:** [@92digitalartArt](https://x.com/92digitalartArt/status/2132865780232388913) · いいね：21 · 閲覧数：611
+- **[このプロンプトを Nereo で試す →](https://www.nereo.io/ja/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=049-maritime-survival-drama-film-still)**
 
 ### ポスター・タイポグラフィ (5)
 
@@ -559,7 +573,7 @@ An open petrol-blue travelling trunk containing a complete gothic seaside hotel,
 - **原作者:** [@tisch_eins](https://x.com/tisch_eins/status/2131645245448237065) · いいね：6 · 閲覧数：195
 - **[このプロンプトを Nereo で試す →](https://www.nereo.io/ja/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=026-travelling-trunk-gothic-hotel-cutaway)**
 
-### スタイライズドイラスト (9)
+### スタイライズドイラスト (10)
 
 #### 1. 大胆な筆致の滲み水彩ウォッシュイラスト
 
@@ -681,6 +695,20 @@ Inez, a 38-year-old harbor crane operator with a dark side braid, a saffron slee
 - **プレースホルダー:** `{{PROMPT}}`
 - **原作者:** [@umesh_ai](https://x.com/umesh_ai/status/2132812939229122926) · いいね：20 · 閲覧数：639
 - **[このプロンプトを Nereo で試す →](https://www.nereo.io/ja/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=048-surreal-rolled-swimming-pool-sref)**
+
+#### 10. 1990年代サイバーパンク・ミステリー劇場版アニメセル画スチル
+
+![1990年代サイバーパンク・ミステリー劇場版アニメセル画スチル](assets/cases/050-1990s-cyberpunk-mystery-anime-still.webp)
+
+**プロンプト:**
+
+```text
+anime film still. cyberpunk mystery. {{SUBJECT}}, detailed hand-painted background, iconic 1990s anime aesthetic. The palette is #181B2F, #394C68, #985C83, #D98F72, #B8D9D5. Dramatic cinematic contrast, deep midnight-indigo shadows, desaturated steel-blue midtones, dusty magenta and warm copper highlights, rich multilayered cel shading with soft gradients, crisp delicate line art, expressive original anime characters, meticulously hand-painted urban backgrounds, restrained neon optical bloom, subtle chromatic halation, fine 35mm analog film grain, natural colors, motivated cinematic lighting, atmospheric depth, emotional storytelling, nostalgic high-budget anime feature film feeling --v 9
+```
+
+- **プレースホルダー:** `{{SUBJECT}}`
+- **原作者:** [@92digitalartArt](https://x.com/92digitalartArt/status/2132813322785288687) · いいね：21 · 閲覧数：506
+- **[このプロンプトを Nereo で試す →](https://www.nereo.io/ja/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=050-1990s-cyberpunk-mystery-anime-still)**
 
 ## コントリビューション
 

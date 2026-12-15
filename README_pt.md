@@ -6,7 +6,7 @@ Seleção curada de prompts de **Midjourney v9** com prévias reais, variáveis 
 
 **[Testar Midjourney v9 online no Nereo →](https://www.nereo.io/pt/midjourney-v9?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)** · [Abrir workspace de imagem da Nereo](https://www.nereo.io/pt/text-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)
 
-**48** casos curados em **7** categorias · Atualizado em **2026-12-15** · Licença: **CC BY 4.0**
+**50** casos curados em **7** categorias · Atualizado em **2026-12-15** · Licença: **CC BY 4.0**
 
 ## Sumário
 
@@ -14,11 +14,11 @@ Seleção curada de prompts de **Midjourney v9** com prévias reais, variáveis 
 - [Galeria de Prompts Curados](#galeria-de-prompts-curados)
   - [Retrato e Editorial (7)](#retrato-e-editorial-7)
   - [Fotografia Comercial (5)](#fotografia-comercial-5)
-  - [Cinematográfico e Ficção Científica (11)](#cinematográfico-e-ficção-científica-11)
+  - [Cinematográfico e Ficção Científica (12)](#cinematográfico-e-ficção-científica-12)
   - [Pôster e Tipografia (5)](#pôster-e-tipografia-5)
   - [Design de Personagens e Concept Art (6)](#design-de-personagens-e-concept-art-6)
   - [Arquitetura e Interiores (5)](#arquitetura-e-interiores-5)
-  - [Ilustração Estilizada (9)](#ilustração-estilizada-9)
+  - [Ilustração Estilizada (10)](#ilustração-estilizada-10)
 - [Como Contribuir](#como-contribuir)
 - [Créditos e Atribuição](#créditos-e-atribuição)
 - [Licença](#licença)
@@ -194,7 +194,7 @@ Ethereal concept art, a floor-length gown floating unsupported in a shaft of col
 - **Criador original:** [@MayorKingAI](https://x.com/MayorKingAI/status/2131746367852712434) · Curtidas: 91 · Visualizações: 3,265
 - **[Testar este prompt no Nereo →](https://www.nereo.io/pt/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=043-sportswear-ukiyo-e-editorial-campaign)**
 
-### Cinematográfico e Ficção Científica (11)
+### Cinematográfico e Ficção Científica (12)
 
 #### 1. Cena de Cinema em Cores Super Panavision 70 dos Anos 50
 
@@ -343,6 +343,20 @@ film still. Contemporary American road movie drama. {{SUBJECT}}, authentic human
 - **Variáveis:** `{{SUBJECT}}`
 - **Criador original:** [@92digitalartArt](https://x.com/92digitalartArt/status/2132607819253764516) · Curtidas: 33 · Visualizações: 1,243
 - **[Testar este prompt no Nereo →](https://www.nereo.io/pt/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=047-american-road-movie-cooke-s4-still)**
+
+#### 12. Cena 35mm de drama de sobrevivência marítima (lente Zeiss Prime)
+
+![Cena 35mm de drama de sobrevivência marítima (lente Zeiss Prime)](assets/cases/049-maritime-survival-drama-film-still.webp)
+
+**Prompt:**
+
+```text
+film still. Maritime survival drama. {{SUBJECT}}, authentic human expressions, believable physical details, realistic skin and material textures, natural environmental imperfections, ultra realistic photographic detail. Color palette: #243B49, #526B72, #A9B6B4, #C4A044, #E1E5DF. Rugged cinematic contrast, deep slate-blue shadows, desaturated ocean-gray midtones, restrained mustard-yellow accents, soft pearl-white highlights, motivated overcast natural lighting and subdued practical illumination, minimal optical bloom and delicate silver halation, fine organic 35mm film grain, authentic Zeiss Supreme Prime spherical lens character, realistic optical depth of field, natural atmospheric separation, controlled highlight roll-off, sophisticated maritime cinematic film grading --v 9
+```
+
+- **Variáveis:** `{{SUBJECT}}`
+- **Criador original:** [@92digitalartArt](https://x.com/92digitalartArt/status/2132865780232388913) · Curtidas: 21 · Visualizações: 611
+- **[Testar este prompt no Nereo →](https://www.nereo.io/pt/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=049-maritime-survival-drama-film-still)**
 
 ### Pôster e Tipografia (5)
 
@@ -559,7 +573,7 @@ An open petrol-blue travelling trunk containing a complete gothic seaside hotel,
 - **Criador original:** [@tisch_eins](https://x.com/tisch_eins/status/2131645245448237065) · Curtidas: 6 · Visualizações: 195
 - **[Testar este prompt no Nereo →](https://www.nereo.io/pt/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=026-travelling-trunk-gothic-hotel-cutaway)**
 
-### Ilustração Estilizada (9)
+### Ilustração Estilizada (10)
 
 #### 1. Aquarela Abstrata Fluida com Pinceladas Amplas
 
@@ -681,6 +695,20 @@ Inez, a 38-year-old harbor crane operator with a dark side braid, a saffron slee
 - **Variáveis:** `{{PROMPT}}`
 - **Criador original:** [@umesh_ai](https://x.com/umesh_ai/status/2132812939229122926) · Curtidas: 20 · Visualizações: 639
 - **[Testar este prompt no Nereo →](https://www.nereo.io/pt/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=048-surreal-rolled-swimming-pool-sref)**
+
+#### 10. Cena de anime cel de mistério cyberpunk dos anos 90
+
+![Cena de anime cel de mistério cyberpunk dos anos 90](assets/cases/050-1990s-cyberpunk-mystery-anime-still.webp)
+
+**Prompt:**
+
+```text
+anime film still. cyberpunk mystery. {{SUBJECT}}, detailed hand-painted background, iconic 1990s anime aesthetic. The palette is #181B2F, #394C68, #985C83, #D98F72, #B8D9D5. Dramatic cinematic contrast, deep midnight-indigo shadows, desaturated steel-blue midtones, dusty magenta and warm copper highlights, rich multilayered cel shading with soft gradients, crisp delicate line art, expressive original anime characters, meticulously hand-painted urban backgrounds, restrained neon optical bloom, subtle chromatic halation, fine 35mm analog film grain, natural colors, motivated cinematic lighting, atmospheric depth, emotional storytelling, nostalgic high-budget anime feature film feeling --v 9
+```
+
+- **Variáveis:** `{{SUBJECT}}`
+- **Criador original:** [@92digitalartArt](https://x.com/92digitalartArt/status/2132813322785288687) · Curtidas: 21 · Visualizações: 506
+- **[Testar este prompt no Nereo →](https://www.nereo.io/pt/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=050-1990s-cyberpunk-mystery-anime-still)**
 
 ## Como Contribuir
 

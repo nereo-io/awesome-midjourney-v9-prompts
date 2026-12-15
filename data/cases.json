@@ -2321,6 +2321,108 @@
           "title": "Sürreal Havadan Sanat Tarzı Tarifi (--sref 1165771804 + --hd)"
         }
       }
+    },
+    {
+      "id": "049-maritime-survival-drama-film-still",
+      "title": "Maritime Survival Drama 35mm Film Still (Zeiss Prime)",
+      "category": "Cinematic & Sci-Fi",
+      "prompt": "film still. Maritime survival drama. {{SUBJECT}}, authentic human expressions, believable physical details, realistic skin and material textures, natural environmental imperfections, ultra realistic photographic detail. Color palette: #243B49, #526B72, #A9B6B4, #C4A044, #E1E5DF. Rugged cinematic contrast, deep slate-blue shadows, desaturated ocean-gray midtones, restrained mustard-yellow accents, soft pearl-white highlights, motivated overcast natural lighting and subdued practical illumination, minimal optical bloom and delicate silver halation, fine organic 35mm film grain, authentic Zeiss Supreme Prime spherical lens character, realistic optical depth of field, natural atmospheric separation, controlled highlight roll-off, sophisticated maritime cinematic film grading --v 9",
+      "placeholders": [
+        "SUBJECT"
+      ],
+      "author_handle": "@92digitalartArt",
+      "tweet_url": "https://x.com/92digitalartArt/status/2132865780232388913",
+      "media_local": "assets/cases/049-maritime-survival-drama-film-still.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-midjourney-v9-prompts/cases/049-maritime-survival-drama-film-still.webp",
+      "likes": 21,
+      "views": 611,
+      "added_at": "2026-12-16",
+      "model": "Midjourney V9",
+      "source_media_url": "https://pbs.twimg.com/media/HZl2EFZWUAA-PtE.jpg",
+      "aspect_ratio": "16:9",
+      "i18n": {
+        "zh-CN": {
+          "title": "远洋海难求生电影 35mm 胶片剧照（Zeiss 镜头 + 海洋冷调 HEX）"
+        },
+        "zh-TW": {
+          "title": "遠洋海難求生電影 35mm 膠片劇照（Zeiss 鏡頭 + 海洋冷調 HEX）"
+        },
+        "ja": {
+          "title": "海洋サバイバルドラマ35mm映画スチル（Zeiss＋海洋HEX配色）"
+        },
+        "ko": {
+          "title": "해양 서바이벌 드라마 35mm 영화 스틸 (Zeiss + 오션 HEX 팔레트)"
+        },
+        "es": {
+          "title": "Fotograma 35mm de drama de supervivencia marítima (Zeiss Prime)"
+        },
+        "pt": {
+          "title": "Cena 35mm de drama de sobrevivência marítima (lente Zeiss Prime)"
+        },
+        "de": {
+          "title": "Maritimes Survival-Drama 35mm Filmstill (Zeiss Supreme Prime)"
+        },
+        "fr": {
+          "title": "Image 35mm de drame de survie maritime (optique Zeiss Prime)"
+        },
+        "ru": {
+          "title": "Кадр морской драмы о выживании на 35-мм плёнке (Zeiss Prime)"
+        },
+        "tr": {
+          "title": "Denizde Hayatta Kalma Draması 35mm Film Karesi (Zeiss Prime)"
+        }
+      }
+    },
+    {
+      "id": "050-1990s-cyberpunk-mystery-anime-still",
+      "title": "1990s Cyberpunk Mystery Feature-Film Anime Cel Still",
+      "category": "Stylized Illustration",
+      "prompt": "anime film still. cyberpunk mystery. {{SUBJECT}}, detailed hand-painted background, iconic 1990s anime aesthetic. The palette is #181B2F, #394C68, #985C83, #D98F72, #B8D9D5. Dramatic cinematic contrast, deep midnight-indigo shadows, desaturated steel-blue midtones, dusty magenta and warm copper highlights, rich multilayered cel shading with soft gradients, crisp delicate line art, expressive original anime characters, meticulously hand-painted urban backgrounds, restrained neon optical bloom, subtle chromatic halation, fine 35mm analog film grain, natural colors, motivated cinematic lighting, atmospheric depth, emotional storytelling, nostalgic high-budget anime feature film feeling --v 9",
+      "placeholders": [
+        "SUBJECT"
+      ],
+      "author_handle": "@92digitalartArt",
+      "tweet_url": "https://x.com/92digitalartArt/status/2132813322785288687",
+      "media_local": "assets/cases/050-1990s-cyberpunk-mystery-anime-still.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-midjourney-v9-prompts/cases/050-1990s-cyberpunk-mystery-anime-still.webp",
+      "likes": 21,
+      "views": 506,
+      "added_at": "2026-12-16",
+      "model": "Midjourney V9",
+      "source_media_url": "https://pbs.twimg.com/media/HZlGPCQWoAArdKH.jpg",
+      "aspect_ratio": "16:9",
+      "i18n": {
+        "zh-CN": {
+          "title": "1990s 赛博朋克悬疑剧场版动画赛璐珞手绘剧照"
+        },
+        "zh-TW": {
+          "title": "1990s 賽博龐克懸疑劇場版動畫賽璐珞手繪劇照"
+        },
+        "ja": {
+          "title": "1990年代サイバーパンク・ミステリー劇場版アニメセル画スチル"
+        },
+        "ko": {
+          "title": "1990년대 사이버펑크 미스터리 극장판 애니메이션 셀화 스틸"
+        },
+        "es": {
+          "title": "Fotograma anime cel de misterio cyberpunk de los años 90"
+        },
+        "pt": {
+          "title": "Cena de anime cel de mistério cyberpunk dos anos 90"
+        },
+        "de": {
+          "title": "1990er Cyberpunk-Mystery-Kinofilm-Anime-Cel-Standbild"
+        },
+        "fr": {
+          "title": "Image celluloïd d'anime cyberpunk mystère des années 90"
+        },
+        "ru": {
+          "title": "Кадр полнометражного киберпанк-аниме 1990-х с ручной прорисовкой"
+        },
+        "tr": {
+          "title": "1990'lar Siberpunk Gizem Sinema Animesi Cel Film Karesi"
+        }
+      }
     }
   ],
   "r2_cdn_base": "https://r2.nereo.io",

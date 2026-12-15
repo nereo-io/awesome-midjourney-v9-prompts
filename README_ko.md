@@ -6,7 +6,7 @@ X 커뮤니티에서 검증된 **Midjourney v9** 고퀄리티 프롬프트와 �
 
 **[Nereo에서 Midjourney v9 온라인 체험하기 →](https://www.nereo.io/ko/midjourney-v9?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)** · [Nereo AI 이미지 워크스페이스 열기](https://www.nereo.io/ko/text-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)
 
-총 **48**개 엄선 사례 · **7**개 카테고리 · 업데이트: **2026-12-15** · 라이선스: **CC BY 4.0**
+총 **50**개 엄선 사례 · **7**개 카테고리 · 업데이트: **2026-12-15** · 라이선스: **CC BY 4.0**
 
 ## 목차
 
@@ -14,11 +14,11 @@ X 커뮤니티에서 검증된 **Midjourney v9** 고퀄리티 프롬프트와 �
 - [엄선 프롬프트 갤러리](#엄선-프롬프트-갤러리)
   - [인물 & 에디토리얼 (7)](#인물-에디토리얼-7)
   - [상업 사진 (5)](#상업-사진-5)
-  - [시네마틱 & SF (11)](#시네마틱-sf-11)
+  - [시네마틱 & SF (12)](#시네마틱-sf-12)
   - [포스터 & 타이포그래피 (5)](#포스터-타이포그래피-5)
   - [캐릭터 & 콘셉트 디자인 (6)](#캐릭터-콘셉트-디자인-6)
   - [건축 & 인테리어 (5)](#건축-인테리어-5)
-  - [스타일화 일러스트레이션 (9)](#스타일화-일러스트레이션-9)
+  - [스타일화 일러스트레이션 (10)](#스타일화-일러스트레이션-10)
 - [기여하기](#기여하기)
 - [크레딧 및 출처](#크레딧-및-출처)
 - [라이선스](#라이선스)
@@ -194,7 +194,7 @@ Ethereal concept art, a floor-length gown floating unsupported in a shaft of col
 - **원작자:** [@MayorKingAI](https://x.com/MayorKingAI/status/2131746367852712434) · 좋아요: 91 · 조회수: 3,265
 - **[Nereo에서 이 프롬프트 실행 →](https://www.nereo.io/ko/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=043-sportswear-ukiyo-e-editorial-campaign)**
 
-### 시네마틱 & SF (11)
+### 시네마틱 & SF (12)
 
 #### 1. 1950년대 슈퍼 파나비전 70 컬러 영화 스틸컷
 
@@ -343,6 +343,20 @@ film still. Contemporary American road movie drama. {{SUBJECT}}, authentic human
 - **치환 변수:** `{{SUBJECT}}`
 - **원작자:** [@92digitalartArt](https://x.com/92digitalartArt/status/2132607819253764516) · 좋아요: 33 · 조회수: 1,243
 - **[Nereo에서 이 프롬프트 실행 →](https://www.nereo.io/ko/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=047-american-road-movie-cooke-s4-still)**
+
+#### 12. 해양 서바이벌 드라마 35mm 영화 스틸 (Zeiss + 오션 HEX 팔레트)
+
+![해양 서바이벌 드라마 35mm 영화 스틸 (Zeiss + 오션 HEX 팔레트)](assets/cases/049-maritime-survival-drama-film-still.webp)
+
+**프롬프트:**
+
+```text
+film still. Maritime survival drama. {{SUBJECT}}, authentic human expressions, believable physical details, realistic skin and material textures, natural environmental imperfections, ultra realistic photographic detail. Color palette: #243B49, #526B72, #A9B6B4, #C4A044, #E1E5DF. Rugged cinematic contrast, deep slate-blue shadows, desaturated ocean-gray midtones, restrained mustard-yellow accents, soft pearl-white highlights, motivated overcast natural lighting and subdued practical illumination, minimal optical bloom and delicate silver halation, fine organic 35mm film grain, authentic Zeiss Supreme Prime spherical lens character, realistic optical depth of field, natural atmospheric separation, controlled highlight roll-off, sophisticated maritime cinematic film grading --v 9
+```
+
+- **치환 변수:** `{{SUBJECT}}`
+- **원작자:** [@92digitalartArt](https://x.com/92digitalartArt/status/2132865780232388913) · 좋아요: 21 · 조회수: 611
+- **[Nereo에서 이 프롬프트 실행 →](https://www.nereo.io/ko/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=049-maritime-survival-drama-film-still)**
 
 ### 포스터 & 타이포그래피 (5)
 
@@ -559,7 +573,7 @@ An open petrol-blue travelling trunk containing a complete gothic seaside hotel,
 - **원작자:** [@tisch_eins](https://x.com/tisch_eins/status/2131645245448237065) · 좋아요: 6 · 조회수: 195
 - **[Nereo에서 이 프롬프트 실행 →](https://www.nereo.io/ko/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=026-travelling-trunk-gothic-hotel-cutaway)**
 
-### 스타일화 일러스트레이션 (9)
+### 스타일화 일러스트레이션 (10)
 
 #### 1. 자유로운 대담한 붓터치 수채화 번짐 스타일
 
@@ -681,6 +695,20 @@ Inez, a 38-year-old harbor crane operator with a dark side braid, a saffron slee
 - **치환 변수:** `{{PROMPT}}`
 - **원작자:** [@umesh_ai](https://x.com/umesh_ai/status/2132812939229122926) · 좋아요: 20 · 조회수: 639
 - **[Nereo에서 이 프롬프트 실행 →](https://www.nereo.io/ko/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=048-surreal-rolled-swimming-pool-sref)**
+
+#### 10. 1990년대 사이버펑크 미스터리 극장판 애니메이션 셀화 스틸
+
+![1990년대 사이버펑크 미스터리 극장판 애니메이션 셀화 스틸](assets/cases/050-1990s-cyberpunk-mystery-anime-still.webp)
+
+**프롬프트:**
+
+```text
+anime film still. cyberpunk mystery. {{SUBJECT}}, detailed hand-painted background, iconic 1990s anime aesthetic. The palette is #181B2F, #394C68, #985C83, #D98F72, #B8D9D5. Dramatic cinematic contrast, deep midnight-indigo shadows, desaturated steel-blue midtones, dusty magenta and warm copper highlights, rich multilayered cel shading with soft gradients, crisp delicate line art, expressive original anime characters, meticulously hand-painted urban backgrounds, restrained neon optical bloom, subtle chromatic halation, fine 35mm analog film grain, natural colors, motivated cinematic lighting, atmospheric depth, emotional storytelling, nostalgic high-budget anime feature film feeling --v 9
+```
+
+- **치환 변수:** `{{SUBJECT}}`
+- **원작자:** [@92digitalartArt](https://x.com/92digitalartArt/status/2132813322785288687) · 좋아요: 21 · 조회수: 506
+- **[Nereo에서 이 프롬프트 실행 →](https://www.nereo.io/ko/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=050-1990s-cyberpunk-mystery-anime-still)**
 
 ## 기여하기
 

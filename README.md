@@ -6,7 +6,7 @@ Curated, high-engagement **Midjourney v9** prompts with real visual previews, re
 
 **[Try Midjourney v9 Online on Nereo →](https://www.nereo.io/midjourney-v9?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)** · [Open Nereo AI Image Workspace](https://www.nereo.io/text-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)
 
-**48** curated cases across **7** categories · Updated **2026-12-15** · License: **CC BY 4.0**
+**50** curated cases across **7** categories · Updated **2026-12-15** · License: **CC BY 4.0**
 
 ## Table of Contents
 
@@ -14,11 +14,11 @@ Curated, high-engagement **Midjourney v9** prompts with real visual previews, re
 - [Curated Prompt Gallery](#curated-prompt-gallery)
   - [Portrait & Editorial (7)](#portrait-editorial-7)
   - [Commercial Photography (5)](#commercial-photography-5)
-  - [Cinematic & Sci-Fi (11)](#cinematic-sci-fi-11)
+  - [Cinematic & Sci-Fi (12)](#cinematic-sci-fi-12)
   - [Poster & Typography (5)](#poster-typography-5)
   - [Character & Concept Design (6)](#character-concept-design-6)
   - [Architecture & Interior (5)](#architecture-interior-5)
-  - [Stylized Illustration (9)](#stylized-illustration-9)
+  - [Stylized Illustration (10)](#stylized-illustration-10)
 - [Contributing](#contributing)
 - [Credits & Attribution](#credits-attribution)
 - [License](#license)
@@ -194,7 +194,7 @@ Ethereal concept art, a floor-length gown floating unsupported in a shaft of col
 - **Original Creator:** [@MayorKingAI](https://x.com/MayorKingAI/status/2131746367852712434) · Likes: 91 · Views: 3,265
 - **[Try this prompt on Nereo →](https://www.nereo.io/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=043-sportswear-ukiyo-e-editorial-campaign)**
 
-### Cinematic & Sci-Fi (11)
+### Cinematic & Sci-Fi (12)
 
 #### 1. 1950s Super Panavision 70 Color Film Still
 
@@ -343,6 +343,20 @@ film still. Contemporary American road movie drama. {{SUBJECT}}, authentic human
 - **Placeholders:** `{{SUBJECT}}`
 - **Original Creator:** [@92digitalartArt](https://x.com/92digitalartArt/status/2132607819253764516) · Likes: 33 · Views: 1,243
 - **[Try this prompt on Nereo →](https://www.nereo.io/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=047-american-road-movie-cooke-s4-still)**
+
+#### 12. Maritime Survival Drama 35mm Film Still (Zeiss Prime)
+
+![Maritime Survival Drama 35mm Film Still (Zeiss Prime)](assets/cases/049-maritime-survival-drama-film-still.webp)
+
+**Prompt:**
+
+```text
+film still. Maritime survival drama. {{SUBJECT}}, authentic human expressions, believable physical details, realistic skin and material textures, natural environmental imperfections, ultra realistic photographic detail. Color palette: #243B49, #526B72, #A9B6B4, #C4A044, #E1E5DF. Rugged cinematic contrast, deep slate-blue shadows, desaturated ocean-gray midtones, restrained mustard-yellow accents, soft pearl-white highlights, motivated overcast natural lighting and subdued practical illumination, minimal optical bloom and delicate silver halation, fine organic 35mm film grain, authentic Zeiss Supreme Prime spherical lens character, realistic optical depth of field, natural atmospheric separation, controlled highlight roll-off, sophisticated maritime cinematic film grading --v 9
+```
+
+- **Placeholders:** `{{SUBJECT}}`
+- **Original Creator:** [@92digitalartArt](https://x.com/92digitalartArt/status/2132865780232388913) · Likes: 21 · Views: 611
+- **[Try this prompt on Nereo →](https://www.nereo.io/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=049-maritime-survival-drama-film-still)**
 
 ### Poster & Typography (5)
 
@@ -559,7 +573,7 @@ An open petrol-blue travelling trunk containing a complete gothic seaside hotel,
 - **Original Creator:** [@tisch_eins](https://x.com/tisch_eins/status/2131645245448237065) · Likes: 6 · Views: 195
 - **[Try this prompt on Nereo →](https://www.nereo.io/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=026-travelling-trunk-gothic-hotel-cutaway)**
 
-### Stylized Illustration (9)
+### Stylized Illustration (10)
 
 #### 1. Loose Oversized Watercolor Drift Wash
 
@@ -681,6 +695,20 @@ Inez, a 38-year-old harbor crane operator with a dark side braid, a saffron slee
 - **Placeholders:** `{{PROMPT}}`
 - **Original Creator:** [@umesh_ai](https://x.com/umesh_ai/status/2132812939229122926) · Likes: 20 · Views: 639
 - **[Try this prompt on Nereo →](https://www.nereo.io/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=048-surreal-rolled-swimming-pool-sref)**
+
+#### 10. 1990s Cyberpunk Mystery Feature-Film Anime Cel Still
+
+![1990s Cyberpunk Mystery Feature-Film Anime Cel Still](assets/cases/050-1990s-cyberpunk-mystery-anime-still.webp)
+
+**Prompt:**
+
+```text
+anime film still. cyberpunk mystery. {{SUBJECT}}, detailed hand-painted background, iconic 1990s anime aesthetic. The palette is #181B2F, #394C68, #985C83, #D98F72, #B8D9D5. Dramatic cinematic contrast, deep midnight-indigo shadows, desaturated steel-blue midtones, dusty magenta and warm copper highlights, rich multilayered cel shading with soft gradients, crisp delicate line art, expressive original anime characters, meticulously hand-painted urban backgrounds, restrained neon optical bloom, subtle chromatic halation, fine 35mm analog film grain, natural colors, motivated cinematic lighting, atmospheric depth, emotional storytelling, nostalgic high-budget anime feature film feeling --v 9
+```
+
+- **Placeholders:** `{{SUBJECT}}`
+- **Original Creator:** [@92digitalartArt](https://x.com/92digitalartArt/status/2132813322785288687) · Likes: 21 · Views: 506
+- **[Try this prompt on Nereo →](https://www.nereo.io/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=050-1990s-cyberpunk-mystery-anime-still)**
 
 ## Contributing
 

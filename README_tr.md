@@ -6,7 +6,7 @@ X topluluğundan seçilmiş **Midjourney v9** istemleri, gerçek önizleme görs
 
 **[Midjourney v9 Modelini Nereo'da Çevrimiçi Dene →](https://www.nereo.io/tr/midjourney-v9?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)** · [Nereo Yapay Zeka Görsel Alanını Aç](https://www.nereo.io/tr/text-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)
 
-**7** kategoride **48** seçkin örnek · Güncelleme: **2026-12-15** · Lisans: **CC BY 4.0**
+**7** kategoride **50** seçkin örnek · Güncelleme: **2026-12-15** · Lisans: **CC BY 4.0**
 
 ## İçindekiler
 
@@ -14,11 +14,11 @@ X topluluğundan seçilmiş **Midjourney v9** istemleri, gerçek önizleme görs
 - [Seçkin İstem Galerisi](#seçkin-i̇stem-galerisi)
   - [Portre ve Editoryal (7)](#portre-ve-editoryal-7)
   - [Ticari Fotoğrafçılık (5)](#ticari-fotoğrafçılık-5)
-  - [Sinematik ve Bilim Kurgu (11)](#sinematik-ve-bilim-kurgu-11)
+  - [Sinematik ve Bilim Kurgu (12)](#sinematik-ve-bilim-kurgu-12)
   - [Poster ve Tipografi (5)](#poster-ve-tipografi-5)
   - [Karakter ve Konsept Tasarımı (6)](#karakter-ve-konsept-tasarımı-6)
   - [Mimari ve İç Mekan (5)](#mimari-ve-i̇ç-mekan-5)
-  - [Stilize İllüstrasyon (9)](#stilize-i̇llüstrasyon-9)
+  - [Stilize İllüstrasyon (10)](#stilize-i̇llüstrasyon-10)
 - [Katkıda Bulunma](#katkıda-bulunma)
 - [Kaynaklar ve Atıf](#kaynaklar-ve-atıf)
 - [Lisans](#lisans)
@@ -194,7 +194,7 @@ Ethereal concept art, a floor-length gown floating unsupported in a shaft of col
 - **Orijinal Yazar:** [@MayorKingAI](https://x.com/MayorKingAI/status/2131746367852712434) · Beğeni: 91 · Görüntülenme: 3,265
 - **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=043-sportswear-ukiyo-e-editorial-campaign)**
 
-### Sinematik ve Bilim Kurgu (11)
+### Sinematik ve Bilim Kurgu (12)
 
 #### 1. 1950'ler Super Panavision 70 Renkli Sinema Karesi
 
@@ -343,6 +343,20 @@ film still. Contemporary American road movie drama. {{SUBJECT}}, authentic human
 - **Yer Tutucular:** `{{SUBJECT}}`
 - **Orijinal Yazar:** [@92digitalartArt](https://x.com/92digitalartArt/status/2132607819253764516) · Beğeni: 33 · Görüntülenme: 1,243
 - **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=047-american-road-movie-cooke-s4-still)**
+
+#### 12. Denizde Hayatta Kalma Draması 35mm Film Karesi (Zeiss Prime)
+
+![Denizde Hayatta Kalma Draması 35mm Film Karesi (Zeiss Prime)](assets/cases/049-maritime-survival-drama-film-still.webp)
+
+**İstem (Prompt):**
+
+```text
+film still. Maritime survival drama. {{SUBJECT}}, authentic human expressions, believable physical details, realistic skin and material textures, natural environmental imperfections, ultra realistic photographic detail. Color palette: #243B49, #526B72, #A9B6B4, #C4A044, #E1E5DF. Rugged cinematic contrast, deep slate-blue shadows, desaturated ocean-gray midtones, restrained mustard-yellow accents, soft pearl-white highlights, motivated overcast natural lighting and subdued practical illumination, minimal optical bloom and delicate silver halation, fine organic 35mm film grain, authentic Zeiss Supreme Prime spherical lens character, realistic optical depth of field, natural atmospheric separation, controlled highlight roll-off, sophisticated maritime cinematic film grading --v 9
+```
+
+- **Yer Tutucular:** `{{SUBJECT}}`
+- **Orijinal Yazar:** [@92digitalartArt](https://x.com/92digitalartArt/status/2132865780232388913) · Beğeni: 21 · Görüntülenme: 611
+- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=049-maritime-survival-drama-film-still)**
 
 ### Poster ve Tipografi (5)
 
@@ -559,7 +573,7 @@ An open petrol-blue travelling trunk containing a complete gothic seaside hotel,
 - **Orijinal Yazar:** [@tisch_eins](https://x.com/tisch_eins/status/2131645245448237065) · Beğeni: 6 · Görüntülenme: 195
 - **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=026-travelling-trunk-gothic-hotel-cutaway)**
 
-### Stilize İllüstrasyon (9)
+### Stilize İllüstrasyon (10)
 
 #### 1. Geniş Fırça Darbeli Akışkan Soyut Suluboya
 
@@ -681,6 +695,20 @@ Inez, a 38-year-old harbor crane operator with a dark side braid, a saffron slee
 - **Yer Tutucular:** `{{PROMPT}}`
 - **Orijinal Yazar:** [@umesh_ai](https://x.com/umesh_ai/status/2132812939229122926) · Beğeni: 20 · Görüntülenme: 639
 - **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=048-surreal-rolled-swimming-pool-sref)**
+
+#### 10. 1990'lar Siberpunk Gizem Sinema Animesi Cel Film Karesi
+
+![1990'lar Siberpunk Gizem Sinema Animesi Cel Film Karesi](assets/cases/050-1990s-cyberpunk-mystery-anime-still.webp)
+
+**İstem (Prompt):**
+
+```text
+anime film still. cyberpunk mystery. {{SUBJECT}}, detailed hand-painted background, iconic 1990s anime aesthetic. The palette is #181B2F, #394C68, #985C83, #D98F72, #B8D9D5. Dramatic cinematic contrast, deep midnight-indigo shadows, desaturated steel-blue midtones, dusty magenta and warm copper highlights, rich multilayered cel shading with soft gradients, crisp delicate line art, expressive original anime characters, meticulously hand-painted urban backgrounds, restrained neon optical bloom, subtle chromatic halation, fine 35mm analog film grain, natural colors, motivated cinematic lighting, atmospheric depth, emotional storytelling, nostalgic high-budget anime feature film feeling --v 9
+```
+
+- **Yer Tutucular:** `{{SUBJECT}}`
+- **Orijinal Yazar:** [@92digitalartArt](https://x.com/92digitalartArt/status/2132813322785288687) · Beğeni: 21 · Görüntülenme: 506
+- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=050-1990s-cyberpunk-mystery-anime-still)**
 
 ## Katkıda Bulunma
 

@@ -6,7 +6,7 @@ Hochwertige **Midjourney v9**-Prompts aus der X-Community mit echten Vorschaubil
 
 **[Midjourney v9 online auf Nereo testen →](https://www.nereo.io/de/midjourney-v9?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)** · [Nereo KI-Bild-Workspace öffnen](https://www.nereo.io/de/text-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)
 
-**48** kuratierte Beispiele in **7** Kategorien · Stand: **2026-12-15** · Lizenz: **CC BY 4.0**
+**50** kuratierte Beispiele in **7** Kategorien · Stand: **2026-12-15** · Lizenz: **CC BY 4.0**
 
 ## Inhaltsverzeichnis
 
@@ -14,11 +14,11 @@ Hochwertige **Midjourney v9**-Prompts aus der X-Community mit echten Vorschaubil
 - [Kuratierte Prompt-Galerie](#kuratierte-prompt-galerie)
   - [Porträt & Editorial (7)](#porträt-editorial-7)
   - [Werbefotografie (5)](#werbefotografie-5)
-  - [Filmisch & Sci-Fi (11)](#filmisch-sci-fi-11)
+  - [Filmisch & Sci-Fi (12)](#filmisch-sci-fi-12)
   - [Poster & Typografie (5)](#poster-typografie-5)
   - [Charakter- & Konzeptdesign (6)](#charakter-konzeptdesign-6)
   - [Architektur & Innenarchitektur (5)](#architektur-innenarchitektur-5)
-  - [Stilisierte Illustration (9)](#stilisierte-illustration-9)
+  - [Stilisierte Illustration (10)](#stilisierte-illustration-10)
 - [Mitwirken](#mitwirken)
 - [Credits & Urhebernennung](#credits-urhebernennung)
 - [Lizenz](#lizenz)
@@ -194,7 +194,7 @@ Ethereal concept art, a floor-length gown floating unsupported in a shaft of col
 - **Originalautor:** [@MayorKingAI](https://x.com/MayorKingAI/status/2131746367852712434) · Likes: 91 · Aufrufe: 3,265
 - **[Diesen Prompt auf Nereo testen →](https://www.nereo.io/de/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=043-sportswear-ukiyo-e-editorial-campaign)**
 
-### Filmisch & Sci-Fi (11)
+### Filmisch & Sci-Fi (12)
 
 #### 1. 1950er Super-Panavision-70 Farbfilm-Standbild
 
@@ -343,6 +343,20 @@ film still. Contemporary American road movie drama. {{SUBJECT}}, authentic human
 - **Platzhalter:** `{{SUBJECT}}`
 - **Originalautor:** [@92digitalartArt](https://x.com/92digitalartArt/status/2132607819253764516) · Likes: 33 · Aufrufe: 1,243
 - **[Diesen Prompt auf Nereo testen →](https://www.nereo.io/de/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=047-american-road-movie-cooke-s4-still)**
+
+#### 12. Maritimes Survival-Drama 35mm Filmstill (Zeiss Supreme Prime)
+
+![Maritimes Survival-Drama 35mm Filmstill (Zeiss Supreme Prime)](assets/cases/049-maritime-survival-drama-film-still.webp)
+
+**Prompt:**
+
+```text
+film still. Maritime survival drama. {{SUBJECT}}, authentic human expressions, believable physical details, realistic skin and material textures, natural environmental imperfections, ultra realistic photographic detail. Color palette: #243B49, #526B72, #A9B6B4, #C4A044, #E1E5DF. Rugged cinematic contrast, deep slate-blue shadows, desaturated ocean-gray midtones, restrained mustard-yellow accents, soft pearl-white highlights, motivated overcast natural lighting and subdued practical illumination, minimal optical bloom and delicate silver halation, fine organic 35mm film grain, authentic Zeiss Supreme Prime spherical lens character, realistic optical depth of field, natural atmospheric separation, controlled highlight roll-off, sophisticated maritime cinematic film grading --v 9
+```
+
+- **Platzhalter:** `{{SUBJECT}}`
+- **Originalautor:** [@92digitalartArt](https://x.com/92digitalartArt/status/2132865780232388913) · Likes: 21 · Aufrufe: 611
+- **[Diesen Prompt auf Nereo testen →](https://www.nereo.io/de/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=049-maritime-survival-drama-film-still)**
 
 ### Poster & Typografie (5)
 
@@ -559,7 +573,7 @@ An open petrol-blue travelling trunk containing a complete gothic seaside hotel,
 - **Originalautor:** [@tisch_eins](https://x.com/tisch_eins/status/2131645245448237065) · Likes: 6 · Aufrufe: 195
 - **[Diesen Prompt auf Nereo testen →](https://www.nereo.io/de/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=026-travelling-trunk-gothic-hotel-cutaway)**
 
-### Stilisierte Illustration (9)
+### Stilisierte Illustration (10)
 
 #### 1. Lockere abstrakte Aquarell-Lavierung mit breiten Pinselstrichen
 
@@ -681,6 +695,20 @@ Inez, a 38-year-old harbor crane operator with a dark side braid, a saffron slee
 - **Platzhalter:** `{{PROMPT}}`
 - **Originalautor:** [@umesh_ai](https://x.com/umesh_ai/status/2132812939229122926) · Likes: 20 · Aufrufe: 639
 - **[Diesen Prompt auf Nereo testen →](https://www.nereo.io/de/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=048-surreal-rolled-swimming-pool-sref)**
+
+#### 10. 1990er Cyberpunk-Mystery-Kinofilm-Anime-Cel-Standbild
+
+![1990er Cyberpunk-Mystery-Kinofilm-Anime-Cel-Standbild](assets/cases/050-1990s-cyberpunk-mystery-anime-still.webp)
+
+**Prompt:**
+
+```text
+anime film still. cyberpunk mystery. {{SUBJECT}}, detailed hand-painted background, iconic 1990s anime aesthetic. The palette is #181B2F, #394C68, #985C83, #D98F72, #B8D9D5. Dramatic cinematic contrast, deep midnight-indigo shadows, desaturated steel-blue midtones, dusty magenta and warm copper highlights, rich multilayered cel shading with soft gradients, crisp delicate line art, expressive original anime characters, meticulously hand-painted urban backgrounds, restrained neon optical bloom, subtle chromatic halation, fine 35mm analog film grain, natural colors, motivated cinematic lighting, atmospheric depth, emotional storytelling, nostalgic high-budget anime feature film feeling --v 9
+```
+
+- **Platzhalter:** `{{SUBJECT}}`
+- **Originalautor:** [@92digitalartArt](https://x.com/92digitalartArt/status/2132813322785288687) · Likes: 21 · Aufrufe: 506
+- **[Diesen Prompt auf Nereo testen →](https://www.nereo.io/de/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=050-1990s-cyberpunk-mystery-anime-still)**
 
 ## Mitwirken
 

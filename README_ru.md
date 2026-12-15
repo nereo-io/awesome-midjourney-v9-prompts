@@ -6,7 +6,7 @@
 
 **[Попробовать Midjourney v9 онлайн в Nereo →](https://www.nereo.io/ru/midjourney-v9?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)** · [Открыть генератор изображений Nereo](https://www.nereo.io/ru/text-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)
 
-**48** отобранных кейсов · **7** категорий · Обновлено: **2026-12-15** · Лицензия: **CC BY 4.0**
+**50** отобранных кейсов · **7** категорий · Обновлено: **2026-12-15** · Лицензия: **CC BY 4.0**
 
 ## Содержание
 
@@ -14,11 +14,11 @@
 - [Галерея промптов](#галерея-промптов)
   - [Портретная и журнальная съёмка (7)](#портретная-и-журнальная-съёмка-7)
   - [Коммерческая фотография (5)](#коммерческая-фотография-5)
-  - [Кинематографичные и Sci-Fi сцены (11)](#кинематографичные-и-sci-fi-сцены-11)
+  - [Кинематографичные и Sci-Fi сцены (12)](#кинематографичные-и-sci-fi-сцены-12)
   - [Постеры и типографика (5)](#постеры-и-типографика-5)
   - [Дизайн персонажей и концепт-арт (6)](#дизайн-персонажей-и-концепт-арт-6)
   - [Архитектура и интерьер (5)](#архитектура-и-интерьер-5)
-  - [Стилизованная иллюстрация (9)](#стилизованная-иллюстрация-9)
+  - [Стилизованная иллюстрация (10)](#стилизованная-иллюстрация-10)
 - [Как внести вклад](#как-внести-вклад)
 - [Благодарности и авторство](#благодарности-и-авторство)
 - [Лицензия](#лицензия)
@@ -194,7 +194,7 @@ Ethereal concept art, a floor-length gown floating unsupported in a shaft of col
 - **Автор оригинала:** [@MayorKingAI](https://x.com/MayorKingAI/status/2131746367852712434) · Лайки: 91 · Просмотры: 3,265
 - **[Запустить этот промпт в Nereo →](https://www.nereo.io/ru/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=043-sportswear-ukiyo-e-editorial-campaign)**
 
-### Кинематографичные и Sci-Fi сцены (11)
+### Кинематографичные и Sci-Fi сцены (12)
 
 #### 1. Кадр цветного кино 1950-х Super Panavision 70
 
@@ -343,6 +343,20 @@ film still. Contemporary American road movie drama. {{SUBJECT}}, authentic human
 - **Плейсхолдеры:** `{{SUBJECT}}`
 - **Автор оригинала:** [@92digitalartArt](https://x.com/92digitalartArt/status/2132607819253764516) · Лайки: 33 · Просмотры: 1,243
 - **[Запустить этот промпт в Nereo →](https://www.nereo.io/ru/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=047-american-road-movie-cooke-s4-still)**
+
+#### 12. Кадр морской драмы о выживании на 35-мм плёнке (Zeiss Prime)
+
+![Кадр морской драмы о выживании на 35-мм плёнке (Zeiss Prime)](assets/cases/049-maritime-survival-drama-film-still.webp)
+
+**Промпт:**
+
+```text
+film still. Maritime survival drama. {{SUBJECT}}, authentic human expressions, believable physical details, realistic skin and material textures, natural environmental imperfections, ultra realistic photographic detail. Color palette: #243B49, #526B72, #A9B6B4, #C4A044, #E1E5DF. Rugged cinematic contrast, deep slate-blue shadows, desaturated ocean-gray midtones, restrained mustard-yellow accents, soft pearl-white highlights, motivated overcast natural lighting and subdued practical illumination, minimal optical bloom and delicate silver halation, fine organic 35mm film grain, authentic Zeiss Supreme Prime spherical lens character, realistic optical depth of field, natural atmospheric separation, controlled highlight roll-off, sophisticated maritime cinematic film grading --v 9
+```
+
+- **Плейсхолдеры:** `{{SUBJECT}}`
+- **Автор оригинала:** [@92digitalartArt](https://x.com/92digitalartArt/status/2132865780232388913) · Лайки: 21 · Просмотры: 611
+- **[Запустить этот промпт в Nereo →](https://www.nereo.io/ru/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=049-maritime-survival-drama-film-still)**
 
 ### Постеры и типографика (5)
 
@@ -559,7 +573,7 @@ An open petrol-blue travelling trunk containing a complete gothic seaside hotel,
 - **Автор оригинала:** [@tisch_eins](https://x.com/tisch_eins/status/2131645245448237065) · Лайки: 6 · Просмотры: 195
 - **[Запустить этот промпт в Nereo →](https://www.nereo.io/ru/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=026-travelling-trunk-gothic-hotel-cutaway)**
 
-### Стилизованная иллюстрация (9)
+### Стилизованная иллюстрация (10)
 
 #### 1. Свободная акварельная заливка широкими мазками
 
@@ -681,6 +695,20 @@ Inez, a 38-year-old harbor crane operator with a dark side braid, a saffron slee
 - **Плейсхолдеры:** `{{PROMPT}}`
 - **Автор оригинала:** [@umesh_ai](https://x.com/umesh_ai/status/2132812939229122926) · Лайки: 20 · Просмотры: 639
 - **[Запустить этот промпт в Nereo →](https://www.nereo.io/ru/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=048-surreal-rolled-swimming-pool-sref)**
+
+#### 10. Кадр полнометражного киберпанк-аниме 1990-х с ручной прорисовкой
+
+![Кадр полнометражного киберпанк-аниме 1990-х с ручной прорисовкой](assets/cases/050-1990s-cyberpunk-mystery-anime-still.webp)
+
+**Промпт:**
+
+```text
+anime film still. cyberpunk mystery. {{SUBJECT}}, detailed hand-painted background, iconic 1990s anime aesthetic. The palette is #181B2F, #394C68, #985C83, #D98F72, #B8D9D5. Dramatic cinematic contrast, deep midnight-indigo shadows, desaturated steel-blue midtones, dusty magenta and warm copper highlights, rich multilayered cel shading with soft gradients, crisp delicate line art, expressive original anime characters, meticulously hand-painted urban backgrounds, restrained neon optical bloom, subtle chromatic halation, fine 35mm analog film grain, natural colors, motivated cinematic lighting, atmospheric depth, emotional storytelling, nostalgic high-budget anime feature film feeling --v 9
+```
+
+- **Плейсхолдеры:** `{{SUBJECT}}`
+- **Автор оригинала:** [@92digitalartArt](https://x.com/92digitalartArt/status/2132813322785288687) · Лайки: 21 · Просмотры: 506
+- **[Запустить этот промпт в Nereo →](https://www.nereo.io/ru/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=050-1990s-cyberpunk-mystery-anime-still)**
 
 ## Как внести вклад
 

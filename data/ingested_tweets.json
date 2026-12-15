@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T13:10:40Z",
+  "updated_at": "2026-12-15T19:07:20Z",
   "tweet_ids": [
     "2130098181669318937",
     "2130595815542468649",
@@ -356,7 +356,9 @@
     "2132626699083022351",
     "2132626699284271141",
     "2132737233480548771",
-    "2132812939229122926"
+    "2132812939229122926",
+    "2132813322785288687",
+    "2132865780232388913"
   ],
   "records": {
     "2131372089902825533": {
@@ -3886,6 +3888,20 @@
     "2132626699083022351": {
       "status": "rejected",
       "reason": "duplicate_prompt_of_047",
+      "processed_at": "2026-12-15"
+    },
+    "2132865780232388913": {
+      "status": "accepted",
+      "case_id": "049-maritime-survival-drama-film-still",
+      "author_handle": "@92digitalartArt",
+      "tweet_url": "https://x.com/92digitalartArt/status/2132865780232388913",
+      "processed_at": "2026-12-15"
+    },
+    "2132813322785288687": {
+      "status": "accepted",
+      "case_id": "050-1990s-cyberpunk-mystery-anime-still",
+      "author_handle": "@92digitalartArt",
+      "tweet_url": "https://x.com/92digitalartArt/status/2132813322785288687",
       "processed_at": "2026-12-15"
     }
   }
