@@ -6,15 +6,15 @@ X 커뮤니티에서 검증된 **Midjourney v9** 고퀄리티 프롬프트와 �
 
 **[Nereo에서 Midjourney v9 온라인 체험하기 →](https://www.nereo.io/ko/midjourney-v9?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)** · [Nereo AI 이미지 워크스페이스 열기](https://www.nereo.io/ko/text-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)
 
-총 **45**개 엄선 사례 · **7**개 카테고리 · 업데이트: **2026-12-15** · 라이선스: **CC BY 4.0**
+총 **47**개 엄선 사례 · **7**개 카테고리 · 업데이트: **2026-12-15** · 라이선스: **CC BY 4.0**
 
 ## 목차
 
 - [빠른 시작](#빠른-시작)
 - [엄선 프롬프트 갤러리](#엄선-프롬프트-갤러리)
-  - [인물 & 에디토리얼 (6)](#인물-에디토리얼-6)
+  - [인물 & 에디토리얼 (7)](#인물-에디토리얼-7)
   - [상업 사진 (5)](#상업-사진-5)
-  - [시네마틱 & SF (10)](#시네마틱-sf-10)
+  - [시네마틱 & SF (11)](#시네마틱-sf-11)
   - [포스터 & 타이포그래피 (5)](#포스터-타이포그래피-5)
   - [캐릭터 & 콘셉트 디자인 (6)](#캐릭터-콘셉트-디자인-6)
   - [건축 & 인테리어 (5)](#건축-인테리어-5)
@@ -31,7 +31,7 @@ X 커뮤니티에서 검증된 **Midjourney v9** 고퀄리티 프롬프트와 �
 
 ## 엄선 프롬프트 갤러리
 
-### 인물 & 에디토리얼 (6)
+### 인물 & 에디토리얼 (7)
 
 #### 1. 90년대 빈티지 테니스 클럽 스포츠웨어 에디토리얼
 
@@ -112,6 +112,20 @@ A striking woman with flowing copper-red hair and warm hazel eyes smiling confid
 - **원작자:** [@JasonHeatony7](https://x.com/JasonHeatony7/status/2131293934580113666) · 좋아요: 16 · 조회수: 360
 - **[Nereo에서 이 프롬프트 실행 →](https://www.nereo.io/ko/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=004-snowy-pine-forest-red-fox-editorial)**
 
+#### 7. 항저우 서호 몽환적 패션 스트리트 포토그래피 (초간단 프롬프트)
+
+![항저우 서호 몽환적 패션 스트리트 포토그래피 (초간단 프롬프트)](assets/cases/046-hangzhou-west-lake-fashion-street.webp)
+
+**프롬프트:**
+
+```text
+Street photography in {{CITY}}, fashion, {{LANDMARK}} illusory --v 9
+```
+
+- **치환 변수:** `{{CITY}}`, `{{LANDMARK}}`
+- **원작자:** [@LvPza](https://x.com/LvPza/status/2132737233480548771) · 좋아요: 39 · 조회수: 2,712
+- **[Nereo에서 이 프롬프트 실행 →](https://www.nereo.io/ko/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=046-hangzhou-west-lake-fashion-street)**
+
 ### 상업 사진 (5)
 
 #### 1. 글리치코어 픽셀 붕괴 포트레이트 (--thinking)
@@ -180,7 +194,7 @@ Ethereal concept art, a floor-length gown floating unsupported in a shaft of col
 - **원작자:** [@MayorKingAI](https://x.com/MayorKingAI/status/2131746367852712434) · 좋아요: 91 · 조회수: 3,265
 - **[Nereo에서 이 프롬프트 실행 →](https://www.nereo.io/ko/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=043-sportswear-ukiyo-e-editorial-campaign)**
 
-### 시네마틱 & SF (10)
+### 시네마틱 & SF (11)
 
 #### 1. 1950년대 슈퍼 파나비전 70 컬러 영화 스틸컷
 
@@ -315,6 +329,20 @@ film still. 1980s industrial conspiracy thriller. {{SUBJECT}}, believable physic
 - **치환 변수:** `{{SUBJECT}}`
 - **원작자:** [@92digitalartArt](https://x.com/92digitalartArt/status/2132514487726961067) · 좋아요: 40 · 조회수: 1,317
 - **[Nereo에서 이 프롬프트 실행 →](https://www.nereo.io/ko/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=044-1980s-industrial-conspiracy-film-still)**
+
+#### 11. 현대 아메리칸 로드무비 35mm 사막 영화 스틸 (Cooke S4 렌즈)
+
+![현대 아메리칸 로드무비 35mm 사막 영화 스틸 (Cooke S4 렌즈)](assets/cases/047-american-road-movie-cooke-s4-still.webp)
+
+**프롬프트:**
+
+```text
+film still. Contemporary American road movie drama. {{SUBJECT}}, authentic human expressions, believable physical details, realistic skin and material textures, natural environmental imperfections, ultra realistic photographic detail. Color palette: #C19A72, #788C96, #A65E48, #49443D, #E8DCC4. Soft cinematic contrast, warm earthy-brown shadows, desaturated dusty-blue midtones, restrained terracotta accents, creamy sun-bleached highlights, motivated natural desert sunlight, subtle golden optical bloom, delicate Kodak Vision3 35mm film grain, authentic Cooke S4 spherical cinema lens character, natural optical depth of field, smooth highlight roll-off, sophisticated warm cinematic film grading --ar 16:9 --v 9
+```
+
+- **치환 변수:** `{{SUBJECT}}`
+- **원작자:** [@92digitalartArt](https://x.com/92digitalartArt/status/2132607819253764516) · 좋아요: 33 · 조회수: 1,243
+- **[Nereo에서 이 프롬프트 실행 →](https://www.nereo.io/ko/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=047-american-road-movie-cooke-s4-still)**
 
 ### 포스터 & 타이포그래피 (5)
 

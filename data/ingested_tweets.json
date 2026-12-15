@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T07:19:55Z",
+  "updated_at": "2026-12-15T11:06:09Z",
   "tweet_ids": [
     "2130098181669318937",
     "2130595815542468649",
@@ -347,10 +347,14 @@
     "2132401009792352563",
     "2132414330448883849",
     "2132425708269879515",
+    "2132475719099842755",
     "2132509068699074810",
     "2132510900917530955",
     "2132514487726961067",
-    "2132587936453415382"
+    "2132587936453415382",
+    "2132607819253764516",
+    "2132626699284271141",
+    "2132737233480548771"
   ],
   "records": {
     "2131372089902825533": {
@@ -3844,6 +3848,30 @@
     "2132587936453415382": {
       "status": "rejected",
       "reason": "no_complete_prompt_or_video_or_comparison",
+      "processed_at": "2026-12-15"
+    },
+    "2132737233480548771": {
+      "status": "accepted",
+      "case_id": "046-hangzhou-west-lake-fashion-street",
+      "author_handle": "@LvPza",
+      "tweet_url": "https://x.com/LvPza/status/2132737233480548771",
+      "processed_at": "2026-12-15"
+    },
+    "2132607819253764516": {
+      "status": "accepted",
+      "case_id": "047-american-road-movie-cooke-s4-still",
+      "author_handle": "@92digitalartArt",
+      "tweet_url": "https://x.com/92digitalartArt/status/2132607819253764516",
+      "processed_at": "2026-12-15"
+    },
+    "2132475719099842755": {
+      "status": "rejected",
+      "reason": "video_prompt_not_mj9_image",
+      "processed_at": "2026-12-15"
+    },
+    "2132626699284271141": {
+      "status": "rejected",
+      "reason": "video_prompt_not_mj9_image",
       "processed_at": "2026-12-15"
     }
   }

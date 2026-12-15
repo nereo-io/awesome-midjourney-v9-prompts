@@ -6,15 +6,15 @@
 
 **[Попробовать Midjourney v9 онлайн в Nereo →](https://www.nereo.io/ru/midjourney-v9?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)** · [Открыть генератор изображений Nereo](https://www.nereo.io/ru/text-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)
 
-**45** отобранных кейсов · **7** категорий · Обновлено: **2026-12-15** · Лицензия: **CC BY 4.0**
+**47** отобранных кейсов · **7** категорий · Обновлено: **2026-12-15** · Лицензия: **CC BY 4.0**
 
 ## Содержание
 
 - [Быстрый старт](#быстрый-старт)
 - [Галерея промптов](#галерея-промптов)
-  - [Портретная и журнальная съёмка (6)](#портретная-и-журнальная-съёмка-6)
+  - [Портретная и журнальная съёмка (7)](#портретная-и-журнальная-съёмка-7)
   - [Коммерческая фотография (5)](#коммерческая-фотография-5)
-  - [Кинематографичные и Sci-Fi сцены (10)](#кинематографичные-и-sci-fi-сцены-10)
+  - [Кинематографичные и Sci-Fi сцены (11)](#кинематографичные-и-sci-fi-сцены-11)
   - [Постеры и типографика (5)](#постеры-и-типографика-5)
   - [Дизайн персонажей и концепт-арт (6)](#дизайн-персонажей-и-концепт-арт-6)
   - [Архитектура и интерьер (5)](#архитектура-и-интерьер-5)
@@ -31,7 +31,7 @@
 
 ## Галерея промптов
 
-### Портретная и журнальная съёмка (6)
+### Портретная и журнальная съёмка (7)
 
 #### 1. Винтажная фэшн-съёмка теннисного клуба 90-х
 
@@ -112,6 +112,20 @@ A striking woman with flowing copper-red hair and warm hazel eyes smiling confid
 - **Автор оригинала:** [@JasonHeatony7](https://x.com/JasonHeatony7/status/2131293934580113666) · Лайки: 16 · Просмотры: 360
 - **[Запустить этот промпт в Nereo →](https://www.nereo.io/ru/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=004-snowy-pine-forest-red-fox-editorial)**
 
+#### 7. Атмосферная уличная фэшн-съёмка у озера Сиху в Ханчжоу
+
+![Атмосферная уличная фэшн-съёмка у озера Сиху в Ханчжоу](assets/cases/046-hangzhou-west-lake-fashion-street.webp)
+
+**Промпт:**
+
+```text
+Street photography in {{CITY}}, fashion, {{LANDMARK}} illusory --v 9
+```
+
+- **Плейсхолдеры:** `{{CITY}}`, `{{LANDMARK}}`
+- **Автор оригинала:** [@LvPza](https://x.com/LvPza/status/2132737233480548771) · Лайки: 39 · Просмотры: 2,712
+- **[Запустить этот промпт в Nereo →](https://www.nereo.io/ru/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=046-hangzhou-west-lake-fashion-street)**
+
 ### Коммерческая фотография (5)
 
 #### 1. Глитчкор-портрет с распадающимися пикселями (--thinking)
@@ -180,7 +194,7 @@ Ethereal concept art, a floor-length gown floating unsupported in a shaft of col
 - **Автор оригинала:** [@MayorKingAI](https://x.com/MayorKingAI/status/2131746367852712434) · Лайки: 91 · Просмотры: 3,265
 - **[Запустить этот промпт в Nereo →](https://www.nereo.io/ru/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=043-sportswear-ukiyo-e-editorial-campaign)**
 
-### Кинематографичные и Sci-Fi сцены (10)
+### Кинематографичные и Sci-Fi сцены (11)
 
 #### 1. Кадр цветного кино 1950-х Super Panavision 70
 
@@ -315,6 +329,20 @@ film still. 1980s industrial conspiracy thriller. {{SUBJECT}}, believable physic
 - **Плейсхолдеры:** `{{SUBJECT}}`
 - **Автор оригинала:** [@92digitalartArt](https://x.com/92digitalartArt/status/2132514487726961067) · Лайки: 40 · Просмотры: 1,317
 - **[Запустить этот промпт в Nereo →](https://www.nereo.io/ru/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=044-1980s-industrial-conspiracy-film-still)**
+
+#### 11. Кадр современного американского роуд-муви на плёнке Kodak 35 мм
+
+![Кадр современного американского роуд-муви на плёнке Kodak 35 мм](assets/cases/047-american-road-movie-cooke-s4-still.webp)
+
+**Промпт:**
+
+```text
+film still. Contemporary American road movie drama. {{SUBJECT}}, authentic human expressions, believable physical details, realistic skin and material textures, natural environmental imperfections, ultra realistic photographic detail. Color palette: #C19A72, #788C96, #A65E48, #49443D, #E8DCC4. Soft cinematic contrast, warm earthy-brown shadows, desaturated dusty-blue midtones, restrained terracotta accents, creamy sun-bleached highlights, motivated natural desert sunlight, subtle golden optical bloom, delicate Kodak Vision3 35mm film grain, authentic Cooke S4 spherical cinema lens character, natural optical depth of field, smooth highlight roll-off, sophisticated warm cinematic film grading --ar 16:9 --v 9
+```
+
+- **Плейсхолдеры:** `{{SUBJECT}}`
+- **Автор оригинала:** [@92digitalartArt](https://x.com/92digitalartArt/status/2132607819253764516) · Лайки: 33 · Просмотры: 1,243
+- **[Запустить этот промпт в Nereo →](https://www.nereo.io/ru/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=047-american-road-movie-cooke-s4-still)**
 
 ### Постеры и типографика (5)
 

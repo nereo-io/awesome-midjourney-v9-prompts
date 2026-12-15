@@ -6,15 +6,15 @@ X topluluğundan seçilmiş **Midjourney v9** istemleri, gerçek önizleme görs
 
 **[Midjourney v9 Modelini Nereo'da Çevrimiçi Dene →](https://www.nereo.io/tr/midjourney-v9?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)** · [Nereo Yapay Zeka Görsel Alanını Aç](https://www.nereo.io/tr/text-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)
 
-**7** kategoride **45** seçkin örnek · Güncelleme: **2026-12-15** · Lisans: **CC BY 4.0**
+**7** kategoride **47** seçkin örnek · Güncelleme: **2026-12-15** · Lisans: **CC BY 4.0**
 
 ## İçindekiler
 
 - [Hızlı Başlangıç](#hızlı-başlangıç)
 - [Seçkin İstem Galerisi](#seçkin-i̇stem-galerisi)
-  - [Portre ve Editoryal (6)](#portre-ve-editoryal-6)
+  - [Portre ve Editoryal (7)](#portre-ve-editoryal-7)
   - [Ticari Fotoğrafçılık (5)](#ticari-fotoğrafçılık-5)
-  - [Sinematik ve Bilim Kurgu (10)](#sinematik-ve-bilim-kurgu-10)
+  - [Sinematik ve Bilim Kurgu (11)](#sinematik-ve-bilim-kurgu-11)
   - [Poster ve Tipografi (5)](#poster-ve-tipografi-5)
   - [Karakter ve Konsept Tasarımı (6)](#karakter-ve-konsept-tasarımı-6)
   - [Mimari ve İç Mekan (5)](#mimari-ve-i̇ç-mekan-5)
@@ -31,7 +31,7 @@ X topluluğundan seçilmiş **Midjourney v9** istemleri, gerçek önizleme görs
 
 ## Seçkin İstem Galerisi
 
-### Portre ve Editoryal (6)
+### Portre ve Editoryal (7)
 
 #### 1. 90'lar Vintage Tenis Kulübü Spor Giyim Editoryali
 
@@ -112,6 +112,20 @@ A striking woman with flowing copper-red hair and warm hazel eyes smiling confid
 - **Orijinal Yazar:** [@JasonHeatony7](https://x.com/JasonHeatony7/status/2131293934580113666) · Beğeni: 16 · Görüntülenme: 360
 - **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=004-snowy-pine-forest-red-fox-editorial)**
 
+#### 7. Hangzhou Batı Gölü Düşsel Moda Sokak Fotoğrafçılığı
+
+![Hangzhou Batı Gölü Düşsel Moda Sokak Fotoğrafçılığı](assets/cases/046-hangzhou-west-lake-fashion-street.webp)
+
+**İstem (Prompt):**
+
+```text
+Street photography in {{CITY}}, fashion, {{LANDMARK}} illusory --v 9
+```
+
+- **Yer Tutucular:** `{{CITY}}`, `{{LANDMARK}}`
+- **Orijinal Yazar:** [@LvPza](https://x.com/LvPza/status/2132737233480548771) · Beğeni: 39 · Görüntülenme: 2,712
+- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=046-hangzhou-west-lake-fashion-street)**
+
 ### Ticari Fotoğrafçılık (5)
 
 #### 1. Glitchcore Parçalanmış Piksel Portresi (--thinking)
@@ -180,7 +194,7 @@ Ethereal concept art, a floor-length gown floating unsupported in a shaft of col
 - **Orijinal Yazar:** [@MayorKingAI](https://x.com/MayorKingAI/status/2131746367852712434) · Beğeni: 91 · Görüntülenme: 3,265
 - **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=043-sportswear-ukiyo-e-editorial-campaign)**
 
-### Sinematik ve Bilim Kurgu (10)
+### Sinematik ve Bilim Kurgu (11)
 
 #### 1. 1950'ler Super Panavision 70 Renkli Sinema Karesi
 
@@ -315,6 +329,20 @@ film still. 1980s industrial conspiracy thriller. {{SUBJECT}}, believable physic
 - **Yer Tutucular:** `{{SUBJECT}}`
 - **Orijinal Yazar:** [@92digitalartArt](https://x.com/92digitalartArt/status/2132514487726961067) · Beğeni: 40 · Görüntülenme: 1,317
 - **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=044-1980s-industrial-conspiracy-film-still)**
+
+#### 11. Çağdaş Amerikan Yol Filmi 35mm Çöl Film Karesi (Cooke S4 Lens)
+
+![Çağdaş Amerikan Yol Filmi 35mm Çöl Film Karesi (Cooke S4 Lens)](assets/cases/047-american-road-movie-cooke-s4-still.webp)
+
+**İstem (Prompt):**
+
+```text
+film still. Contemporary American road movie drama. {{SUBJECT}}, authentic human expressions, believable physical details, realistic skin and material textures, natural environmental imperfections, ultra realistic photographic detail. Color palette: #C19A72, #788C96, #A65E48, #49443D, #E8DCC4. Soft cinematic contrast, warm earthy-brown shadows, desaturated dusty-blue midtones, restrained terracotta accents, creamy sun-bleached highlights, motivated natural desert sunlight, subtle golden optical bloom, delicate Kodak Vision3 35mm film grain, authentic Cooke S4 spherical cinema lens character, natural optical depth of field, smooth highlight roll-off, sophisticated warm cinematic film grading --ar 16:9 --v 9
+```
+
+- **Yer Tutucular:** `{{SUBJECT}}`
+- **Orijinal Yazar:** [@92digitalartArt](https://x.com/92digitalartArt/status/2132607819253764516) · Beğeni: 33 · Görüntülenme: 1,243
+- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=047-american-road-movie-cooke-s4-still)**
 
 ### Poster ve Tipografi (5)
 

@@ -6,15 +6,15 @@
 
 **[立即在 Nereo 在线体验 Midjourney v9 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)** · [打开 Nereo AI 生图工作台](https://www.nereo.io/zh/text-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)
 
-共收录 **45** 个精选案例 · 覆盖 **7** 个场景分类 · 更新日期：**2026-12-15** · 协议：**CC BY 4.0**
+共收录 **47** 个精选案例 · 覆盖 **7** 个场景分类 · 更新日期：**2026-12-15** · 协议：**CC BY 4.0**
 
 ## 目录导航
 
 - [快速开始](#快速开始)
 - [精选提示词案例](#精选提示词案例)
-  - [商业人像与杂志大片 (6)](#商业人像与杂志大片-6)
+  - [商业人像与杂志大片 (7)](#商业人像与杂志大片-7)
   - [商业与广告摄影 (5)](#商业与广告摄影-5)
-  - [电影感与科幻场景 (10)](#电影感与科幻场景-10)
+  - [电影感与科幻场景 (11)](#电影感与科幻场景-11)
   - [海报设计与字体排版 (5)](#海报设计与字体排版-5)
   - [角色与概念设计 (6)](#角色与概念设计-6)
   - [建筑与室内空间 (5)](#建筑与室内空间-5)
@@ -31,7 +31,7 @@
 
 ## 精选提示词案例
 
-### 商业人像与杂志大片 (6)
+### 商业人像与杂志大片 (7)
 
 #### 1. 90年代复古网球俱乐部运动时尚大片
 
@@ -112,6 +112,20 @@ A striking woman with flowing copper-red hair and warm hazel eyes smiling confid
 - **原作者:** [@JasonHeatony7](https://x.com/JasonHeatony7/status/2131293934580113666) · 点赞：16 · 浏览：360
 - **[在 Nereo 试跑此提示词 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=004-snowy-pine-forest-red-fox-editorial)**
 
+#### 7. 杭州西湖朦胧氛围时尚街拍（极简短提示词）
+
+![杭州西湖朦胧氛围时尚街拍（极简短提示词）](assets/cases/046-hangzhou-west-lake-fashion-street.webp)
+
+**提示词:**
+
+```text
+Street photography in {{CITY}}, fashion, {{LANDMARK}} illusory --v 9
+```
+
+- **可替换变量:** `{{CITY}}`, `{{LANDMARK}}`
+- **原作者:** [@LvPza](https://x.com/LvPza/status/2132737233480548771) · 点赞：39 · 浏览：2,712
+- **[在 Nereo 试跑此提示词 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=046-hangzhou-west-lake-fashion-street)**
+
 ### 商业与广告摄影 (5)
 
 #### 1. 故障艺术像素崩解棚拍人像（--thinking）
@@ -180,7 +194,7 @@ Ethereal concept art, a floor-length gown floating unsupported in a shaft of col
 - **原作者:** [@MayorKingAI](https://x.com/MayorKingAI/status/2131746367852712434) · 点赞：91 · 浏览：3,265
 - **[在 Nereo 试跑此提示词 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=043-sportswear-ukiyo-e-editorial-campaign)**
 
-### 电影感与科幻场景 (10)
+### 电影感与科幻场景 (11)
 
 #### 1. 1950年代 Super Panavision 70 胶片电影剧照模板
 
@@ -315,6 +329,20 @@ film still. 1980s industrial conspiracy thriller. {{SUBJECT}}, believable physic
 - **可替换变量:** `{{SUBJECT}}`
 - **原作者:** [@92digitalartArt](https://x.com/92digitalartArt/status/2132514487726961067) · 点赞：40 · 浏览：1,317
 - **[在 Nereo 试跑此提示词 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=044-1980s-industrial-conspiracy-film-still)**
+
+#### 11. 当代美国公路电影 35mm 暖调沙漠胶片剧照（Cooke S4 镜头）
+
+![当代美国公路电影 35mm 暖调沙漠胶片剧照（Cooke S4 镜头）](assets/cases/047-american-road-movie-cooke-s4-still.webp)
+
+**提示词:**
+
+```text
+film still. Contemporary American road movie drama. {{SUBJECT}}, authentic human expressions, believable physical details, realistic skin and material textures, natural environmental imperfections, ultra realistic photographic detail. Color palette: #C19A72, #788C96, #A65E48, #49443D, #E8DCC4. Soft cinematic contrast, warm earthy-brown shadows, desaturated dusty-blue midtones, restrained terracotta accents, creamy sun-bleached highlights, motivated natural desert sunlight, subtle golden optical bloom, delicate Kodak Vision3 35mm film grain, authentic Cooke S4 spherical cinema lens character, natural optical depth of field, smooth highlight roll-off, sophisticated warm cinematic film grading --ar 16:9 --v 9
+```
+
+- **可替换变量:** `{{SUBJECT}}`
+- **原作者:** [@92digitalartArt](https://x.com/92digitalartArt/status/2132607819253764516) · 点赞：33 · 浏览：1,243
+- **[在 Nereo 试跑此提示词 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=047-american-road-movie-cooke-s4-still)**
 
 ### 海报设计与字体排版 (5)
 

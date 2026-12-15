@@ -6,15 +6,15 @@ X コミュニティで話題の **Midjourney v9** プロンプトをプレビ�
 
 **[Nereo で Midjourney v9 をオンライン体験 →](https://www.nereo.io/ja/midjourney-v9?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)** · [Nereo AI 画像生成ワークスペースを開く](https://www.nereo.io/ja/text-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)
 
-**45** 件の厳選事例 · **7** カテゴリ · 更新日：**2026-12-15** · ライセンス：**CC BY 4.0**
+**47** 件の厳選事例 · **7** カテゴリ · 更新日：**2026-12-15** · ライセンス：**CC BY 4.0**
 
 ## 目次
 
 - [クイックスタート](#クイックスタート)
 - [プロンプト実例一覧](#プロンプト実例一覧)
-  - [ポートレート・エディトリアル (6)](#ポートレートエディトリアル-6)
+  - [ポートレート・エディトリアル (7)](#ポートレートエディトリアル-7)
   - [コマーシャル写真 (5)](#コマーシャル写真-5)
-  - [シネマティック・SF (10)](#シネマティックsf-10)
+  - [シネマティック・SF (11)](#シネマティックsf-11)
   - [ポスター・タイポグラフィ (5)](#ポスタータイポグラフィ-5)
   - [キャラクター・コンセプトデザイン (6)](#キャラクターコンセプトデザイン-6)
   - [建築・インテリア空間 (5)](#建築インテリア空間-5)
@@ -31,7 +31,7 @@ X コミュニティで話題の **Midjourney v9** プロンプトをプレビ�
 
 ## プロンプト実例一覧
 
-### ポートレート・エディトリアル (6)
+### ポートレート・エディトリアル (7)
 
 #### 1. 90年代ヴィンテージ・テニスクラブ・ファッションエディトリアル
 
@@ -112,6 +112,20 @@ A striking woman with flowing copper-red hair and warm hazel eyes smiling confid
 - **原作者:** [@JasonHeatony7](https://x.com/JasonHeatony7/status/2131293934580113666) · いいね：16 · 閲覧数：360
 - **[このプロンプトを Nereo で試す →](https://www.nereo.io/ja/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=004-snowy-pine-forest-red-fox-editorial)**
 
+#### 7. 杭州・西湖の幻想的なファッションストリート写真（超短プロンプト）
+
+![杭州・西湖の幻想的なファッションストリート写真（超短プロンプト）](assets/cases/046-hangzhou-west-lake-fashion-street.webp)
+
+**プロンプト:**
+
+```text
+Street photography in {{CITY}}, fashion, {{LANDMARK}} illusory --v 9
+```
+
+- **プレースホルダー:** `{{CITY}}`, `{{LANDMARK}}`
+- **原作者:** [@LvPza](https://x.com/LvPza/status/2132737233480548771) · いいね：39 · 閲覧数：2,712
+- **[このプロンプトを Nereo で試す →](https://www.nereo.io/ja/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=046-hangzhou-west-lake-fashion-street)**
+
 ### コマーシャル写真 (5)
 
 #### 1. グリッチコア・ピクセル崩壊ポートレート（--thinking）
@@ -180,7 +194,7 @@ Ethereal concept art, a floor-length gown floating unsupported in a shaft of col
 - **原作者:** [@MayorKingAI](https://x.com/MayorKingAI/status/2131746367852712434) · いいね：91 · 閲覧数：3,265
 - **[このプロンプトを Nereo で試す →](https://www.nereo.io/ja/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=043-sportswear-ukiyo-e-editorial-campaign)**
 
-### シネマティック・SF (10)
+### シネマティック・SF (11)
 
 #### 1. 1950年代 Super Panavision 70 カラー映画スチル
 
@@ -315,6 +329,20 @@ film still. 1980s industrial conspiracy thriller. {{SUBJECT}}, believable physic
 - **プレースホルダー:** `{{SUBJECT}}`
 - **原作者:** [@92digitalartArt](https://x.com/92digitalartArt/status/2132514487726961067) · いいね：40 · 閲覧数：1,317
 - **[このプロンプトを Nereo で試す →](https://www.nereo.io/ja/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=044-1980s-industrial-conspiracy-film-still)**
+
+#### 11. 現代アメリカン・ロードムービー 35mm 砂漠映画スチル（Cooke S4）
+
+![現代アメリカン・ロードムービー 35mm 砂漠映画スチル（Cooke S4）](assets/cases/047-american-road-movie-cooke-s4-still.webp)
+
+**プロンプト:**
+
+```text
+film still. Contemporary American road movie drama. {{SUBJECT}}, authentic human expressions, believable physical details, realistic skin and material textures, natural environmental imperfections, ultra realistic photographic detail. Color palette: #C19A72, #788C96, #A65E48, #49443D, #E8DCC4. Soft cinematic contrast, warm earthy-brown shadows, desaturated dusty-blue midtones, restrained terracotta accents, creamy sun-bleached highlights, motivated natural desert sunlight, subtle golden optical bloom, delicate Kodak Vision3 35mm film grain, authentic Cooke S4 spherical cinema lens character, natural optical depth of field, smooth highlight roll-off, sophisticated warm cinematic film grading --ar 16:9 --v 9
+```
+
+- **プレースホルダー:** `{{SUBJECT}}`
+- **原作者:** [@92digitalartArt](https://x.com/92digitalartArt/status/2132607819253764516) · いいね：33 · 閲覧数：1,243
+- **[このプロンプトを Nereo で試す →](https://www.nereo.io/ja/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=047-american-road-movie-cooke-s4-still)**
 
 ### ポスター・タイポグラフィ (5)
 

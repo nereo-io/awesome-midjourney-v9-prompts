@@ -6,15 +6,15 @@ Colección curada de prompts de **Midjourney v9** con vistas previas reales, var
 
 **[Probar Midjourney v9 online en Nereo →](https://www.nereo.io/es/midjourney-v9?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)** · [Abrir el espacio de imágenes de Nereo](https://www.nereo.io/es/text-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)
 
-**45** casos curados en **7** categorías · Actualizado **2026-12-15** · Licencia: **CC BY 4.0**
+**47** casos curados en **7** categorías · Actualizado **2026-12-15** · Licencia: **CC BY 4.0**
 
 ## Tabla de Contenidos
 
 - [Inicio Rápido](#inicio-rápido)
 - [Galería de Prompts Curados](#galería-de-prompts-curados)
-  - [Retrato y Editorial (6)](#retrato-y-editorial-6)
+  - [Retrato y Editorial (7)](#retrato-y-editorial-7)
   - [Fotografía Comercial (5)](#fotografía-comercial-5)
-  - [Cinematográfico y Ciencia Ficción (10)](#cinematográfico-y-ciencia-ficción-10)
+  - [Cinematográfico y Ciencia Ficción (11)](#cinematográfico-y-ciencia-ficción-11)
   - [Póster y Tipografía (5)](#póster-y-tipografía-5)
   - [Diseño de Personajes y Concept Art (6)](#diseño-de-personajes-y-concept-art-6)
   - [Arquitectura e Interiores (5)](#arquitectura-e-interiores-5)
@@ -31,7 +31,7 @@ Colección curada de prompts de **Midjourney v9** con vistas previas reales, var
 
 ## Galería de Prompts Curados
 
-### Retrato y Editorial (6)
+### Retrato y Editorial (7)
 
 #### 1. Editorial de Moda Deportiva de Club de Tenis de los 90
 
@@ -112,6 +112,20 @@ A striking woman with flowing copper-red hair and warm hazel eyes smiling confid
 - **Autor original:** [@JasonHeatony7](https://x.com/JasonHeatony7/status/2131293934580113666) · Me gusta: 16 · Vistas: 360
 - **[Probar este prompt en Nereo →](https://www.nereo.io/es/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=004-snowy-pine-forest-red-fox-editorial)**
 
+#### 7. Fotografía callejera de moda etérea en el Lago del Oeste, Hangzhou
+
+![Fotografía callejera de moda etérea en el Lago del Oeste, Hangzhou](assets/cases/046-hangzhou-west-lake-fashion-street.webp)
+
+**Prompt:**
+
+```text
+Street photography in {{CITY}}, fashion, {{LANDMARK}} illusory --v 9
+```
+
+- **Variables:** `{{CITY}}`, `{{LANDMARK}}`
+- **Autor original:** [@LvPza](https://x.com/LvPza/status/2132737233480548771) · Me gusta: 39 · Vistas: 2,712
+- **[Probar este prompt en Nereo →](https://www.nereo.io/es/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=046-hangzhou-west-lake-fashion-street)**
+
 ### Fotografía Comercial (5)
 
 #### 1. Retrato Glitchcore de Píxeles Fragmentados (--thinking)
@@ -180,7 +194,7 @@ Ethereal concept art, a floor-length gown floating unsupported in a shaft of col
 - **Autor original:** [@MayorKingAI](https://x.com/MayorKingAI/status/2131746367852712434) · Me gusta: 91 · Vistas: 3,265
 - **[Probar este prompt en Nereo →](https://www.nereo.io/es/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=043-sportswear-ukiyo-e-editorial-campaign)**
 
-### Cinematográfico y Ciencia Ficción (10)
+### Cinematográfico y Ciencia Ficción (11)
 
 #### 1. Fotograma de Cine en Color Super Panavision 70 de los 50
 
@@ -315,6 +329,20 @@ film still. 1980s industrial conspiracy thriller. {{SUBJECT}}, believable physic
 - **Variables:** `{{SUBJECT}}`
 - **Autor original:** [@92digitalartArt](https://x.com/92digitalartArt/status/2132514487726961067) · Me gusta: 40 · Vistas: 1,317
 - **[Probar este prompt en Nereo →](https://www.nereo.io/es/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=044-1980s-industrial-conspiracy-film-still)**
+
+#### 11. Fotograma 35mm de road movie americana contemporánea (Cooke S4)
+
+![Fotograma 35mm de road movie americana contemporánea (Cooke S4)](assets/cases/047-american-road-movie-cooke-s4-still.webp)
+
+**Prompt:**
+
+```text
+film still. Contemporary American road movie drama. {{SUBJECT}}, authentic human expressions, believable physical details, realistic skin and material textures, natural environmental imperfections, ultra realistic photographic detail. Color palette: #C19A72, #788C96, #A65E48, #49443D, #E8DCC4. Soft cinematic contrast, warm earthy-brown shadows, desaturated dusty-blue midtones, restrained terracotta accents, creamy sun-bleached highlights, motivated natural desert sunlight, subtle golden optical bloom, delicate Kodak Vision3 35mm film grain, authentic Cooke S4 spherical cinema lens character, natural optical depth of field, smooth highlight roll-off, sophisticated warm cinematic film grading --ar 16:9 --v 9
+```
+
+- **Variables:** `{{SUBJECT}}`
+- **Autor original:** [@92digitalartArt](https://x.com/92digitalartArt/status/2132607819253764516) · Me gusta: 33 · Vistas: 1,243
+- **[Probar este prompt en Nereo →](https://www.nereo.io/es/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=047-american-road-movie-cooke-s4-still)**
 
 ### Póster y Tipografía (5)
 

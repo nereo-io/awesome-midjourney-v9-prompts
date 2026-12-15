@@ -2165,6 +2165,110 @@
           "title": "1980'ler Macera Çizgi Film Seli: Liman Vinci Gün Doğumu Kurtarması"
         }
       }
+    },
+    {
+      "id": "046-hangzhou-west-lake-fashion-street",
+      "title": "West Lake Hangzhou Illusory Fashion Street Photography",
+      "category": "Portrait & Editorial",
+      "prompt": "Street photography in {{CITY}}, fashion, {{LANDMARK}} illusory --v 9",
+      "placeholders": [
+        "CITY",
+        "LANDMARK"
+      ],
+      "author_handle": "@LvPza",
+      "tweet_url": "https://x.com/LvPza/status/2132737233480548771",
+      "media_local": "assets/cases/046-hangzhou-west-lake-fashion-street.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-midjourney-v9-prompts/cases/046-hangzhou-west-lake-fashion-street.webp",
+      "likes": 39,
+      "views": 2712,
+      "added_at": "2026-12-15",
+      "model": "Midjourney V9",
+      "source_media_url": "https://pbs.twimg.com/media/HZkBERYa8AAxYQh.jpg",
+      "notes": "Original minimal prompt: 'Street photography in Hangzhou, fashion, West Lake illusory' — demonstrates Midjourney V9's high aesthetic floor even on ultra-short prompts.",
+      "i18n": {
+        "zh-CN": {
+          "title": "杭州西湖朦胧氛围时尚街拍（极简短提示词）"
+        },
+        "zh-TW": {
+          "title": "杭州西湖朦朧氛圍時尚街拍（極簡短提示詞）"
+        },
+        "ja": {
+          "title": "杭州・西湖の幻想的なファッションストリート写真（超短プロンプト）"
+        },
+        "ko": {
+          "title": "항저우 서호 몽환적 패션 스트리트 포토그래피 (초간단 프롬프트)"
+        },
+        "es": {
+          "title": "Fotografía callejera de moda etérea en el Lago del Oeste, Hangzhou"
+        },
+        "pt": {
+          "title": "Fotografia de rua fashion etérea no Lago Oeste em Hangzhou"
+        },
+        "de": {
+          "title": "Verträumte Mode-Straßenfotografie am Westsee in Hangzhou"
+        },
+        "fr": {
+          "title": "Photographie de rue mode éthérée au lac de l'Ouest à Hangzhou"
+        },
+        "ru": {
+          "title": "Атмосферная уличная фэшн-съёмка у озера Сиху в Ханчжоу"
+        },
+        "tr": {
+          "title": "Hangzhou Batı Gölü Düşsel Moda Sokak Fotoğrafçılığı"
+        }
+      }
+    },
+    {
+      "id": "047-american-road-movie-cooke-s4-still",
+      "title": "Contemporary American Road Movie 35mm Film Still",
+      "category": "Cinematic & Sci-Fi",
+      "prompt": "film still. Contemporary American road movie drama. {{SUBJECT}}, authentic human expressions, believable physical details, realistic skin and material textures, natural environmental imperfections, ultra realistic photographic detail. Color palette: #C19A72, #788C96, #A65E48, #49443D, #E8DCC4. Soft cinematic contrast, warm earthy-brown shadows, desaturated dusty-blue midtones, restrained terracotta accents, creamy sun-bleached highlights, motivated natural desert sunlight, subtle golden optical bloom, delicate Kodak Vision3 35mm film grain, authentic Cooke S4 spherical cinema lens character, natural optical depth of field, smooth highlight roll-off, sophisticated warm cinematic film grading --ar 16:9 --v 9",
+      "placeholders": [
+        "SUBJECT"
+      ],
+      "author_handle": "@92digitalartArt",
+      "tweet_url": "https://x.com/92digitalartArt/status/2132607819253764516",
+      "media_local": "assets/cases/047-american-road-movie-cooke-s4-still.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-midjourney-v9-prompts/cases/047-american-road-movie-cooke-s4-still.webp",
+      "likes": 33,
+      "views": 1243,
+      "added_at": "2026-12-15",
+      "model": "Midjourney V9",
+      "source_media_url": "https://pbs.twimg.com/media/HZhffAWXwAAf7yR.jpg",
+      "aspect_ratio": "16:9",
+      "notes": "Cooke S4 spherical cinema lens + Kodak Vision3 35mm grain with explicit 5-HEX warm desert palette.",
+      "i18n": {
+        "zh-CN": {
+          "title": "当代美国公路电影 35mm 暖调沙漠胶片剧照（Cooke S4 镜头）"
+        },
+        "zh-TW": {
+          "title": "當代美國公路電影 35mm 暖調沙漠膠片劇照（Cooke S4 鏡頭）"
+        },
+        "ja": {
+          "title": "現代アメリカン・ロードムービー 35mm 砂漠映画スチル（Cooke S4）"
+        },
+        "ko": {
+          "title": "현대 아메리칸 로드무비 35mm 사막 영화 스틸 (Cooke S4 렌즈)"
+        },
+        "es": {
+          "title": "Fotograma 35mm de road movie americana contemporánea (Cooke S4)"
+        },
+        "pt": {
+          "title": "Cena 35mm de road movie americano contemporâneo (lente Cooke S4)"
+        },
+        "de": {
+          "title": "Zeitgenössisches US-Roadmovie 35mm Filmstill (Cooke S4 Optik)"
+        },
+        "fr": {
+          "title": "Image 35mm de road movie américain contemporain (optique Cooke S4)"
+        },
+        "ru": {
+          "title": "Кадр современного американского роуд-муви на плёнке Kodak 35 мм"
+        },
+        "tr": {
+          "title": "Çağdaş Amerikan Yol Filmi 35mm Çöl Film Karesi (Cooke S4 Lens)"
+        }
+      }
     }
   ],
   "r2_cdn_base": "https://r2.nereo.io",

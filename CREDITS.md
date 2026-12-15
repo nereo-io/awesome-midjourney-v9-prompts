@@ -4,12 +4,12 @@ All prompts and preview images curated in this repository are credited to their 
 
 > Run these prompts online with [Midjourney v9 on Nereo](https://www.nereo.io/midjourney-v9?utm_source=github&utm_medium=credits&utm_campaign=oss_midjourney_v9).
 
-Total curated cases: **45** · Unique creators: **26**
+Total curated cases: **47** · Unique creators: **27**
 
 | Creator | X Profile | Cases | Featured Post |
 |---|---|---:|---|
 | `@Artedeingenio` | [https://x.com/Artedeingenio](https://x.com/Artedeingenio) | 8 | [Italian Coastal Village Watercolor Urban Sketch](https://x.com/Artedeingenio/status/2130987337517785589) |
-| `@92digitalartArt` | [https://x.com/92digitalartArt](https://x.com/92digitalartArt) | 4 | [Alpine Espionage Thriller Film Still (--thinking)](https://x.com/92digitalartArt/status/2132425708269879515) |
+| `@92digitalartArt` | [https://x.com/92digitalartArt](https://x.com/92digitalartArt) | 5 | [Alpine Espionage Thriller Film Still (--thinking)](https://x.com/92digitalartArt/status/2132425708269879515) |
 | `@MayorKingAI` | [https://x.com/MayorKingAI](https://x.com/MayorKingAI) | 4 | [1950s Super Panavision 70 Color Film Still](https://x.com/MayorKingAI/status/2131075710697779275) |
 | `@azed_ai` | [https://x.com/azed_ai](https://x.com/azed_ai) | 3 | [Loose Oversized Watercolor Drift Wash](https://x.com/azed_ai/status/2130981390586155505) |
 | `@michaelrabone` | [https://x.com/michaelrabone](https://x.com/michaelrabone) | 3 | [Glitchcore Fragmented Pixels Portrait (--thinking)](https://x.com/michaelrabone/status/2131358433374790112) |
@@ -25,6 +25,7 @@ Total curated cases: **45** · Unique creators: **26**
 | `@jamesyeung18` | [https://x.com/jamesyeung18](https://x.com/jamesyeung18) | 1 | [Cinematic Tokyo Neon Night Street Reflections](https://x.com/jamesyeung18/status/2131717382729277779) |
 | `@JasonHeatony7` | [https://x.com/JasonHeatony7](https://x.com/JasonHeatony7) | 1 | [Winter Pine Forest Emerald Coat & Red Fox](https://x.com/JasonHeatony7/status/2131293934580113666) |
 | `@LudovicCreator` | [https://x.com/LudovicCreator](https://x.com/LudovicCreator) | 1 | [Neon Noir Dreamscape Surreal Paradox](https://x.com/LudovicCreator/status/2131388554949296360) |
+| `@LvPza` | [https://x.com/LvPza](https://x.com/LvPza) | 1 | [West Lake Hangzhou Illusory Fashion Street Photography](https://x.com/LvPza/status/2132737233480548771) |
 | `@mberndtgen` | [https://x.com/mberndtgen](https://x.com/mberndtgen) | 1 | [Fractal Infinity Mirror Black Hole (--sref Mix)](https://x.com/mberndtgen/status/2131388288355152115) |
 | `@Moneychin1990` | [https://x.com/Moneychin1990](https://x.com/Moneychin1990) | 1 | [Song Dynasty Rainbow Bridge Historical Epic](https://x.com/Moneychin1990/status/2130802744911139126) |
 | `@NEXUS_TO_NOVA` | [https://x.com/NEXUS_TO_NOVA](https://x.com/NEXUS_TO_NOVA) | 1 | [Semantic Triangulation Outer-System Ice Giant](https://x.com/NEXUS_TO_NOVA/status/2131029386128228520) |
