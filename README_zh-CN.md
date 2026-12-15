@@ -6,7 +6,7 @@
 
 **[立即在 Nereo 在线体验 Midjourney v9 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)** · [打开 Nereo AI 生图工作台](https://www.nereo.io/zh/text-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)
 
-共收录 **50** 个精选案例 · 覆盖 **7** 个场景分类 · 更新日期：**2026-12-15** · 协议：**CC BY 4.0**
+共收录 **51** 个精选案例 · 覆盖 **7** 个场景分类 · 更新日期：**2026-12-15** · 协议：**CC BY 4.0**
 
 ## 目录导航
 
@@ -14,7 +14,7 @@
 - [精选提示词案例](#精选提示词案例)
   - [商业人像与杂志大片 (7)](#商业人像与杂志大片-7)
   - [商业与广告摄影 (5)](#商业与广告摄影-5)
-  - [电影感与科幻场景 (12)](#电影感与科幻场景-12)
+  - [电影感与科幻场景 (13)](#电影感与科幻场景-13)
   - [海报设计与字体排版 (5)](#海报设计与字体排版-5)
   - [角色与概念设计 (6)](#角色与概念设计-6)
   - [建筑与室内空间 (5)](#建筑与室内空间-5)
@@ -194,7 +194,7 @@ Ethereal concept art, a floor-length gown floating unsupported in a shaft of col
 - **原作者:** [@MayorKingAI](https://x.com/MayorKingAI/status/2131746367852712434) · 点赞：91 · 浏览：3,265
 - **[在 Nereo 试跑此提示词 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=043-sportswear-ukiyo-e-editorial-campaign)**
 
-### 电影感与科幻场景 (12)
+### 电影感与科幻场景 (13)
 
 #### 1. 1950年代 Super Panavision 70 胶片电影剧照模板
 
@@ -357,6 +357,20 @@ film still. Maritime survival drama. {{SUBJECT}}, authentic human expressions, b
 - **可替换变量:** `{{SUBJECT}}`
 - **原作者:** [@92digitalartArt](https://x.com/92digitalartArt/status/2132865780232388913) · 点赞：21 · 浏览：611
 - **[在 Nereo 试跑此提示词 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=049-maritime-survival-drama-film-still)**
+
+#### 13. 引力科幻史诗 70mm 变形宽银幕电影剧照（紫金巨构调色）
+
+![引力科幻史诗 70mm 变形宽银幕电影剧照（紫金巨构调色）](assets/cases/051-gravitational-scifi-epic-70mm-still.webp)
+
+**提示词:**
+
+```text
+film still. Gravitational science fiction epic. {{SUBJECT}}, scientifically inspired futuristic design, believable extraterrestrial biology, sophisticated engineering, realistic skin and material textures, authentic surface imperfections, monumental environmental scale, ultra realistic photographic detail. Color palette: #211C28, #713D50, #958B9E, #D4C2AE, #F2BA65. Monumental cinematic contrast, deep aubergine-black shadows, desaturated burgundy and mineral-lavender midtones, luminous champagne highlights, concentrated golden-amber energy accents, physically motivated directional illumination, controlled optical bloom and subtle golden halation, fine organic 70mm film grain, authentic large-format anamorphic cinema lens character, realistic optical depth of field, dramatic volumetric separation, smooth highlight roll-off, sophisticated gravitational science fiction film grading --ar 16:9 --v 9
+```
+
+- **可替换变量:** `{{SUBJECT}}`
+- **原作者:** [@92digitalartArt](https://x.com/92digitalartArt/status/2132772244837330990) · 点赞：23 · 浏览：679
+- **[在 Nereo 试跑此提示词 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=051-gravitational-scifi-epic-70mm-still)**
 
 ### 海报设计与字体排版 (5)
 

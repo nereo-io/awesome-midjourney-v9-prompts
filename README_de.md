@@ -6,7 +6,7 @@ Hochwertige **Midjourney v9**-Prompts aus der X-Community mit echten Vorschaubil
 
 **[Midjourney v9 online auf Nereo testen →](https://www.nereo.io/de/midjourney-v9?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)** · [Nereo KI-Bild-Workspace öffnen](https://www.nereo.io/de/text-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)
 
-**50** kuratierte Beispiele in **7** Kategorien · Stand: **2026-12-15** · Lizenz: **CC BY 4.0**
+**51** kuratierte Beispiele in **7** Kategorien · Stand: **2026-12-15** · Lizenz: **CC BY 4.0**
 
 ## Inhaltsverzeichnis
 
@@ -14,7 +14,7 @@ Hochwertige **Midjourney v9**-Prompts aus der X-Community mit echten Vorschaubil
 - [Kuratierte Prompt-Galerie](#kuratierte-prompt-galerie)
   - [Porträt & Editorial (7)](#porträt-editorial-7)
   - [Werbefotografie (5)](#werbefotografie-5)
-  - [Filmisch & Sci-Fi (12)](#filmisch-sci-fi-12)
+  - [Filmisch & Sci-Fi (13)](#filmisch-sci-fi-13)
   - [Poster & Typografie (5)](#poster-typografie-5)
   - [Charakter- & Konzeptdesign (6)](#charakter-konzeptdesign-6)
   - [Architektur & Innenarchitektur (5)](#architektur-innenarchitektur-5)
@@ -194,7 +194,7 @@ Ethereal concept art, a floor-length gown floating unsupported in a shaft of col
 - **Originalautor:** [@MayorKingAI](https://x.com/MayorKingAI/status/2131746367852712434) · Likes: 91 · Aufrufe: 3,265
 - **[Diesen Prompt auf Nereo testen →](https://www.nereo.io/de/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=043-sportswear-ukiyo-e-editorial-campaign)**
 
-### Filmisch & Sci-Fi (12)
+### Filmisch & Sci-Fi (13)
 
 #### 1. 1950er Super-Panavision-70 Farbfilm-Standbild
 
@@ -357,6 +357,20 @@ film still. Maritime survival drama. {{SUBJECT}}, authentic human expressions, b
 - **Platzhalter:** `{{SUBJECT}}`
 - **Originalautor:** [@92digitalartArt](https://x.com/92digitalartArt/status/2132865780232388913) · Likes: 21 · Aufrufe: 611
 - **[Diesen Prompt auf Nereo testen →](https://www.nereo.io/de/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=049-maritime-survival-drama-film-still)**
+
+#### 13. Gravitations-Sci-Fi-Epos 70mm Anamorph-Filmstill
+
+![Gravitations-Sci-Fi-Epos 70mm Anamorph-Filmstill](assets/cases/051-gravitational-scifi-epic-70mm-still.webp)
+
+**Prompt:**
+
+```text
+film still. Gravitational science fiction epic. {{SUBJECT}}, scientifically inspired futuristic design, believable extraterrestrial biology, sophisticated engineering, realistic skin and material textures, authentic surface imperfections, monumental environmental scale, ultra realistic photographic detail. Color palette: #211C28, #713D50, #958B9E, #D4C2AE, #F2BA65. Monumental cinematic contrast, deep aubergine-black shadows, desaturated burgundy and mineral-lavender midtones, luminous champagne highlights, concentrated golden-amber energy accents, physically motivated directional illumination, controlled optical bloom and subtle golden halation, fine organic 70mm film grain, authentic large-format anamorphic cinema lens character, realistic optical depth of field, dramatic volumetric separation, smooth highlight roll-off, sophisticated gravitational science fiction film grading --ar 16:9 --v 9
+```
+
+- **Platzhalter:** `{{SUBJECT}}`
+- **Originalautor:** [@92digitalartArt](https://x.com/92digitalartArt/status/2132772244837330990) · Likes: 23 · Aufrufe: 679
+- **[Diesen Prompt auf Nereo testen →](https://www.nereo.io/de/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=051-gravitational-scifi-epic-70mm-still)**
 
 ### Poster & Typografie (5)
 

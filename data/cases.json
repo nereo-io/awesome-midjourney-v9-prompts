@@ -2423,6 +2423,57 @@
           "title": "1990'lar Siberpunk Gizem Sinema Animesi Cel Film Karesi"
         }
       }
+    },
+    {
+      "id": "051-gravitational-scifi-epic-70mm-still",
+      "title": "Gravitational Sci-Fi Epic 70mm Anamorphic Film Still",
+      "category": "Cinematic & Sci-Fi",
+      "prompt": "film still. Gravitational science fiction epic. {{SUBJECT}}, scientifically inspired futuristic design, believable extraterrestrial biology, sophisticated engineering, realistic skin and material textures, authentic surface imperfections, monumental environmental scale, ultra realistic photographic detail. Color palette: #211C28, #713D50, #958B9E, #D4C2AE, #F2BA65. Monumental cinematic contrast, deep aubergine-black shadows, desaturated burgundy and mineral-lavender midtones, luminous champagne highlights, concentrated golden-amber energy accents, physically motivated directional illumination, controlled optical bloom and subtle golden halation, fine organic 70mm film grain, authentic large-format anamorphic cinema lens character, realistic optical depth of field, dramatic volumetric separation, smooth highlight roll-off, sophisticated gravitational science fiction film grading --ar 16:9 --v 9",
+      "placeholders": [
+        "SUBJECT"
+      ],
+      "author_handle": "@92digitalartArt",
+      "tweet_url": "https://x.com/92digitalartArt/status/2132772244837330990",
+      "media_local": "assets/cases/051-gravitational-scifi-epic-70mm-still.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-midjourney-v9-prompts/cases/051-gravitational-scifi-epic-70mm-still.webp",
+      "likes": 23,
+      "views": 679,
+      "added_at": "2026-12-16",
+      "model": "Midjourney V9",
+      "source_media_url": "https://pbs.twimg.com/media/HZkhBArX0AIy_2J.jpg",
+      "aspect_ratio": "16:9",
+      "i18n": {
+        "zh-CN": {
+          "title": "引力科幻史诗 70mm 变形宽银幕电影剧照（紫金巨构调色）"
+        },
+        "zh-TW": {
+          "title": "引力科幻史詩 70mm 變形寬銀幕電影劇照（紫金巨構調色）"
+        },
+        "ja": {
+          "title": "重力SF超大作 70mm アナモルフィック映画スチル"
+        },
+        "ko": {
+          "title": "중력 SF 대서사시 70mm 아나모픽 영화 스틸"
+        },
+        "es": {
+          "title": "Fotograma épico de ciencia ficción gravitacional en 70mm"
+        },
+        "pt": {
+          "title": "Cena épica de ficção científica gravitacional em 70mm"
+        },
+        "de": {
+          "title": "Gravitations-Sci-Fi-Epos 70mm Anamorph-Filmstill"
+        },
+        "fr": {
+          "title": "Image de film épique de science-fiction gravitationnelle 70mm"
+        },
+        "ru": {
+          "title": "Кадр масштабной гравитационной научной фантастики на плёнке 70 мм"
+        },
+        "tr": {
+          "title": "Yerçekimi Bilim Kurgu Destanı 70mm Anamorfik Film Karesi"
+        }
+      }
     }
   ],
   "r2_cdn_base": "https://r2.nereo.io",

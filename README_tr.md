@@ -6,7 +6,7 @@ X topluluğundan seçilmiş **Midjourney v9** istemleri, gerçek önizleme görs
 
 **[Midjourney v9 Modelini Nereo'da Çevrimiçi Dene →](https://www.nereo.io/tr/midjourney-v9?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)** · [Nereo Yapay Zeka Görsel Alanını Aç](https://www.nereo.io/tr/text-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)
 
-**7** kategoride **50** seçkin örnek · Güncelleme: **2026-12-15** · Lisans: **CC BY 4.0**
+**7** kategoride **51** seçkin örnek · Güncelleme: **2026-12-15** · Lisans: **CC BY 4.0**
 
 ## İçindekiler
 
@@ -14,7 +14,7 @@ X topluluğundan seçilmiş **Midjourney v9** istemleri, gerçek önizleme görs
 - [Seçkin İstem Galerisi](#seçkin-i̇stem-galerisi)
   - [Portre ve Editoryal (7)](#portre-ve-editoryal-7)
   - [Ticari Fotoğrafçılık (5)](#ticari-fotoğrafçılık-5)
-  - [Sinematik ve Bilim Kurgu (12)](#sinematik-ve-bilim-kurgu-12)
+  - [Sinematik ve Bilim Kurgu (13)](#sinematik-ve-bilim-kurgu-13)
   - [Poster ve Tipografi (5)](#poster-ve-tipografi-5)
   - [Karakter ve Konsept Tasarımı (6)](#karakter-ve-konsept-tasarımı-6)
   - [Mimari ve İç Mekan (5)](#mimari-ve-i̇ç-mekan-5)
@@ -194,7 +194,7 @@ Ethereal concept art, a floor-length gown floating unsupported in a shaft of col
 - **Orijinal Yazar:** [@MayorKingAI](https://x.com/MayorKingAI/status/2131746367852712434) · Beğeni: 91 · Görüntülenme: 3,265
 - **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=043-sportswear-ukiyo-e-editorial-campaign)**
 
-### Sinematik ve Bilim Kurgu (12)
+### Sinematik ve Bilim Kurgu (13)
 
 #### 1. 1950'ler Super Panavision 70 Renkli Sinema Karesi
 
@@ -357,6 +357,20 @@ film still. Maritime survival drama. {{SUBJECT}}, authentic human expressions, b
 - **Yer Tutucular:** `{{SUBJECT}}`
 - **Orijinal Yazar:** [@92digitalartArt](https://x.com/92digitalartArt/status/2132865780232388913) · Beğeni: 21 · Görüntülenme: 611
 - **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=049-maritime-survival-drama-film-still)**
+
+#### 13. Yerçekimi Bilim Kurgu Destanı 70mm Anamorfik Film Karesi
+
+![Yerçekimi Bilim Kurgu Destanı 70mm Anamorfik Film Karesi](assets/cases/051-gravitational-scifi-epic-70mm-still.webp)
+
+**İstem (Prompt):**
+
+```text
+film still. Gravitational science fiction epic. {{SUBJECT}}, scientifically inspired futuristic design, believable extraterrestrial biology, sophisticated engineering, realistic skin and material textures, authentic surface imperfections, monumental environmental scale, ultra realistic photographic detail. Color palette: #211C28, #713D50, #958B9E, #D4C2AE, #F2BA65. Monumental cinematic contrast, deep aubergine-black shadows, desaturated burgundy and mineral-lavender midtones, luminous champagne highlights, concentrated golden-amber energy accents, physically motivated directional illumination, controlled optical bloom and subtle golden halation, fine organic 70mm film grain, authentic large-format anamorphic cinema lens character, realistic optical depth of field, dramatic volumetric separation, smooth highlight roll-off, sophisticated gravitational science fiction film grading --ar 16:9 --v 9
+```
+
+- **Yer Tutucular:** `{{SUBJECT}}`
+- **Orijinal Yazar:** [@92digitalartArt](https://x.com/92digitalartArt/status/2132772244837330990) · Beğeni: 23 · Görüntülenme: 679
+- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=051-gravitational-scifi-epic-70mm-still)**
 
 ### Poster ve Tipografi (5)
 
