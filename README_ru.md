@@ -6,19 +6,19 @@
 
 **[Попробовать Midjourney v9 онлайн в Nereo →](https://www.nereo.io/ru/midjourney-v9?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)** · [Открыть генератор изображений Nereo](https://www.nereo.io/ru/text-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)
 
-**38** отобранных кейсов · **7** категорий · Обновлено: **2026-12-12** · Лицензия: **CC BY 4.0**
+**45** отобранных кейсов · **7** категорий · Обновлено: **2026-12-15** · Лицензия: **CC BY 4.0**
 
 ## Содержание
 
 - [Быстрый старт](#быстрый-старт)
 - [Галерея промптов](#галерея-промптов)
   - [Портретная и журнальная съёмка (6)](#портретная-и-журнальная-съёмка-6)
-  - [Коммерческая фотография (4)](#коммерческая-фотография-4)
-  - [Кинематографичные и Sci-Fi сцены (7)](#кинематографичные-и-sci-fi-сцены-7)
+  - [Коммерческая фотография (5)](#коммерческая-фотография-5)
+  - [Кинематографичные и Sci-Fi сцены (10)](#кинематографичные-и-sci-fi-сцены-10)
   - [Постеры и типографика (5)](#постеры-и-типографика-5)
-  - [Дизайн персонажей и концепт-арт (5)](#дизайн-персонажей-и-концепт-арт-5)
+  - [Дизайн персонажей и концепт-арт (6)](#дизайн-персонажей-и-концепт-арт-6)
   - [Архитектура и интерьер (5)](#архитектура-и-интерьер-5)
-  - [Стилизованная иллюстрация (6)](#стилизованная-иллюстрация-6)
+  - [Стилизованная иллюстрация (8)](#стилизованная-иллюстрация-8)
 - [Как внести вклад](#как-внести-вклад)
 - [Благодарности и авторство](#благодарности-и-авторство)
 - [Лицензия](#лицензия)
@@ -27,7 +27,7 @@
 
 1. Откройте **[Midjourney v9 на Nereo](https://www.nereo.io/ru/midjourney-v9?utm_source=github&utm_medium=quickstart&utm_campaign=oss_midjourney_v9)** — без локальной настройки и очередей.
 2. Скопируйте любой промпт ниже и замените плейсхолдеры вроде `{{BRAND_NAME}}` на свой объект или бренд.
-3. Генерируйте за секунды, дорабатывайте в [Image-to-Image](https://www.nereo.io/ru/image-to-image?utm_source=github&utm_medium=quickstart&utm_campaign=oss_midjourney_v9) или изучите все [модели Nereo](https://www.nereo.io/ru/ai-models?utm_source=github&utm_medium=quickstart&utm_campaign=oss_midjourney_v9).
+3. Генерируйте за секунды, работайте в [Text-to-Image](https://www.nereo.io/ru/text-to-image?utm_source=github&utm_medium=quickstart&utm_campaign=oss_midjourney_v9) или изучите все [модели Nereo](https://www.nereo.io/ru/ai-models?utm_source=github&utm_medium=quickstart&utm_campaign=oss_midjourney_v9).
 
 ## Галерея промптов
 
@@ -112,7 +112,7 @@ A striking woman with flowing copper-red hair and warm hazel eyes smiling confid
 - **Автор оригинала:** [@JasonHeatony7](https://x.com/JasonHeatony7/status/2131293934580113666) · Лайки: 16 · Просмотры: 360
 - **[Запустить этот промпт в Nereo →](https://www.nereo.io/ru/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=004-snowy-pine-forest-red-fox-editorial)**
 
-### Коммерческая фотография (4)
+### Коммерческая фотография (5)
 
 #### 1. Глитчкор-портрет с распадающимися пикселями (--thinking)
 
@@ -166,7 +166,21 @@ Ethereal concept art, a floor-length gown floating unsupported in a shaft of col
 - **Автор оригинала:** [@binyuan_ai](https://x.com/binyuan_ai/status/2131180999526740161) · Лайки: 0 · Просмотры: 42
 - **[Запустить этот промпт в Nereo →](https://www.nereo.io/ru/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=005-floating-couture-tulle-gown)**
 
-### Кинематографичные и Sci-Fi сцены (7)
+#### 5. Спортивная рекламная кампания в эстетике гравюр укиё-э эпохи Эдо
+
+![Спортивная рекламная кампания в эстетике гравюр укиё-э эпохи Эдо](assets/cases/043-sportswear-ukiyo-e-editorial-campaign.webp)
+
+**Промпт:**
+
+```text
+{{SUBJECT}} wearing {{OUTFIT}} featuring {{UKIYO_E_DESIGN}}, {{POSE_AND_FRAMING}}, at {{LOCATION}}. Photorealistic sportswear editorial, Edo-period ukiyo-e art direction, bold ink contours, flat woodblock colors, black, ivory and vermilion palette, soft overcast daylight, subtle 35mm grain --ar 4:5 --v 9
+```
+
+- **Плейсхолдеры:** `{{SUBJECT}}`, `{{OUTFIT}}`, `{{UKIYO_E_DESIGN}}`, `{{POSE_AND_FRAMING}}`, `{{LOCATION}}`
+- **Автор оригинала:** [@MayorKingAI](https://x.com/MayorKingAI/status/2131746367852712434) · Лайки: 91 · Просмотры: 3,265
+- **[Запустить этот промпт в Nereo →](https://www.nereo.io/ru/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=043-sportswear-ukiyo-e-editorial-campaign)**
+
+### Кинематографичные и Sci-Fi сцены (10)
 
 #### 1. Кадр цветного кино 1950-х Super Panavision 70
 
@@ -260,6 +274,48 @@ a black hole reflected within a Fractal Infinity Mirror, creating endlessly repe
 - **Автор оригинала:** [@mberndtgen](https://x.com/mberndtgen/status/2131388288355152115) · Лайки: 7 · Просмотры: 85
 - **[Запустить этот промпт в Nereo →](https://www.nereo.io/ru/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=038-fractal-infinity-mirror-black-hole)**
 
+#### 8. Кадр из фильма в стиле ретрофутуризма 1965 и Уэса Андерсона
+
+![Кадр из фильма в стиле ретрофутуризма 1965 и Уэса Андерсона](assets/cases/039-wes-anderson-1965-retrofuturism-still.webp)
+
+**Промпт:**
+
+```text
+{{SUBJECT_AND_ACTION}} in {{SETTING}}, photorealistic Wes Anderson film still, 1965 retrofuturism, symmetrical framing, practical sets, soft cinematic light, 35mm film grain --ar 4:5 --raw --v 9
+```
+
+- **Плейсхолдеры:** `{{SUBJECT_AND_ACTION}}`, `{{SETTING}}`
+- **Автор оригинала:** [@MayorKingAI](https://x.com/MayorKingAI/status/2132080535690518608) · Лайки: 329 · Просмотры: 11,409
+- **[Запустить этот промпт в Nereo →](https://www.nereo.io/ru/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=039-wes-anderson-1965-retrofuturism-still)**
+
+#### 9. Кадр альпийского шпионского триллера (--thinking + HEX-палитра)
+
+![Кадр альпийского шпионского триллера (--thinking + HEX-палитра)](assets/cases/042-alpine-espionage-thriller-thinking.webp)
+
+**Промпт:**
+
+```text
+film still. Alpine espionage thriller. {{SUBJECT}}, believable physical details, natural composition, realistic skin and material textures, authentic environmental imperfections, ultra realistic photographic detail. Color palette: #394B43, #787D76, #B5A58D, #202623, #D9DFD8. Restrained medium-high contrast, deep forest-green shadows, muted mineral-gray midtones, warm weathered-taupe accents, soft glacial-white highlights, naturally diffused daylight, delicate optical halation around bright light sources, subtle organic 35mm film grain, authentic anamorphic lens character, realistic optical depth of field, gentle highlight roll-off, sophisticated cinematic film grading --thinking --v 9
+```
+
+- **Плейсхолдеры:** `{{SUBJECT}}`
+- **Автор оригинала:** [@92digitalartArt](https://x.com/92digitalartArt/status/2132425708269879515) · Лайки: 117 · Просмотры: 4,317
+- **[Запустить этот промпт в Nereo →](https://www.nereo.io/ru/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=042-alpine-espionage-thriller-thinking)**
+
+#### 10. Аналоговый кадр индустриального триллера 1980-х на плёнке Kodak 35 мм
+
+![Аналоговый кадр индустриального триллера 1980-х на плёнке Kodak 35 мм](assets/cases/044-1980s-industrial-conspiracy-film-still.webp)
+
+**Промпт:**
+
+```text
+film still. 1980s industrial conspiracy thriller. {{SUBJECT}}, believable physical details, natural human expressions, realistic skin and material textures, authentic environmental imperfections, ultra realistic photographic detail. Color palette: #382B29, #A65D32, #6C747A, #D2A778, #171B20. Strong cinematic contrast, dense charcoal-black shadows, muted steel-gray midtones, rich burnt-copper accents, restrained amber highlights, motivated tungsten lighting mixed with cold industrial fluorescent light, delicate optical halation, organic Kodak 35mm film grain, authentic vintage spherical cinema lens character, natural optical depth of field, soft highlight roll-off, sophisticated analog cinematic film grading --raw --v 9
+```
+
+- **Плейсхолдеры:** `{{SUBJECT}}`
+- **Автор оригинала:** [@92digitalartArt](https://x.com/92digitalartArt/status/2132514487726961067) · Лайки: 40 · Просмотры: 1,317
+- **[Запустить этот промпт в Nereo →](https://www.nereo.io/ru/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=044-1980s-industrial-conspiracy-film-still)**
+
 ### Постеры и типографика (5)
 
 #### 1. Иллюстрированный научный дневник астрофизика о чёрных дырах
@@ -327,7 +383,7 @@ HD photo, fluorescent-lit office break room, Death taking a coffee break while r
 - **Автор оригинала:** [@youseememiami](https://x.com/youseememiami/status/2131376583998927210) · Лайки: 7 · Просмотры: 584
 - **[Запустить этот промпт в Nereo →](https://www.nereo.io/ru/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=017-worlds-best-reaper-office-mug)**
 
-### Дизайн персонажей и концепт-арт (5)
+### Дизайн персонажей и концепт-арт (6)
 
 #### 1. Концепт-арт в полный рост: инопланетный маршал
 
@@ -394,6 +450,19 @@ detailed illustration, fine lines and crosshatching, bizarre sci-fi rugged exopl
 
 - **Автор оригинала:** [@canyonmoongal](https://x.com/canyonmoongal/status/2130807803644379478) · Лайки: 11 · Просмотры: 252
 - **[Запустить этот промпт в Nereo →](https://www.nereo.io/ru/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=022-exoplanet-crosshatch-explorer)**
+
+#### 6. Биомеханическая меха-орхидея в ретро-эстетике ЭЛТ 1980-х
+
+![Биомеханическая меха-орхидея в ретро-эстетике ЭЛТ 1980-х](assets/cases/040-mecha-orchid-1980s-macintosh-retro.webp)
+
+**Промпт:**
+
+```text
+dynamic cropped vertical framing, long distance macro telephoto mecha-orchid humanoid creature capture, walking, large vintage 1980s "Macintosh" Apple branding with vivid chromatic adoration, faded vintage full color spectral line apple logo in the corner, mid wind-blow, layered depth composition, high iso speedvision, robot orchid in sharp focus soft falloff, tilted framing, minimalist desert environment with soft palette, wired mechanics, organic-mechanics, minimal Faded CRT graphics overlayed on image, C++ code elements faded like ghosts over the image, cool hues visible grain --chaos 20 --ar 1:3 --exp 20 --profile ujlvnie 4lj6eu6::5.7 zfja8g1 qpfs1tj lncun5f bpxtxbm zmuvoru 2yzo15z y28y65c bqcb6sg hagvtt1 l5ey3j5 td617em --stylize 90 --hd --v 9
+```
+
+- **Автор оригинала:** [@Ror_Fly](https://x.com/Ror_Fly/status/2132510900917530955) · Лайки: 309 · Просмотры: 8,511
+- **[Запустить этот промпт в Nereo →](https://www.nereo.io/ru/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=040-mecha-orchid-1980s-macintosh-retro)**
 
 ### Архитектура и интерьер (5)
 
@@ -462,7 +531,7 @@ An open petrol-blue travelling trunk containing a complete gothic seaside hotel,
 - **Автор оригинала:** [@tisch_eins](https://x.com/tisch_eins/status/2131645245448237065) · Лайки: 6 · Просмотры: 195
 - **[Запустить этот промпт в Nereo →](https://www.nereo.io/ru/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=026-travelling-trunk-gothic-hotel-cutaway)**
 
-### Стилизованная иллюстрация (6)
+### Стилизованная иллюстрация (8)
 
 #### 1. Свободная акварельная заливка широкими мазками
 
@@ -543,6 +612,33 @@ Japanese anime style, Medium shot, School building staircase landing after schoo
 
 - **Автор оригинала:** [@old_pgmrs_will](https://x.com/old_pgmrs_will/status/2131032909679304998) · Лайки: 8 · Просмотры: 755
 - **[Запустить этот промпт в Nereo →](https://www.nereo.io/ru/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=033-sunlit-anime-school-staircase)**
+
+#### 7. Минималистичная графика чёрной тушью с акцентом на свободное пространство
+
+![Минималистичная графика чёрной тушью с акцентом на свободное пространство](assets/cases/041-quiet-ink-minimalist-line-drawing.webp)
+
+**Промпт:**
+
+```text
+Minimalist black ink line drawing of a {{SUBJECT}} {{SIMPLE_ACTION}}, wearing {{CLOTHING_ACCESSORIES}}, rendered with clean expressive brushstrokes and varied line thickness, relaxed natural posture, simplified facial features, selective solid black areas, minimal surrounding objects suggesting the activity, elegant hand-drawn character illustration, generous negative space, no shading, monochrome black ink on an off-white background --v 9
+```
+
+- **Плейсхолдеры:** `{{SUBJECT}}`, `{{SIMPLE_ACTION}}`, `{{CLOTHING_ACCESSORIES}}`
+- **Автор оригинала:** [@azed_ai](https://x.com/azed_ai/status/2132068045132849368) · Лайки: 253 · Просмотры: 9,690
+- **[Запустить этот промпт в Nereo →](https://www.nereo.io/ru/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=041-quiet-ink-minimalist-line-drawing)**
+
+#### 8. Целлулоидная анимация приключений 1980-х: портовый кран на рассвете
+
+![Целлулоидная анимация приключений 1980-х: портовый кран на рассвете](assets/cases/045-1980s-cartoon-cel-harbor-crane-rescue.webp)
+
+**Промпт:**
+
+```text
+Inez, a 38-year-old harbor crane operator with a dark side braid, a saffron sleeveless work vest over a navy ribbed shirt and silver ear cuffs, in a bottle-green tidal harbor where the rising sun is a solid orange disc caught in the rigging, wide view from the far quay, Inez tiny at the crane cab window, the orange disc tilted and snagged in the triangular rigging above dark teal water, original 1980s adventure cartoon cel, warm hand-inked contours, deep teal background gouache, hard orange highlights, mechanical silhouettes and flat two-tone shadows, single complete illustration, no lettering, no logos, no watermark --v 9 --ar 4:5
+```
+
+- **Автор оригинала:** [@tisch_eins](https://x.com/tisch_eins/status/2132370025294000473) · Лайки: 23 · Просмотры: 728
+- **[Запустить этот промпт в Nereo →](https://www.nereo.io/ru/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=045-1980s-cartoon-cel-harbor-crane-rescue)**
 
 ## Как внести вклад
 

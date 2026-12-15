@@ -6,19 +6,19 @@ Colección curada de prompts de **Midjourney v9** con vistas previas reales, var
 
 **[Probar Midjourney v9 online en Nereo →](https://www.nereo.io/es/midjourney-v9?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)** · [Abrir el espacio de imágenes de Nereo](https://www.nereo.io/es/text-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)
 
-**38** casos curados en **7** categorías · Actualizado **2026-12-12** · Licencia: **CC BY 4.0**
+**45** casos curados en **7** categorías · Actualizado **2026-12-15** · Licencia: **CC BY 4.0**
 
 ## Tabla de Contenidos
 
 - [Inicio Rápido](#inicio-rápido)
 - [Galería de Prompts Curados](#galería-de-prompts-curados)
   - [Retrato y Editorial (6)](#retrato-y-editorial-6)
-  - [Fotografía Comercial (4)](#fotografía-comercial-4)
-  - [Cinematográfico y Ciencia Ficción (7)](#cinematográfico-y-ciencia-ficción-7)
+  - [Fotografía Comercial (5)](#fotografía-comercial-5)
+  - [Cinematográfico y Ciencia Ficción (10)](#cinematográfico-y-ciencia-ficción-10)
   - [Póster y Tipografía (5)](#póster-y-tipografía-5)
-  - [Diseño de Personajes y Concept Art (5)](#diseño-de-personajes-y-concept-art-5)
+  - [Diseño de Personajes y Concept Art (6)](#diseño-de-personajes-y-concept-art-6)
   - [Arquitectura e Interiores (5)](#arquitectura-e-interiores-5)
-  - [Ilustración Estilizada (6)](#ilustración-estilizada-6)
+  - [Ilustración Estilizada (8)](#ilustración-estilizada-8)
 - [Contribuir](#contribuir)
 - [Créditos y Atribución](#créditos-y-atribución)
 - [Licencia](#licencia)
@@ -27,7 +27,7 @@ Colección curada de prompts de **Midjourney v9** con vistas previas reales, var
 
 1. Abre **[Midjourney v9 en Nereo](https://www.nereo.io/es/midjourney-v9?utm_source=github&utm_medium=quickstart&utm_campaign=oss_midjourney_v9)** sin instalaciones locales ni filas.
 2. Copia cualquier prompt y reemplaza marcadores como `{{BRAND_NAME}}` con tu producto o escena.
-3. Genera en segundos y continúa editando con [Imagen a Imagen](https://www.nereo.io/es/image-to-image?utm_source=github&utm_medium=quickstart&utm_campaign=oss_midjourney_v9) o explora todos los [Modelos de Nereo](https://www.nereo.io/es/ai-models?utm_source=github&utm_medium=quickstart&utm_campaign=oss_midjourney_v9).
+3. Genera en segundos y continúa creando con [Texto a Imagen](https://www.nereo.io/es/text-to-image?utm_source=github&utm_medium=quickstart&utm_campaign=oss_midjourney_v9) o explora todos los [Modelos de Nereo](https://www.nereo.io/es/ai-models?utm_source=github&utm_medium=quickstart&utm_campaign=oss_midjourney_v9).
 
 ## Galería de Prompts Curados
 
@@ -112,7 +112,7 @@ A striking woman with flowing copper-red hair and warm hazel eyes smiling confid
 - **Autor original:** [@JasonHeatony7](https://x.com/JasonHeatony7/status/2131293934580113666) · Me gusta: 16 · Vistas: 360
 - **[Probar este prompt en Nereo →](https://www.nereo.io/es/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=004-snowy-pine-forest-red-fox-editorial)**
 
-### Fotografía Comercial (4)
+### Fotografía Comercial (5)
 
 #### 1. Retrato Glitchcore de Píxeles Fragmentados (--thinking)
 
@@ -166,7 +166,21 @@ Ethereal concept art, a floor-length gown floating unsupported in a shaft of col
 - **Autor original:** [@binyuan_ai](https://x.com/binyuan_ai/status/2131180999526740161) · Me gusta: 0 · Vistas: 42
 - **[Probar este prompt en Nereo →](https://www.nereo.io/es/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=005-floating-couture-tulle-gown)**
 
-### Cinematográfico y Ciencia Ficción (7)
+#### 5. Campaña editorial deportiva fusionada con arte ukiyo-e Edo
+
+![Campaña editorial deportiva fusionada con arte ukiyo-e Edo](assets/cases/043-sportswear-ukiyo-e-editorial-campaign.webp)
+
+**Prompt:**
+
+```text
+{{SUBJECT}} wearing {{OUTFIT}} featuring {{UKIYO_E_DESIGN}}, {{POSE_AND_FRAMING}}, at {{LOCATION}}. Photorealistic sportswear editorial, Edo-period ukiyo-e art direction, bold ink contours, flat woodblock colors, black, ivory and vermilion palette, soft overcast daylight, subtle 35mm grain --ar 4:5 --v 9
+```
+
+- **Variables:** `{{SUBJECT}}`, `{{OUTFIT}}`, `{{UKIYO_E_DESIGN}}`, `{{POSE_AND_FRAMING}}`, `{{LOCATION}}`
+- **Autor original:** [@MayorKingAI](https://x.com/MayorKingAI/status/2131746367852712434) · Me gusta: 91 · Vistas: 3,265
+- **[Probar este prompt en Nereo →](https://www.nereo.io/es/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=043-sportswear-ukiyo-e-editorial-campaign)**
+
+### Cinematográfico y Ciencia Ficción (10)
 
 #### 1. Fotograma de Cine en Color Super Panavision 70 de los 50
 
@@ -260,6 +274,48 @@ a black hole reflected within a Fractal Infinity Mirror, creating endlessly repe
 - **Autor original:** [@mberndtgen](https://x.com/mberndtgen/status/2131388288355152115) · Me gusta: 7 · Vistas: 85
 - **[Probar este prompt en Nereo →](https://www.nereo.io/es/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=038-fractal-infinity-mirror-black-hole)**
 
+#### 8. Fotograma retrofuturista de 1965 al estilo Wes Anderson
+
+![Fotograma retrofuturista de 1965 al estilo Wes Anderson](assets/cases/039-wes-anderson-1965-retrofuturism-still.webp)
+
+**Prompt:**
+
+```text
+{{SUBJECT_AND_ACTION}} in {{SETTING}}, photorealistic Wes Anderson film still, 1965 retrofuturism, symmetrical framing, practical sets, soft cinematic light, 35mm film grain --ar 4:5 --raw --v 9
+```
+
+- **Variables:** `{{SUBJECT_AND_ACTION}}`, `{{SETTING}}`
+- **Autor original:** [@MayorKingAI](https://x.com/MayorKingAI/status/2132080535690518608) · Me gusta: 329 · Vistas: 11,409
+- **[Probar este prompt en Nereo →](https://www.nereo.io/es/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=039-wes-anderson-1965-retrofuturism-still)**
+
+#### 9. Fotograma de thriller de espionaje alpino (--thinking + paleta HEX)
+
+![Fotograma de thriller de espionaje alpino (--thinking + paleta HEX)](assets/cases/042-alpine-espionage-thriller-thinking.webp)
+
+**Prompt:**
+
+```text
+film still. Alpine espionage thriller. {{SUBJECT}}, believable physical details, natural composition, realistic skin and material textures, authentic environmental imperfections, ultra realistic photographic detail. Color palette: #394B43, #787D76, #B5A58D, #202623, #D9DFD8. Restrained medium-high contrast, deep forest-green shadows, muted mineral-gray midtones, warm weathered-taupe accents, soft glacial-white highlights, naturally diffused daylight, delicate optical halation around bright light sources, subtle organic 35mm film grain, authentic anamorphic lens character, realistic optical depth of field, gentle highlight roll-off, sophisticated cinematic film grading --thinking --v 9
+```
+
+- **Variables:** `{{SUBJECT}}`
+- **Autor original:** [@92digitalartArt](https://x.com/92digitalartArt/status/2132425708269879515) · Me gusta: 117 · Vistas: 4,317
+- **[Probar este prompt en Nereo →](https://www.nereo.io/es/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=042-alpine-espionage-thriller-thinking)**
+
+#### 10. Fotograma analógico de thriller industrial de los años 80 (--raw)
+
+![Fotograma analógico de thriller industrial de los años 80 (--raw)](assets/cases/044-1980s-industrial-conspiracy-film-still.webp)
+
+**Prompt:**
+
+```text
+film still. 1980s industrial conspiracy thriller. {{SUBJECT}}, believable physical details, natural human expressions, realistic skin and material textures, authentic environmental imperfections, ultra realistic photographic detail. Color palette: #382B29, #A65D32, #6C747A, #D2A778, #171B20. Strong cinematic contrast, dense charcoal-black shadows, muted steel-gray midtones, rich burnt-copper accents, restrained amber highlights, motivated tungsten lighting mixed with cold industrial fluorescent light, delicate optical halation, organic Kodak 35mm film grain, authentic vintage spherical cinema lens character, natural optical depth of field, soft highlight roll-off, sophisticated analog cinematic film grading --raw --v 9
+```
+
+- **Variables:** `{{SUBJECT}}`
+- **Autor original:** [@92digitalartArt](https://x.com/92digitalartArt/status/2132514487726961067) · Me gusta: 40 · Vistas: 1,317
+- **[Probar este prompt en Nereo →](https://www.nereo.io/es/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=044-1980s-industrial-conspiracy-film-still)**
+
 ### Póster y Tipografía (5)
 
 #### 1. Cuaderno de Investigación Ilustrado de Astrofísica sobre Agujeros Negros
@@ -327,7 +383,7 @@ HD photo, fluorescent-lit office break room, Death taking a coffee break while r
 - **Autor original:** [@youseememiami](https://x.com/youseememiami/status/2131376583998927210) · Me gusta: 7 · Vistas: 584
 - **[Probar este prompt en Nereo →](https://www.nereo.io/es/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=017-worlds-best-reaper-office-mug)**
 
-### Diseño de Personajes y Concept Art (5)
+### Diseño de Personajes y Concept Art (6)
 
 #### 1. Arte Conceptual de Cuerpo Completo: Mariscal Alienígena
 
@@ -394,6 +450,19 @@ detailed illustration, fine lines and crosshatching, bizarre sci-fi rugged exopl
 
 - **Autor original:** [@canyonmoongal](https://x.com/canyonmoongal/status/2130807803644379478) · Me gusta: 11 · Vistas: 252
 - **[Probar este prompt en Nereo →](https://www.nereo.io/es/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=022-exoplanet-crosshatch-explorer)**
+
+#### 6. Criatura meca-orquídea biomecánica con estética retro CRT de los 80
+
+![Criatura meca-orquídea biomecánica con estética retro CRT de los 80](assets/cases/040-mecha-orchid-1980s-macintosh-retro.webp)
+
+**Prompt:**
+
+```text
+dynamic cropped vertical framing, long distance macro telephoto mecha-orchid humanoid creature capture, walking, large vintage 1980s "Macintosh" Apple branding with vivid chromatic adoration, faded vintage full color spectral line apple logo in the corner, mid wind-blow, layered depth composition, high iso speedvision, robot orchid in sharp focus soft falloff, tilted framing, minimalist desert environment with soft palette, wired mechanics, organic-mechanics, minimal Faded CRT graphics overlayed on image, C++ code elements faded like ghosts over the image, cool hues visible grain --chaos 20 --ar 1:3 --exp 20 --profile ujlvnie 4lj6eu6::5.7 zfja8g1 qpfs1tj lncun5f bpxtxbm zmuvoru 2yzo15z y28y65c bqcb6sg hagvtt1 l5ey3j5 td617em --stylize 90 --hd --v 9
+```
+
+- **Autor original:** [@Ror_Fly](https://x.com/Ror_Fly/status/2132510900917530955) · Me gusta: 309 · Vistas: 8,511
+- **[Probar este prompt en Nereo →](https://www.nereo.io/es/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=040-mecha-orchid-1980s-macintosh-retro)**
 
 ### Arquitectura e Interiores (5)
 
@@ -462,7 +531,7 @@ An open petrol-blue travelling trunk containing a complete gothic seaside hotel,
 - **Autor original:** [@tisch_eins](https://x.com/tisch_eins/status/2131645245448237065) · Me gusta: 6 · Vistas: 195
 - **[Probar este prompt en Nereo →](https://www.nereo.io/es/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=026-travelling-trunk-gothic-hotel-cutaway)**
 
-### Ilustración Estilizada (6)
+### Ilustración Estilizada (8)
 
 #### 1. Acuarela Abstracta Fluida de Pinceladas Amplias
 
@@ -543,6 +612,33 @@ Japanese anime style, Medium shot, School building staircase landing after schoo
 
 - **Autor original:** [@old_pgmrs_will](https://x.com/old_pgmrs_will/status/2131032909679304998) · Me gusta: 8 · Vistas: 755
 - **[Probar este prompt en Nereo →](https://www.nereo.io/es/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=033-sunlit-anime-school-staircase)**
+
+#### 7. Dibujo minimalista en tinta negra con amplio espacio negativo
+
+![Dibujo minimalista en tinta negra con amplio espacio negativo](assets/cases/041-quiet-ink-minimalist-line-drawing.webp)
+
+**Prompt:**
+
+```text
+Minimalist black ink line drawing of a {{SUBJECT}} {{SIMPLE_ACTION}}, wearing {{CLOTHING_ACCESSORIES}}, rendered with clean expressive brushstrokes and varied line thickness, relaxed natural posture, simplified facial features, selective solid black areas, minimal surrounding objects suggesting the activity, elegant hand-drawn character illustration, generous negative space, no shading, monochrome black ink on an off-white background --v 9
+```
+
+- **Variables:** `{{SUBJECT}}`, `{{SIMPLE_ACTION}}`, `{{CLOTHING_ACCESSORIES}}`
+- **Autor original:** [@azed_ai](https://x.com/azed_ai/status/2132068045132849368) · Me gusta: 253 · Vistas: 9,690
+- **[Probar este prompt en Nereo →](https://www.nereo.io/es/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=041-quiet-ink-minimalist-line-drawing)**
+
+#### 8. Ilustración cel de animación de aventuras de los 80: grúa portuaria
+
+![Ilustración cel de animación de aventuras de los 80: grúa portuaria](assets/cases/045-1980s-cartoon-cel-harbor-crane-rescue.webp)
+
+**Prompt:**
+
+```text
+Inez, a 38-year-old harbor crane operator with a dark side braid, a saffron sleeveless work vest over a navy ribbed shirt and silver ear cuffs, in a bottle-green tidal harbor where the rising sun is a solid orange disc caught in the rigging, wide view from the far quay, Inez tiny at the crane cab window, the orange disc tilted and snagged in the triangular rigging above dark teal water, original 1980s adventure cartoon cel, warm hand-inked contours, deep teal background gouache, hard orange highlights, mechanical silhouettes and flat two-tone shadows, single complete illustration, no lettering, no logos, no watermark --v 9 --ar 4:5
+```
+
+- **Autor original:** [@tisch_eins](https://x.com/tisch_eins/status/2132370025294000473) · Me gusta: 23 · Vistas: 728
+- **[Probar este prompt en Nereo →](https://www.nereo.io/es/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=045-1980s-cartoon-cel-harbor-crane-rescue)**
 
 ## Contribuir
 

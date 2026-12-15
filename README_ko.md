@@ -6,19 +6,19 @@ X 커뮤니티에서 검증된 **Midjourney v9** 고퀄리티 프롬프트와 �
 
 **[Nereo에서 Midjourney v9 온라인 체험하기 →](https://www.nereo.io/ko/midjourney-v9?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)** · [Nereo AI 이미지 워크스페이스 열기](https://www.nereo.io/ko/text-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)
 
-총 **38**개 엄선 사례 · **7**개 카테고리 · 업데이트: **2026-12-12** · 라이선스: **CC BY 4.0**
+총 **45**개 엄선 사례 · **7**개 카테고리 · 업데이트: **2026-12-15** · 라이선스: **CC BY 4.0**
 
 ## 목차
 
 - [빠른 시작](#빠른-시작)
 - [엄선 프롬프트 갤러리](#엄선-프롬프트-갤러리)
   - [인물 & 에디토리얼 (6)](#인물-에디토리얼-6)
-  - [상업 사진 (4)](#상업-사진-4)
-  - [시네마틱 & SF (7)](#시네마틱-sf-7)
+  - [상업 사진 (5)](#상업-사진-5)
+  - [시네마틱 & SF (10)](#시네마틱-sf-10)
   - [포스터 & 타이포그래피 (5)](#포스터-타이포그래피-5)
-  - [캐릭터 & 콘셉트 디자인 (5)](#캐릭터-콘셉트-디자인-5)
+  - [캐릭터 & 콘셉트 디자인 (6)](#캐릭터-콘셉트-디자인-6)
   - [건축 & 인테리어 (5)](#건축-인테리어-5)
-  - [스타일화 일러스트레이션 (6)](#스타일화-일러스트레이션-6)
+  - [스타일화 일러스트레이션 (8)](#스타일화-일러스트레이션-8)
 - [기여하기](#기여하기)
 - [크레딧 및 출처](#크레딧-및-출처)
 - [라이선스](#라이선스)
@@ -27,7 +27,7 @@ X 커뮤니티에서 검증된 **Midjourney v9** 고퀄리티 프롬프트와 �
 
 1. **[Nereo Midjourney v9 페이지](https://www.nereo.io/ko/midjourney-v9?utm_source=github&utm_medium=quickstart&utm_campaign=oss_midjourney_v9)**를 엽니다(복잡한 로컬 설치 불필요).
 2. 아래 프롬프트를 복사하고 `{{BRAND_NAME}}` 같은 변수를 원하는 주제나 제품명으로 바꿉니다.
-3. 몇 초 만에 생성하고 [이미지-투-이미지](https://www.nereo.io/ko/image-to-image?utm_source=github&utm_medium=quickstart&utm_campaign=oss_midjourney_v9) 또는 전체 [Nereo AI 모델](https://www.nereo.io/ko/ai-models?utm_source=github&utm_medium=quickstart&utm_campaign=oss_midjourney_v9)로 확장하세요.
+3. 몇 초 만에 생성하고 [텍스트-투-이미지](https://www.nereo.io/ko/text-to-image?utm_source=github&utm_medium=quickstart&utm_campaign=oss_midjourney_v9) 또는 전체 [Nereo AI 모델](https://www.nereo.io/ko/ai-models?utm_source=github&utm_medium=quickstart&utm_campaign=oss_midjourney_v9)로 확장하세요.
 
 ## 엄선 프롬프트 갤러리
 
@@ -112,7 +112,7 @@ A striking woman with flowing copper-red hair and warm hazel eyes smiling confid
 - **원작자:** [@JasonHeatony7](https://x.com/JasonHeatony7/status/2131293934580113666) · 좋아요: 16 · 조회수: 360
 - **[Nereo에서 이 프롬프트 실행 →](https://www.nereo.io/ko/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=004-snowy-pine-forest-red-fox-editorial)**
 
-### 상업 사진 (4)
+### 상업 사진 (5)
 
 #### 1. 글리치코어 픽셀 붕괴 포트레이트 (--thinking)
 
@@ -166,7 +166,21 @@ Ethereal concept art, a floor-length gown floating unsupported in a shaft of col
 - **원작자:** [@binyuan_ai](https://x.com/binyuan_ai/status/2131180999526740161) · 좋아요: 0 · 조회수: 42
 - **[Nereo에서 이 프롬프트 실행 →](https://www.nereo.io/ko/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=005-floating-couture-tulle-gown)**
 
-### 시네마틱 & SF (7)
+#### 5. 스포츠웨어 × 에도 시대 우키요에 에디토리얼 캠페인
+
+![스포츠웨어 × 에도 시대 우키요에 에디토리얼 캠페인](assets/cases/043-sportswear-ukiyo-e-editorial-campaign.webp)
+
+**프롬프트:**
+
+```text
+{{SUBJECT}} wearing {{OUTFIT}} featuring {{UKIYO_E_DESIGN}}, {{POSE_AND_FRAMING}}, at {{LOCATION}}. Photorealistic sportswear editorial, Edo-period ukiyo-e art direction, bold ink contours, flat woodblock colors, black, ivory and vermilion palette, soft overcast daylight, subtle 35mm grain --ar 4:5 --v 9
+```
+
+- **치환 변수:** `{{SUBJECT}}`, `{{OUTFIT}}`, `{{UKIYO_E_DESIGN}}`, `{{POSE_AND_FRAMING}}`, `{{LOCATION}}`
+- **원작자:** [@MayorKingAI](https://x.com/MayorKingAI/status/2131746367852712434) · 좋아요: 91 · 조회수: 3,265
+- **[Nereo에서 이 프롬프트 실행 →](https://www.nereo.io/ko/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=043-sportswear-ukiyo-e-editorial-campaign)**
+
+### 시네마틱 & SF (10)
 
 #### 1. 1950년대 슈퍼 파나비전 70 컬러 영화 스틸컷
 
@@ -260,6 +274,48 @@ a black hole reflected within a Fractal Infinity Mirror, creating endlessly repe
 - **원작자:** [@mberndtgen](https://x.com/mberndtgen/status/2131388288355152115) · 좋아요: 7 · 조회수: 85
 - **[Nereo에서 이 프롬프트 실행 →](https://www.nereo.io/ko/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=038-fractal-infinity-mirror-black-hole)**
 
+#### 8. 1965 레트로퓨처리즘 × 웨스 앤더슨 대칭 영화 스틸
+
+![1965 레트로퓨처리즘 × 웨스 앤더슨 대칭 영화 스틸](assets/cases/039-wes-anderson-1965-retrofuturism-still.webp)
+
+**프롬프트:**
+
+```text
+{{SUBJECT_AND_ACTION}} in {{SETTING}}, photorealistic Wes Anderson film still, 1965 retrofuturism, symmetrical framing, practical sets, soft cinematic light, 35mm film grain --ar 4:5 --raw --v 9
+```
+
+- **치환 변수:** `{{SUBJECT_AND_ACTION}}`, `{{SETTING}}`
+- **원작자:** [@MayorKingAI](https://x.com/MayorKingAI/status/2132080535690518608) · 좋아요: 329 · 조회수: 11,409
+- **[Nereo에서 이 프롬프트 실행 →](https://www.nereo.io/ko/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=039-wes-anderson-1965-retrofuturism-still)**
+
+#### 9. 알파인 첩보 스릴러 35mm 영화 스틸 (--thinking + HEX 컬러)
+
+![알파인 첩보 스릴러 35mm 영화 스틸 (--thinking + HEX 컬러)](assets/cases/042-alpine-espionage-thriller-thinking.webp)
+
+**프롬프트:**
+
+```text
+film still. Alpine espionage thriller. {{SUBJECT}}, believable physical details, natural composition, realistic skin and material textures, authentic environmental imperfections, ultra realistic photographic detail. Color palette: #394B43, #787D76, #B5A58D, #202623, #D9DFD8. Restrained medium-high contrast, deep forest-green shadows, muted mineral-gray midtones, warm weathered-taupe accents, soft glacial-white highlights, naturally diffused daylight, delicate optical halation around bright light sources, subtle organic 35mm film grain, authentic anamorphic lens character, realistic optical depth of field, gentle highlight roll-off, sophisticated cinematic film grading --thinking --v 9
+```
+
+- **치환 변수:** `{{SUBJECT}}`
+- **원작자:** [@92digitalartArt](https://x.com/92digitalartArt/status/2132425708269879515) · 좋아요: 117 · 조회수: 4,317
+- **[Nereo에서 이 프롬프트 실행 →](https://www.nereo.io/ko/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=042-alpine-espionage-thriller-thinking)**
+
+#### 10. 1980년대 산업 음모 스릴러 코닥 35mm 아날로그 영화 스틸
+
+![1980년대 산업 음모 스릴러 코닥 35mm 아날로그 영화 스틸](assets/cases/044-1980s-industrial-conspiracy-film-still.webp)
+
+**프롬프트:**
+
+```text
+film still. 1980s industrial conspiracy thriller. {{SUBJECT}}, believable physical details, natural human expressions, realistic skin and material textures, authentic environmental imperfections, ultra realistic photographic detail. Color palette: #382B29, #A65D32, #6C747A, #D2A778, #171B20. Strong cinematic contrast, dense charcoal-black shadows, muted steel-gray midtones, rich burnt-copper accents, restrained amber highlights, motivated tungsten lighting mixed with cold industrial fluorescent light, delicate optical halation, organic Kodak 35mm film grain, authentic vintage spherical cinema lens character, natural optical depth of field, soft highlight roll-off, sophisticated analog cinematic film grading --raw --v 9
+```
+
+- **치환 변수:** `{{SUBJECT}}`
+- **원작자:** [@92digitalartArt](https://x.com/92digitalartArt/status/2132514487726961067) · 좋아요: 40 · 조회수: 1,317
+- **[Nereo에서 이 프롬프트 실행 →](https://www.nereo.io/ko/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=044-1980s-industrial-conspiracy-film-still)**
+
 ### 포스터 & 타이포그래피 (5)
 
 #### 1. 천체물리학자의 블랙홀 일러스트 연구 노트 페이지
@@ -327,7 +383,7 @@ HD photo, fluorescent-lit office break room, Death taking a coffee break while r
 - **원작자:** [@youseememiami](https://x.com/youseememiami/status/2131376583998927210) · 좋아요: 7 · 조회수: 584
 - **[Nereo에서 이 프롬프트 실행 →](https://www.nereo.io/ko/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=017-worlds-best-reaper-office-mug)**
 
-### 캐릭터 & 콘셉트 디자인 (5)
+### 캐릭터 & 콘셉트 디자인 (6)
 
 #### 1. 외계 전장 원수 전신 콘셉트 캐릭터 디자인
 
@@ -394,6 +450,19 @@ detailed illustration, fine lines and crosshatching, bizarre sci-fi rugged exopl
 
 - **원작자:** [@canyonmoongal](https://x.com/canyonmoongal/status/2130807803644379478) · 좋아요: 11 · 조회수: 252
 - **[Nereo에서 이 프롬프트 실행 →](https://www.nereo.io/ko/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=022-exoplanet-crosshatch-explorer)**
+
+#### 6. 메카 난초 바이오메카닉스 × 1980년대 레트로 CRT 세로 비주얼
+
+![메카 난초 바이오메카닉스 × 1980년대 레트로 CRT 세로 비주얼](assets/cases/040-mecha-orchid-1980s-macintosh-retro.webp)
+
+**프롬프트:**
+
+```text
+dynamic cropped vertical framing, long distance macro telephoto mecha-orchid humanoid creature capture, walking, large vintage 1980s "Macintosh" Apple branding with vivid chromatic adoration, faded vintage full color spectral line apple logo in the corner, mid wind-blow, layered depth composition, high iso speedvision, robot orchid in sharp focus soft falloff, tilted framing, minimalist desert environment with soft palette, wired mechanics, organic-mechanics, minimal Faded CRT graphics overlayed on image, C++ code elements faded like ghosts over the image, cool hues visible grain --chaos 20 --ar 1:3 --exp 20 --profile ujlvnie 4lj6eu6::5.7 zfja8g1 qpfs1tj lncun5f bpxtxbm zmuvoru 2yzo15z y28y65c bqcb6sg hagvtt1 l5ey3j5 td617em --stylize 90 --hd --v 9
+```
+
+- **원작자:** [@Ror_Fly](https://x.com/Ror_Fly/status/2132510900917530955) · 좋아요: 309 · 조회수: 8,511
+- **[Nereo에서 이 프롬프트 실행 →](https://www.nereo.io/ko/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=040-mecha-orchid-1980s-macintosh-retro)**
 
 ### 건축 & 인테리어 (5)
 
@@ -462,7 +531,7 @@ An open petrol-blue travelling trunk containing a complete gothic seaside hotel,
 - **원작자:** [@tisch_eins](https://x.com/tisch_eins/status/2131645245448237065) · 좋아요: 6 · 조회수: 195
 - **[Nereo에서 이 프롬프트 실행 →](https://www.nereo.io/ko/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=026-travelling-trunk-gothic-hotel-cutaway)**
 
-### 스타일화 일러스트레이션 (6)
+### 스타일화 일러스트레이션 (8)
 
 #### 1. 자유로운 대담한 붓터치 수채화 번짐 스타일
 
@@ -543,6 +612,33 @@ Japanese anime style, Medium shot, School building staircase landing after schoo
 
 - **원작자:** [@old_pgmrs_will](https://x.com/old_pgmrs_will/status/2131032909679304998) · 좋아요: 8 · 조회수: 755
 - **[Nereo에서 이 프롬프트 실행 →](https://www.nereo.io/ko/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=033-sunlit-anime-school-staircase)**
+
+#### 7. 고요한 먹선: 여백이 살아있는 미니멀 블랙 잉크 라인 일러스트
+
+![고요한 먹선: 여백이 살아있는 미니멀 블랙 잉크 라인 일러스트](assets/cases/041-quiet-ink-minimalist-line-drawing.webp)
+
+**프롬프트:**
+
+```text
+Minimalist black ink line drawing of a {{SUBJECT}} {{SIMPLE_ACTION}}, wearing {{CLOTHING_ACCESSORIES}}, rendered with clean expressive brushstrokes and varied line thickness, relaxed natural posture, simplified facial features, selective solid black areas, minimal surrounding objects suggesting the activity, elegant hand-drawn character illustration, generous negative space, no shading, monochrome black ink on an off-white background --v 9
+```
+
+- **치환 변수:** `{{SUBJECT}}`, `{{SIMPLE_ACTION}}`, `{{CLOTHING_ACCESSORIES}}`
+- **원작자:** [@azed_ai](https://x.com/azed_ai/status/2132068045132849368) · 좋아요: 253 · 조회수: 9,690
+- **[Nereo에서 이 프롬프트 실행 →](https://www.nereo.io/ko/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=041-quiet-ink-minimalist-line-drawing)**
+
+#### 8. 1980년대 어드벤처 애니메이션 셀화: 항구 크레인 일출 구조
+
+![1980년대 어드벤처 애니메이션 셀화: 항구 크레인 일출 구조](assets/cases/045-1980s-cartoon-cel-harbor-crane-rescue.webp)
+
+**프롬프트:**
+
+```text
+Inez, a 38-year-old harbor crane operator with a dark side braid, a saffron sleeveless work vest over a navy ribbed shirt and silver ear cuffs, in a bottle-green tidal harbor where the rising sun is a solid orange disc caught in the rigging, wide view from the far quay, Inez tiny at the crane cab window, the orange disc tilted and snagged in the triangular rigging above dark teal water, original 1980s adventure cartoon cel, warm hand-inked contours, deep teal background gouache, hard orange highlights, mechanical silhouettes and flat two-tone shadows, single complete illustration, no lettering, no logos, no watermark --v 9 --ar 4:5
+```
+
+- **원작자:** [@tisch_eins](https://x.com/tisch_eins/status/2132370025294000473) · 좋아요: 23 · 조회수: 728
+- **[Nereo에서 이 프롬프트 실행 →](https://www.nereo.io/ko/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=045-1980s-cartoon-cel-harbor-crane-rescue)**
 
 ## 기여하기
 

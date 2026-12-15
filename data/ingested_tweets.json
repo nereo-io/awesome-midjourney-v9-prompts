@@ -1,6 +1,5 @@
 {
-  "version": 1,
-  "updated_at": "2026-12-12",
+  "updated_at": "2026-12-15T07:19:55Z",
   "tweet_ids": [
     "2130098181669318937",
     "2130595815542468649",
@@ -332,9 +331,27 @@
     "2131730518769307829",
     "2131734124104761609",
     "2131743734370894010",
-    "2131744060876656867"
+    "2131744060876656867",
+    "2131746367852712434",
+    "2131785424183996543",
+    "2131799496036425756",
+    "2131811320097853617",
+    "2132063061208973317",
+    "2132068045132849368",
+    "2132080535690518608",
+    "2132148377571701188",
+    "2132196636289822811",
+    "2132208431629263074",
+    "2132245124826722461",
+    "2132370025294000473",
+    "2132401009792352563",
+    "2132414330448883849",
+    "2132425708269879515",
+    "2132509068699074810",
+    "2132510900917530955",
+    "2132514487726961067",
+    "2132587936453415382"
   ],
-  "accepted_count": 36,
   "records": {
     "2131372089902825533": {
       "tweet_id": "2131372089902825533",
@@ -3719,6 +3736,115 @@
       "likes": 0,
       "views": 0,
       "ingested_at": "2026-12-12"
+    },
+    "2132080535690518608": {
+      "status": "accepted",
+      "case_id": "039-wes-anderson-1965-retrofuturism-still",
+      "author_handle": "@MayorKingAI",
+      "tweet_url": "https://x.com/MayorKingAI/status/2132080535690518608",
+      "processed_at": "2026-12-15"
+    },
+    "2132510900917530955": {
+      "status": "accepted",
+      "case_id": "040-mecha-orchid-1980s-macintosh-retro",
+      "author_handle": "@Ror_Fly",
+      "tweet_url": "https://x.com/Ror_Fly/status/2132510900917530955",
+      "processed_at": "2026-12-15"
+    },
+    "2132068045132849368": {
+      "status": "accepted",
+      "case_id": "041-quiet-ink-minimalist-line-drawing",
+      "author_handle": "@azed_ai",
+      "tweet_url": "https://x.com/azed_ai/status/2132068045132849368",
+      "processed_at": "2026-12-15"
+    },
+    "2132425708269879515": {
+      "status": "accepted",
+      "case_id": "042-alpine-espionage-thriller-thinking",
+      "author_handle": "@92digitalartArt",
+      "tweet_url": "https://x.com/92digitalartArt/status/2132425708269879515",
+      "processed_at": "2026-12-15"
+    },
+    "2131746367852712434": {
+      "status": "accepted",
+      "case_id": "043-sportswear-ukiyo-e-editorial-campaign",
+      "author_handle": "@MayorKingAI",
+      "tweet_url": "https://x.com/MayorKingAI/status/2131746367852712434",
+      "processed_at": "2026-12-15"
+    },
+    "2132514487726961067": {
+      "status": "accepted",
+      "case_id": "044-1980s-industrial-conspiracy-film-still",
+      "author_handle": "@92digitalartArt",
+      "tweet_url": "https://x.com/92digitalartArt/status/2132514487726961067",
+      "processed_at": "2026-12-15"
+    },
+    "2132370025294000473": {
+      "status": "accepted",
+      "case_id": "045-1980s-cartoon-cel-harbor-crane-rescue",
+      "author_handle": "@tisch_eins",
+      "tweet_url": "https://x.com/tisch_eins/status/2132370025294000473",
+      "processed_at": "2026-12-15"
+    },
+    "2131785424183996543": {
+      "status": "rejected",
+      "reason": "no_complete_prompt_or_video_or_comparison",
+      "processed_at": "2026-12-15"
+    },
+    "2131799496036425756": {
+      "status": "rejected",
+      "reason": "no_complete_prompt_or_video_or_comparison",
+      "processed_at": "2026-12-15"
+    },
+    "2131811320097853617": {
+      "status": "rejected",
+      "reason": "no_complete_prompt_or_video_or_comparison",
+      "processed_at": "2026-12-15"
+    },
+    "2132063061208973317": {
+      "status": "rejected",
+      "reason": "no_complete_prompt_or_video_or_comparison",
+      "processed_at": "2026-12-15"
+    },
+    "2132148377571701188": {
+      "status": "rejected",
+      "reason": "no_complete_prompt_or_video_or_comparison",
+      "processed_at": "2026-12-15"
+    },
+    "2132196636289822811": {
+      "status": "rejected",
+      "reason": "no_complete_prompt_or_video_or_comparison",
+      "processed_at": "2026-12-15"
+    },
+    "2132208431629263074": {
+      "status": "rejected",
+      "reason": "no_complete_prompt_or_video_or_comparison",
+      "processed_at": "2026-12-15"
+    },
+    "2132245124826722461": {
+      "status": "rejected",
+      "reason": "no_complete_prompt_or_video_or_comparison",
+      "processed_at": "2026-12-15"
+    },
+    "2132401009792352563": {
+      "status": "rejected",
+      "reason": "no_complete_prompt_or_video_or_comparison",
+      "processed_at": "2026-12-15"
+    },
+    "2132414330448883849": {
+      "status": "rejected",
+      "reason": "no_complete_prompt_or_video_or_comparison",
+      "processed_at": "2026-12-15"
+    },
+    "2132509068699074810": {
+      "status": "rejected",
+      "reason": "no_complete_prompt_or_video_or_comparison",
+      "processed_at": "2026-12-15"
+    },
+    "2132587936453415382": {
+      "status": "rejected",
+      "reason": "no_complete_prompt_or_video_or_comparison",
+      "processed_at": "2026-12-15"
     }
   }
 }

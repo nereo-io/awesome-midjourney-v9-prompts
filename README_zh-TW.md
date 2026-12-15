@@ -6,19 +6,19 @@
 
 **[立即在 Nereo 線上體驗 Midjourney v9 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)** · [開啟 Nereo AI 生圖工作台](https://www.nereo.io/zh/text-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)
 
-共收錄 **38** 個精選案例 · 涵蓋 **7** 個分類 · 更新日期：**2026-12-12** · 授權：**CC BY 4.0**
+共收錄 **45** 個精選案例 · 涵蓋 **7** 個分類 · 更新日期：**2026-12-15** · 授權：**CC BY 4.0**
 
 ## 目錄導覽
 
 - [快速開始](#快速開始)
 - [精選提示詞案例](#精選提示詞案例)
   - [商業人像與雜誌大片 (6)](#商業人像與雜誌大片-6)
-  - [商業與廣告攝影 (4)](#商業與廣告攝影-4)
-  - [電影感與科幻場景 (7)](#電影感與科幻場景-7)
+  - [商業與廣告攝影 (5)](#商業與廣告攝影-5)
+  - [電影感與科幻場景 (10)](#電影感與科幻場景-10)
   - [海報設計與字體排版 (5)](#海報設計與字體排版-5)
-  - [角色與概念設計 (5)](#角色與概念設計-5)
+  - [角色與概念設計 (6)](#角色與概念設計-6)
   - [建築與室內空間 (5)](#建築與室內空間-5)
-  - [風格化插畫與藝術 (6)](#風格化插畫與藝術-6)
+  - [風格化插畫與藝術 (8)](#風格化插畫與藝術-8)
 - [參與貢獻](#參與貢獻)
 - [致謝與署名](#致謝與署名)
 - [授權條款](#授權條款)
@@ -27,7 +27,7 @@
 
 1. 前往 **[Nereo Midjourney v9 線上頁面](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=quickstart&utm_campaign=oss_midjourney_v9)**，無需繁瑣環境設定。
 2. 複製下方提示詞，並將 `{{BRAND_NAME}}` 等佔位符替換為你的主題或商品名稱。
-3. 幾秒內產出成品，也能搭配 [圖生圖編輯](https://www.nereo.io/zh/image-to-image?utm_source=github&utm_medium=quickstart&utm_campaign=oss_midjourney_v9) 或探索更多 [Nereo AI 模型](https://www.nereo.io/zh/ai-models?utm_source=github&utm_medium=quickstart&utm_campaign=oss_midjourney_v9)。
+3. 幾秒內產出成品，也能搭配 [文生圖工作台](https://www.nereo.io/zh/text-to-image?utm_source=github&utm_medium=quickstart&utm_campaign=oss_midjourney_v9) 或探索更多 [Nereo AI 模型](https://www.nereo.io/zh/ai-models?utm_source=github&utm_medium=quickstart&utm_campaign=oss_midjourney_v9)。
 
 ## 精選提示詞案例
 
@@ -112,7 +112,7 @@ A striking woman with flowing copper-red hair and warm hazel eyes smiling confid
 - **原作者:** [@JasonHeatony7](https://x.com/JasonHeatony7/status/2131293934580113666) · 按讚：16 · 瀏覽：360
 - **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=004-snowy-pine-forest-red-fox-editorial)**
 
-### 商業與廣告攝影 (4)
+### 商業與廣告攝影 (5)
 
 #### 1. 故障藝術像素崩解棚拍人像（--thinking）
 
@@ -166,7 +166,21 @@ Ethereal concept art, a floor-length gown floating unsupported in a shaft of col
 - **原作者:** [@binyuan_ai](https://x.com/binyuan_ai/status/2131180999526740161) · 按讚：0 · 瀏覽：42
 - **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=005-floating-couture-tulle-gown)**
 
-### 電影感與科幻場景 (7)
+#### 5. 潮流運動品牌 × 江戶浮世繪木刻版畫聯名廣告大片
+
+![潮流運動品牌 × 江戶浮世繪木刻版畫聯名廣告大片](assets/cases/043-sportswear-ukiyo-e-editorial-campaign.webp)
+
+**提示詞:**
+
+```text
+{{SUBJECT}} wearing {{OUTFIT}} featuring {{UKIYO_E_DESIGN}}, {{POSE_AND_FRAMING}}, at {{LOCATION}}. Photorealistic sportswear editorial, Edo-period ukiyo-e art direction, bold ink contours, flat woodblock colors, black, ivory and vermilion palette, soft overcast daylight, subtle 35mm grain --ar 4:5 --v 9
+```
+
+- **可替換變數:** `{{SUBJECT}}`, `{{OUTFIT}}`, `{{UKIYO_E_DESIGN}}`, `{{POSE_AND_FRAMING}}`, `{{LOCATION}}`
+- **原作者:** [@MayorKingAI](https://x.com/MayorKingAI/status/2131746367852712434) · 按讚：91 · 瀏覽：3,265
+- **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=043-sportswear-ukiyo-e-editorial-campaign)**
+
+### 電影感與科幻場景 (10)
 
 #### 1. 1950年代 Super Panavision 70 膠片電影劇照範本
 
@@ -260,6 +274,48 @@ a black hole reflected within a Fractal Infinity Mirror, creating endlessly repe
 - **原作者:** [@mberndtgen](https://x.com/mberndtgen/status/2131388288355152115) · 按讚：7 · 瀏覽：85
 - **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=038-fractal-infinity-mirror-black-hole)**
 
+#### 8. 1965 復古未來主義 × 魏斯·安德森對稱電影劇照
+
+![1965 復古未來主義 × 魏斯·安德森對稱電影劇照](assets/cases/039-wes-anderson-1965-retrofuturism-still.webp)
+
+**提示詞:**
+
+```text
+{{SUBJECT_AND_ACTION}} in {{SETTING}}, photorealistic Wes Anderson film still, 1965 retrofuturism, symmetrical framing, practical sets, soft cinematic light, 35mm film grain --ar 4:5 --raw --v 9
+```
+
+- **可替換變數:** `{{SUBJECT_AND_ACTION}}`, `{{SETTING}}`
+- **原作者:** [@MayorKingAI](https://x.com/MayorKingAI/status/2132080535690518608) · 按讚：329 · 瀏覽：11,409
+- **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=039-wes-anderson-1965-retrofuturism-still)**
+
+#### 9. 阿爾卑斯諜戰驚悚片膠片劇照（--thinking + 精確 HEX 調色）
+
+![阿爾卑斯諜戰驚悚片膠片劇照（--thinking + 精確 HEX 調色）](assets/cases/042-alpine-espionage-thriller-thinking.webp)
+
+**提示詞:**
+
+```text
+film still. Alpine espionage thriller. {{SUBJECT}}, believable physical details, natural composition, realistic skin and material textures, authentic environmental imperfections, ultra realistic photographic detail. Color palette: #394B43, #787D76, #B5A58D, #202623, #D9DFD8. Restrained medium-high contrast, deep forest-green shadows, muted mineral-gray midtones, warm weathered-taupe accents, soft glacial-white highlights, naturally diffused daylight, delicate optical halation around bright light sources, subtle organic 35mm film grain, authentic anamorphic lens character, realistic optical depth of field, gentle highlight roll-off, sophisticated cinematic film grading --thinking --v 9
+```
+
+- **可替換變數:** `{{SUBJECT}}`
+- **原作者:** [@92digitalartArt](https://x.com/92digitalartArt/status/2132425708269879515) · 按讚：117 · 瀏覽：4,317
+- **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=042-alpine-espionage-thriller-thinking)**
+
+#### 10. 1980s 工業陰謀驚悚片柯達 35mm 模擬膠片劇照（--raw）
+
+![1980s 工業陰謀驚悚片柯達 35mm 模擬膠片劇照（--raw）](assets/cases/044-1980s-industrial-conspiracy-film-still.webp)
+
+**提示詞:**
+
+```text
+film still. 1980s industrial conspiracy thriller. {{SUBJECT}}, believable physical details, natural human expressions, realistic skin and material textures, authentic environmental imperfections, ultra realistic photographic detail. Color palette: #382B29, #A65D32, #6C747A, #D2A778, #171B20. Strong cinematic contrast, dense charcoal-black shadows, muted steel-gray midtones, rich burnt-copper accents, restrained amber highlights, motivated tungsten lighting mixed with cold industrial fluorescent light, delicate optical halation, organic Kodak 35mm film grain, authentic vintage spherical cinema lens character, natural optical depth of field, soft highlight roll-off, sophisticated analog cinematic film grading --raw --v 9
+```
+
+- **可替換變數:** `{{SUBJECT}}`
+- **原作者:** [@92digitalartArt](https://x.com/92digitalartArt/status/2132514487726961067) · 按讚：40 · 瀏覽：1,317
+- **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=044-1980s-industrial-conspiracy-film-still)**
+
 ### 海報設計與字體排版 (5)
 
 #### 1. 天體物理學家黑洞手繪科研筆記頁
@@ -327,7 +383,7 @@ HD photo, fluorescent-lit office break room, Death taking a coffee break while r
 - **原作者:** [@youseememiami](https://x.com/youseememiami/status/2131376583998927210) · 按讚：7 · 瀏覽：584
 - **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=017-worlds-best-reaper-office-mug)**
 
-### 角色與概念設計 (5)
+### 角色與概念設計 (6)
 
 #### 1. 外星戰場元帥全身概念角色設計
 
@@ -394,6 +450,19 @@ detailed illustration, fine lines and crosshatching, bizarre sci-fi rugged exopl
 
 - **原作者:** [@canyonmoongal](https://x.com/canyonmoongal/status/2130807803644379478) · 按讚：11 · 瀏覽：252
 - **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=022-exoplanet-crosshatch-explorer)**
+
+#### 6. 機械蘭花生物機甲 × 1980s 復古 CRT 豎版視覺
+
+![機械蘭花生物機甲 × 1980s 復古 CRT 豎版視覺](assets/cases/040-mecha-orchid-1980s-macintosh-retro.webp)
+
+**提示詞:**
+
+```text
+dynamic cropped vertical framing, long distance macro telephoto mecha-orchid humanoid creature capture, walking, large vintage 1980s "Macintosh" Apple branding with vivid chromatic adoration, faded vintage full color spectral line apple logo in the corner, mid wind-blow, layered depth composition, high iso speedvision, robot orchid in sharp focus soft falloff, tilted framing, minimalist desert environment with soft palette, wired mechanics, organic-mechanics, minimal Faded CRT graphics overlayed on image, C++ code elements faded like ghosts over the image, cool hues visible grain --chaos 20 --ar 1:3 --exp 20 --profile ujlvnie 4lj6eu6::5.7 zfja8g1 qpfs1tj lncun5f bpxtxbm zmuvoru 2yzo15z y28y65c bqcb6sg hagvtt1 l5ey3j5 td617em --stylize 90 --hd --v 9
+```
+
+- **原作者:** [@Ror_Fly](https://x.com/Ror_Fly/status/2132510900917530955) · 按讚：309 · 瀏覽：8,511
+- **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=040-mecha-orchid-1980s-macintosh-retro)**
 
 ### 建築與室內空間 (5)
 
@@ -462,7 +531,7 @@ An open petrol-blue travelling trunk containing a complete gothic seaside hotel,
 - **原作者:** [@tisch_eins](https://x.com/tisch_eins/status/2131645245448237065) · 按讚：6 · 瀏覽：195
 - **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=026-travelling-trunk-gothic-hotel-cutaway)**
 
-### 風格化插畫與藝術 (6)
+### 風格化插畫與藝術 (8)
 
 #### 1. 寫意大筆觸濕畫法水彩暈染範本
 
@@ -543,6 +612,33 @@ Japanese anime style, Medium shot, School building staircase landing after schoo
 
 - **原作者:** [@old_pgmrs_will](https://x.com/old_pgmrs_will/status/2131032909679304998) · 按讚：8 · 瀏覽：755
 - **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=033-sunlit-anime-school-staircase)**
+
+#### 7. 靜謐墨線：極簡留白黑白手繪人物插畫模板
+
+![靜謐墨線：極簡留白黑白手繪人物插畫模板](assets/cases/041-quiet-ink-minimalist-line-drawing.webp)
+
+**提示詞:**
+
+```text
+Minimalist black ink line drawing of a {{SUBJECT}} {{SIMPLE_ACTION}}, wearing {{CLOTHING_ACCESSORIES}}, rendered with clean expressive brushstrokes and varied line thickness, relaxed natural posture, simplified facial features, selective solid black areas, minimal surrounding objects suggesting the activity, elegant hand-drawn character illustration, generous negative space, no shading, monochrome black ink on an off-white background --v 9
+```
+
+- **可替換變數:** `{{SUBJECT}}`, `{{SIMPLE_ACTION}}`, `{{CLOTHING_ACCESSORIES}}`
+- **原作者:** [@azed_ai](https://x.com/azed_ai/status/2132068045132849368) · 按讚：253 · 瀏覽：9,690
+- **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=041-quiet-ink-minimalist-line-drawing)**
+
+#### 8. 1980s 冒險動畫賽璐珞手繪：港口起重機日出救援
+
+![1980s 冒險動畫賽璐珞手繪：港口起重機日出救援](assets/cases/045-1980s-cartoon-cel-harbor-crane-rescue.webp)
+
+**提示詞:**
+
+```text
+Inez, a 38-year-old harbor crane operator with a dark side braid, a saffron sleeveless work vest over a navy ribbed shirt and silver ear cuffs, in a bottle-green tidal harbor where the rising sun is a solid orange disc caught in the rigging, wide view from the far quay, Inez tiny at the crane cab window, the orange disc tilted and snagged in the triangular rigging above dark teal water, original 1980s adventure cartoon cel, warm hand-inked contours, deep teal background gouache, hard orange highlights, mechanical silhouettes and flat two-tone shadows, single complete illustration, no lettering, no logos, no watermark --v 9 --ar 4:5
+```
+
+- **原作者:** [@tisch_eins](https://x.com/tisch_eins/status/2132370025294000473) · 按讚：23 · 瀏覽：728
+- **[在 Nereo 試用此提示詞 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=045-1980s-cartoon-cel-harbor-crane-rescue)**
 
 ## 參與貢獻
 

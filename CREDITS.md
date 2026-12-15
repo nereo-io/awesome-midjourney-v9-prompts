@@ -4,16 +4,17 @@ All prompts and preview images curated in this repository are credited to their 
 
 > Run these prompts online with [Midjourney v9 on Nereo](https://www.nereo.io/midjourney-v9?utm_source=github&utm_medium=credits&utm_campaign=oss_midjourney_v9).
 
-Total curated cases: **38** · Unique creators: **25**
+Total curated cases: **45** · Unique creators: **26**
 
 | Creator | X Profile | Cases | Featured Post |
 |---|---|---:|---|
 | `@Artedeingenio` | [https://x.com/Artedeingenio](https://x.com/Artedeingenio) | 8 | [Italian Coastal Village Watercolor Urban Sketch](https://x.com/Artedeingenio/status/2130987337517785589) |
+| `@92digitalartArt` | [https://x.com/92digitalartArt](https://x.com/92digitalartArt) | 4 | [Alpine Espionage Thriller Film Still (--thinking)](https://x.com/92digitalartArt/status/2132425708269879515) |
+| `@MayorKingAI` | [https://x.com/MayorKingAI](https://x.com/MayorKingAI) | 4 | [1950s Super Panavision 70 Color Film Still](https://x.com/MayorKingAI/status/2131075710697779275) |
+| `@azed_ai` | [https://x.com/azed_ai](https://x.com/azed_ai) | 3 | [Loose Oversized Watercolor Drift Wash](https://x.com/azed_ai/status/2130981390586155505) |
 | `@michaelrabone` | [https://x.com/michaelrabone](https://x.com/michaelrabone) | 3 | [Glitchcore Fragmented Pixels Portrait (--thinking)](https://x.com/michaelrabone/status/2131358433374790112) |
-| `@92digitalartArt` | [https://x.com/92digitalartArt](https://x.com/92digitalartArt) | 2 | [1980s Sci-Fi Astronaut Watching Saturn's Rings](https://x.com/92digitalartArt/status/2130997162821513661) |
 | `@Alin_Reaper05` | [https://x.com/Alin_Reaper05](https://x.com/Alin_Reaper05) | 2 | [Alien Battlefield Marshal Full-Body Concept](https://x.com/Alin_Reaper05/status/2131007674997207203) |
-| `@azed_ai` | [https://x.com/azed_ai](https://x.com/azed_ai) | 2 | [Loose Oversized Watercolor Drift Wash](https://x.com/azed_ai/status/2130981390586155505) |
-| `@MayorKingAI` | [https://x.com/MayorKingAI](https://x.com/MayorKingAI) | 2 | [1950s Super Panavision 70 Color Film Still](https://x.com/MayorKingAI/status/2131075710697779275) |
+| `@tisch_eins` | [https://x.com/tisch_eins](https://x.com/tisch_eins) | 2 | [1980s Adventure Cartoon Cel: Harbor Crane Sunrise Rescue](https://x.com/tisch_eins/status/2132370025294000473) |
 | `@AllaAisling` | [https://x.com/AllaAisling](https://x.com/AllaAisling) | 1 | [Fragmented Identity Geometric Fine-Art Portrait](https://x.com/AllaAisling/status/2131499766001357233) |
 | `@binyuan_ai` | [https://x.com/binyuan_ai](https://x.com/binyuan_ai) | 1 | [Floating Cream Tulle & Wine Silk Couture Gown](https://x.com/binyuan_ai/status/2131180999526740161) |
 | `@bri_guy_ai` | [https://x.com/bri_guy_ai](https://x.com/bri_guy_ai) | 1 | [Ceremonial Gold Mask & Feathered Headdress](https://x.com/bri_guy_ai/status/2131045260348293492) |
@@ -29,8 +30,8 @@ Total curated cases: **38** · Unique creators: **25**
 | `@NEXUS_TO_NOVA` | [https://x.com/NEXUS_TO_NOVA](https://x.com/NEXUS_TO_NOVA) | 1 | [Semantic Triangulation Outer-System Ice Giant](https://x.com/NEXUS_TO_NOVA/status/2131029386128228520) |
 | `@Nishit_alt` | [https://x.com/Nishit_alt](https://x.com/Nishit_alt) | 1 | [Macro Golden Sunlight Freckles Portrait](https://x.com/Nishit_alt/status/2131107092476162224) |
 | `@old_pgmrs_will` | [https://x.com/old_pgmrs_will](https://x.com/old_pgmrs_will) | 1 | [Golden Hour Japanese Anime School Staircase](https://x.com/old_pgmrs_will/status/2131032909679304998) |
+| `@Ror_Fly` | [https://x.com/Ror_Fly](https://x.com/Ror_Fly) | 1 | [Mecha-Orchid Biomechanics × 1980s Retro Tech Poster](https://x.com/Ror_Fly/status/2132510900917530955) |
 | `@themacrosift` | [https://x.com/themacrosift](https://x.com/themacrosift) | 1 | [Monochrome Sculpted Silver Hair Studio Portrait](https://x.com/themacrosift/status/2130750260935012587) |
-| `@tisch_eins` | [https://x.com/tisch_eins](https://x.com/tisch_eins) | 1 | [Travelling Trunk Gothic Seaside Hotel Cutaway](https://x.com/tisch_eins/status/2131645245448237065) |
 | `@umesh_ai` | [https://x.com/umesh_ai](https://x.com/umesh_ai) | 1 | [Phoenix Rising Black-on-White Typographic Poster](https://x.com/umesh_ai/status/2130874051778502736) |
 | `@youseememiami` | [https://x.com/youseememiami](https://x.com/youseememiami) | 1 | [Office Break Room "World's Best Reaper" Photo](https://x.com/youseememiami/status/2131376583998927210) |
 

@@ -6,19 +6,19 @@ X topluluğundan seçilmiş **Midjourney v9** istemleri, gerçek önizleme görs
 
 **[Midjourney v9 Modelini Nereo'da Çevrimiçi Dene →](https://www.nereo.io/tr/midjourney-v9?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)** · [Nereo Yapay Zeka Görsel Alanını Aç](https://www.nereo.io/tr/text-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)
 
-**7** kategoride **38** seçkin örnek · Güncelleme: **2026-12-12** · Lisans: **CC BY 4.0**
+**7** kategoride **45** seçkin örnek · Güncelleme: **2026-12-15** · Lisans: **CC BY 4.0**
 
 ## İçindekiler
 
 - [Hızlı Başlangıç](#hızlı-başlangıç)
 - [Seçkin İstem Galerisi](#seçkin-i̇stem-galerisi)
   - [Portre ve Editoryal (6)](#portre-ve-editoryal-6)
-  - [Ticari Fotoğrafçılık (4)](#ticari-fotoğrafçılık-4)
-  - [Sinematik ve Bilim Kurgu (7)](#sinematik-ve-bilim-kurgu-7)
+  - [Ticari Fotoğrafçılık (5)](#ticari-fotoğrafçılık-5)
+  - [Sinematik ve Bilim Kurgu (10)](#sinematik-ve-bilim-kurgu-10)
   - [Poster ve Tipografi (5)](#poster-ve-tipografi-5)
-  - [Karakter ve Konsept Tasarımı (5)](#karakter-ve-konsept-tasarımı-5)
+  - [Karakter ve Konsept Tasarımı (6)](#karakter-ve-konsept-tasarımı-6)
   - [Mimari ve İç Mekan (5)](#mimari-ve-i̇ç-mekan-5)
-  - [Stilize İllüstrasyon (6)](#stilize-i̇llüstrasyon-6)
+  - [Stilize İllüstrasyon (8)](#stilize-i̇llüstrasyon-8)
 - [Katkıda Bulunma](#katkıda-bulunma)
 - [Kaynaklar ve Atıf](#kaynaklar-ve-atıf)
 - [Lisans](#lisans)
@@ -27,7 +27,7 @@ X topluluğundan seçilmiş **Midjourney v9** istemleri, gerçek önizleme görs
 
 1. **[Nereo Midjourney v9 sayfasını](https://www.nereo.io/tr/midjourney-v9?utm_source=github&utm_medium=quickstart&utm_campaign=oss_midjourney_v9)** açın (yerel kurulum gerektirmez).
 2. Aşağıdaki herhangi bir istemi kopyalayın ve `{{BRAND_NAME}}` gibi yer tutucuları kendi konunuzla değiştirin.
-3. Saniyeler içinde görsel üretin, [Görselden Görsele](https://www.nereo.io/tr/image-to-image?utm_source=github&utm_medium=quickstart&utm_campaign=oss_midjourney_v9) ile geliştirin veya tüm [Nereo Modellerini](https://www.nereo.io/tr/ai-models?utm_source=github&utm_medium=quickstart&utm_campaign=oss_midjourney_v9) keşfedin.
+3. Saniyeler içinde görsel üretin, [Metinden Görsele](https://www.nereo.io/tr/text-to-image?utm_source=github&utm_medium=quickstart&utm_campaign=oss_midjourney_v9) ile devam edin veya tüm [Nereo Modellerini](https://www.nereo.io/tr/ai-models?utm_source=github&utm_medium=quickstart&utm_campaign=oss_midjourney_v9) keşfedin.
 
 ## Seçkin İstem Galerisi
 
@@ -112,7 +112,7 @@ A striking woman with flowing copper-red hair and warm hazel eyes smiling confid
 - **Orijinal Yazar:** [@JasonHeatony7](https://x.com/JasonHeatony7/status/2131293934580113666) · Beğeni: 16 · Görüntülenme: 360
 - **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=004-snowy-pine-forest-red-fox-editorial)**
 
-### Ticari Fotoğrafçılık (4)
+### Ticari Fotoğrafçılık (5)
 
 #### 1. Glitchcore Parçalanmış Piksel Portresi (--thinking)
 
@@ -166,7 +166,21 @@ Ethereal concept art, a floor-length gown floating unsupported in a shaft of col
 - **Orijinal Yazar:** [@binyuan_ai](https://x.com/binyuan_ai/status/2131180999526740161) · Beğeni: 0 · Görüntülenme: 42
 - **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=005-floating-couture-tulle-gown)**
 
-### Sinematik ve Bilim Kurgu (7)
+#### 5. Spor Giyim × Edo Dönemi Ukiyo-e Editoryal Kampanyası
+
+![Spor Giyim × Edo Dönemi Ukiyo-e Editoryal Kampanyası](assets/cases/043-sportswear-ukiyo-e-editorial-campaign.webp)
+
+**İstem (Prompt):**
+
+```text
+{{SUBJECT}} wearing {{OUTFIT}} featuring {{UKIYO_E_DESIGN}}, {{POSE_AND_FRAMING}}, at {{LOCATION}}. Photorealistic sportswear editorial, Edo-period ukiyo-e art direction, bold ink contours, flat woodblock colors, black, ivory and vermilion palette, soft overcast daylight, subtle 35mm grain --ar 4:5 --v 9
+```
+
+- **Yer Tutucular:** `{{SUBJECT}}`, `{{OUTFIT}}`, `{{UKIYO_E_DESIGN}}`, `{{POSE_AND_FRAMING}}`, `{{LOCATION}}`
+- **Orijinal Yazar:** [@MayorKingAI](https://x.com/MayorKingAI/status/2131746367852712434) · Beğeni: 91 · Görüntülenme: 3,265
+- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=043-sportswear-ukiyo-e-editorial-campaign)**
+
+### Sinematik ve Bilim Kurgu (10)
 
 #### 1. 1950'ler Super Panavision 70 Renkli Sinema Karesi
 
@@ -260,6 +274,48 @@ a black hole reflected within a Fractal Infinity Mirror, creating endlessly repe
 - **Orijinal Yazar:** [@mberndtgen](https://x.com/mberndtgen/status/2131388288355152115) · Beğeni: 7 · Görüntülenme: 85
 - **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=038-fractal-infinity-mirror-black-hole)**
 
+#### 8. 1965 Retrofütürizm × Wes Anderson Simetrik Film Karesi
+
+![1965 Retrofütürizm × Wes Anderson Simetrik Film Karesi](assets/cases/039-wes-anderson-1965-retrofuturism-still.webp)
+
+**İstem (Prompt):**
+
+```text
+{{SUBJECT_AND_ACTION}} in {{SETTING}}, photorealistic Wes Anderson film still, 1965 retrofuturism, symmetrical framing, practical sets, soft cinematic light, 35mm film grain --ar 4:5 --raw --v 9
+```
+
+- **Yer Tutucular:** `{{SUBJECT_AND_ACTION}}`, `{{SETTING}}`
+- **Orijinal Yazar:** [@MayorKingAI](https://x.com/MayorKingAI/status/2132080535690518608) · Beğeni: 329 · Görüntülenme: 11,409
+- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=039-wes-anderson-1965-retrofuturism-still)**
+
+#### 9. Alp Casusluk Gerilim Film Karesi (--thinking + HEX Renk Paleti)
+
+![Alp Casusluk Gerilim Film Karesi (--thinking + HEX Renk Paleti)](assets/cases/042-alpine-espionage-thriller-thinking.webp)
+
+**İstem (Prompt):**
+
+```text
+film still. Alpine espionage thriller. {{SUBJECT}}, believable physical details, natural composition, realistic skin and material textures, authentic environmental imperfections, ultra realistic photographic detail. Color palette: #394B43, #787D76, #B5A58D, #202623, #D9DFD8. Restrained medium-high contrast, deep forest-green shadows, muted mineral-gray midtones, warm weathered-taupe accents, soft glacial-white highlights, naturally diffused daylight, delicate optical halation around bright light sources, subtle organic 35mm film grain, authentic anamorphic lens character, realistic optical depth of field, gentle highlight roll-off, sophisticated cinematic film grading --thinking --v 9
+```
+
+- **Yer Tutucular:** `{{SUBJECT}}`
+- **Orijinal Yazar:** [@92digitalartArt](https://x.com/92digitalartArt/status/2132425708269879515) · Beğeni: 117 · Görüntülenme: 4,317
+- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=042-alpine-espionage-thriller-thinking)**
+
+#### 10. 1980'ler Endüstriyel Komplo Gerilimi Analog 35mm Film Karesi
+
+![1980'ler Endüstriyel Komplo Gerilimi Analog 35mm Film Karesi](assets/cases/044-1980s-industrial-conspiracy-film-still.webp)
+
+**İstem (Prompt):**
+
+```text
+film still. 1980s industrial conspiracy thriller. {{SUBJECT}}, believable physical details, natural human expressions, realistic skin and material textures, authentic environmental imperfections, ultra realistic photographic detail. Color palette: #382B29, #A65D32, #6C747A, #D2A778, #171B20. Strong cinematic contrast, dense charcoal-black shadows, muted steel-gray midtones, rich burnt-copper accents, restrained amber highlights, motivated tungsten lighting mixed with cold industrial fluorescent light, delicate optical halation, organic Kodak 35mm film grain, authentic vintage spherical cinema lens character, natural optical depth of field, soft highlight roll-off, sophisticated analog cinematic film grading --raw --v 9
+```
+
+- **Yer Tutucular:** `{{SUBJECT}}`
+- **Orijinal Yazar:** [@92digitalartArt](https://x.com/92digitalartArt/status/2132514487726961067) · Beğeni: 40 · Görüntülenme: 1,317
+- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=044-1980s-industrial-conspiracy-film-still)**
+
 ### Poster ve Tipografi (5)
 
 #### 1. Astrofizik Kara Delik İllüstrasyonlu Araştırma Defteri
@@ -327,7 +383,7 @@ HD photo, fluorescent-lit office break room, Death taking a coffee break while r
 - **Orijinal Yazar:** [@youseememiami](https://x.com/youseememiami/status/2131376583998927210) · Beğeni: 7 · Görüntülenme: 584
 - **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=017-worlds-best-reaper-office-mug)**
 
-### Karakter ve Konsept Tasarımı (5)
+### Karakter ve Konsept Tasarımı (6)
 
 #### 1. Tam Boy Konsept Tasarım: Uzaylı Savaş Mareşali
 
@@ -394,6 +450,19 @@ detailed illustration, fine lines and crosshatching, bizarre sci-fi rugged exopl
 
 - **Orijinal Yazar:** [@canyonmoongal](https://x.com/canyonmoongal/status/2130807803644379478) · Beğeni: 11 · Görüntülenme: 252
 - **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=022-exoplanet-crosshatch-explorer)**
+
+#### 6. Meka-Orkide Biyomekanik × 1980'ler Retro CRT Dikey Afiş
+
+![Meka-Orkide Biyomekanik × 1980'ler Retro CRT Dikey Afiş](assets/cases/040-mecha-orchid-1980s-macintosh-retro.webp)
+
+**İstem (Prompt):**
+
+```text
+dynamic cropped vertical framing, long distance macro telephoto mecha-orchid humanoid creature capture, walking, large vintage 1980s "Macintosh" Apple branding with vivid chromatic adoration, faded vintage full color spectral line apple logo in the corner, mid wind-blow, layered depth composition, high iso speedvision, robot orchid in sharp focus soft falloff, tilted framing, minimalist desert environment with soft palette, wired mechanics, organic-mechanics, minimal Faded CRT graphics overlayed on image, C++ code elements faded like ghosts over the image, cool hues visible grain --chaos 20 --ar 1:3 --exp 20 --profile ujlvnie 4lj6eu6::5.7 zfja8g1 qpfs1tj lncun5f bpxtxbm zmuvoru 2yzo15z y28y65c bqcb6sg hagvtt1 l5ey3j5 td617em --stylize 90 --hd --v 9
+```
+
+- **Orijinal Yazar:** [@Ror_Fly](https://x.com/Ror_Fly/status/2132510900917530955) · Beğeni: 309 · Görüntülenme: 8,511
+- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=040-mecha-orchid-1980s-macintosh-retro)**
 
 ### Mimari ve İç Mekan (5)
 
@@ -462,7 +531,7 @@ An open petrol-blue travelling trunk containing a complete gothic seaside hotel,
 - **Orijinal Yazar:** [@tisch_eins](https://x.com/tisch_eins/status/2131645245448237065) · Beğeni: 6 · Görüntülenme: 195
 - **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=026-travelling-trunk-gothic-hotel-cutaway)**
 
-### Stilize İllüstrasyon (6)
+### Stilize İllüstrasyon (8)
 
 #### 1. Geniş Fırça Darbeli Akışkan Soyut Suluboya
 
@@ -543,6 +612,33 @@ Japanese anime style, Medium shot, School building staircase landing after schoo
 
 - **Orijinal Yazar:** [@old_pgmrs_will](https://x.com/old_pgmrs_will/status/2131032909679304998) · Beğeni: 8 · Görüntülenme: 755
 - **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=033-sunlit-anime-school-staircase)**
+
+#### 7. Sakin Mürekkep: Minimalist Siyah Mürekkep Çizgi İllüstrasyon
+
+![Sakin Mürekkep: Minimalist Siyah Mürekkep Çizgi İllüstrasyon](assets/cases/041-quiet-ink-minimalist-line-drawing.webp)
+
+**İstem (Prompt):**
+
+```text
+Minimalist black ink line drawing of a {{SUBJECT}} {{SIMPLE_ACTION}}, wearing {{CLOTHING_ACCESSORIES}}, rendered with clean expressive brushstrokes and varied line thickness, relaxed natural posture, simplified facial features, selective solid black areas, minimal surrounding objects suggesting the activity, elegant hand-drawn character illustration, generous negative space, no shading, monochrome black ink on an off-white background --v 9
+```
+
+- **Yer Tutucular:** `{{SUBJECT}}`, `{{SIMPLE_ACTION}}`, `{{CLOTHING_ACCESSORIES}}`
+- **Orijinal Yazar:** [@azed_ai](https://x.com/azed_ai/status/2132068045132849368) · Beğeni: 253 · Görüntülenme: 9,690
+- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=041-quiet-ink-minimalist-line-drawing)**
+
+#### 8. 1980'ler Macera Çizgi Film Seli: Liman Vinci Gün Doğumu Kurtarması
+
+![1980'ler Macera Çizgi Film Seli: Liman Vinci Gün Doğumu Kurtarması](assets/cases/045-1980s-cartoon-cel-harbor-crane-rescue.webp)
+
+**İstem (Prompt):**
+
+```text
+Inez, a 38-year-old harbor crane operator with a dark side braid, a saffron sleeveless work vest over a navy ribbed shirt and silver ear cuffs, in a bottle-green tidal harbor where the rising sun is a solid orange disc caught in the rigging, wide view from the far quay, Inez tiny at the crane cab window, the orange disc tilted and snagged in the triangular rigging above dark teal water, original 1980s adventure cartoon cel, warm hand-inked contours, deep teal background gouache, hard orange highlights, mechanical silhouettes and flat two-tone shadows, single complete illustration, no lettering, no logos, no watermark --v 9 --ar 4:5
+```
+
+- **Orijinal Yazar:** [@tisch_eins](https://x.com/tisch_eins/status/2132370025294000473) · Beğeni: 23 · Görüntülenme: 728
+- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=045-1980s-cartoon-cel-harbor-crane-rescue)**
 
 ## Katkıda Bulunma
 

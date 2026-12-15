@@ -6,19 +6,19 @@ X コミュニティで話題の **Midjourney v9** プロンプトをプレビ�
 
 **[Nereo で Midjourney v9 をオンライン体験 →](https://www.nereo.io/ja/midjourney-v9?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)** · [Nereo AI 画像生成ワークスペースを開く](https://www.nereo.io/ja/text-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)
 
-**38** 件の厳選事例 · **7** カテゴリ · 更新日：**2026-12-12** · ライセンス：**CC BY 4.0**
+**45** 件の厳選事例 · **7** カテゴリ · 更新日：**2026-12-15** · ライセンス：**CC BY 4.0**
 
 ## 目次
 
 - [クイックスタート](#クイックスタート)
 - [プロンプト実例一覧](#プロンプト実例一覧)
   - [ポートレート・エディトリアル (6)](#ポートレートエディトリアル-6)
-  - [コマーシャル写真 (4)](#コマーシャル写真-4)
-  - [シネマティック・SF (7)](#シネマティックsf-7)
+  - [コマーシャル写真 (5)](#コマーシャル写真-5)
+  - [シネマティック・SF (10)](#シネマティックsf-10)
   - [ポスター・タイポグラフィ (5)](#ポスタータイポグラフィ-5)
-  - [キャラクター・コンセプトデザイン (5)](#キャラクターコンセプトデザイン-5)
+  - [キャラクター・コンセプトデザイン (6)](#キャラクターコンセプトデザイン-6)
   - [建築・インテリア空間 (5)](#建築インテリア空間-5)
-  - [スタイライズドイラスト (6)](#スタイライズドイラスト-6)
+  - [スタイライズドイラスト (8)](#スタイライズドイラスト-8)
 - [コントリビューション](#コントリビューション)
 - [クレジット・帰属表記](#クレジット帰属表記)
 - [ライセンス](#ライセンス)
@@ -27,7 +27,7 @@ X コミュニティで話題の **Midjourney v9** プロンプトをプレビ�
 
 1. **[Nereo の Midjourney v9 ページ](https://www.nereo.io/ja/midjourney-v9?utm_source=github&utm_medium=quickstart&utm_campaign=oss_midjourney_v9)** を開きます（ローカル環境構築は不要）。
 2. 下のプロンプトをコピーし、`{{BRAND_NAME}}` などのプレースホルダーを自分のテーマに置き換えます。
-3. 数秒で画像を生成し、[画像から画像への編集](https://www.nereo.io/ja/image-to-image?utm_source=github&utm_medium=quickstart&utm_campaign=oss_midjourney_v9) や他の [Nereo AI モデル](https://www.nereo.io/ja/ai-models?utm_source=github&utm_medium=quickstart&utm_campaign=oss_midjourney_v9) でも展開できます。
+3. 数秒で画像を生成し、[テキストから画像生成](https://www.nereo.io/ja/text-to-image?utm_source=github&utm_medium=quickstart&utm_campaign=oss_midjourney_v9) や他の [Nereo AI モデル](https://www.nereo.io/ja/ai-models?utm_source=github&utm_medium=quickstart&utm_campaign=oss_midjourney_v9) でも展開できます。
 
 ## プロンプト実例一覧
 
@@ -112,7 +112,7 @@ A striking woman with flowing copper-red hair and warm hazel eyes smiling confid
 - **原作者:** [@JasonHeatony7](https://x.com/JasonHeatony7/status/2131293934580113666) · いいね：16 · 閲覧数：360
 - **[このプロンプトを Nereo で試す →](https://www.nereo.io/ja/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=004-snowy-pine-forest-red-fox-editorial)**
 
-### コマーシャル写真 (4)
+### コマーシャル写真 (5)
 
 #### 1. グリッチコア・ピクセル崩壊ポートレート（--thinking）
 
@@ -166,7 +166,21 @@ Ethereal concept art, a floor-length gown floating unsupported in a shaft of col
 - **原作者:** [@binyuan_ai](https://x.com/binyuan_ai/status/2131180999526740161) · いいね：0 · 閲覧数：42
 - **[このプロンプトを Nereo で試す →](https://www.nereo.io/ja/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=005-floating-couture-tulle-gown)**
 
-### シネマティック・SF (7)
+#### 5. スポーツウェア × 江戸浮世絵木版画エディトリアルキャンペーン
+
+![スポーツウェア × 江戸浮世絵木版画エディトリアルキャンペーン](assets/cases/043-sportswear-ukiyo-e-editorial-campaign.webp)
+
+**プロンプト:**
+
+```text
+{{SUBJECT}} wearing {{OUTFIT}} featuring {{UKIYO_E_DESIGN}}, {{POSE_AND_FRAMING}}, at {{LOCATION}}. Photorealistic sportswear editorial, Edo-period ukiyo-e art direction, bold ink contours, flat woodblock colors, black, ivory and vermilion palette, soft overcast daylight, subtle 35mm grain --ar 4:5 --v 9
+```
+
+- **プレースホルダー:** `{{SUBJECT}}`, `{{OUTFIT}}`, `{{UKIYO_E_DESIGN}}`, `{{POSE_AND_FRAMING}}`, `{{LOCATION}}`
+- **原作者:** [@MayorKingAI](https://x.com/MayorKingAI/status/2131746367852712434) · いいね：91 · 閲覧数：3,265
+- **[このプロンプトを Nereo で試す →](https://www.nereo.io/ja/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=043-sportswear-ukiyo-e-editorial-campaign)**
+
+### シネマティック・SF (10)
 
 #### 1. 1950年代 Super Panavision 70 カラー映画スチル
 
@@ -260,6 +274,48 @@ a black hole reflected within a Fractal Infinity Mirror, creating endlessly repe
 - **原作者:** [@mberndtgen](https://x.com/mberndtgen/status/2131388288355152115) · いいね：7 · 閲覧数：85
 - **[このプロンプトを Nereo で試す →](https://www.nereo.io/ja/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=038-fractal-infinity-mirror-black-hole)**
 
+#### 8. 1965年レトロフューチャー × ウェス・アンダーソン風映画スチル
+
+![1965年レトロフューチャー × ウェス・アンダーソン風映画スチル](assets/cases/039-wes-anderson-1965-retrofuturism-still.webp)
+
+**プロンプト:**
+
+```text
+{{SUBJECT_AND_ACTION}} in {{SETTING}}, photorealistic Wes Anderson film still, 1965 retrofuturism, symmetrical framing, practical sets, soft cinematic light, 35mm film grain --ar 4:5 --raw --v 9
+```
+
+- **プレースホルダー:** `{{SUBJECT_AND_ACTION}}`, `{{SETTING}}`
+- **原作者:** [@MayorKingAI](https://x.com/MayorKingAI/status/2132080535690518608) · いいね：329 · 閲覧数：11,409
+- **[このプロンプトを Nereo で試す →](https://www.nereo.io/ja/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=039-wes-anderson-1965-retrofuturism-still)**
+
+#### 9. アルプス諜報スリラー35mm映画スチル（--thinking＋HEX配色）
+
+![アルプス諜報スリラー35mm映画スチル（--thinking＋HEX配色）](assets/cases/042-alpine-espionage-thriller-thinking.webp)
+
+**プロンプト:**
+
+```text
+film still. Alpine espionage thriller. {{SUBJECT}}, believable physical details, natural composition, realistic skin and material textures, authentic environmental imperfections, ultra realistic photographic detail. Color palette: #394B43, #787D76, #B5A58D, #202623, #D9DFD8. Restrained medium-high contrast, deep forest-green shadows, muted mineral-gray midtones, warm weathered-taupe accents, soft glacial-white highlights, naturally diffused daylight, delicate optical halation around bright light sources, subtle organic 35mm film grain, authentic anamorphic lens character, realistic optical depth of field, gentle highlight roll-off, sophisticated cinematic film grading --thinking --v 9
+```
+
+- **プレースホルダー:** `{{SUBJECT}}`
+- **原作者:** [@92digitalartArt](https://x.com/92digitalartArt/status/2132425708269879515) · いいね：117 · 閲覧数：4,317
+- **[このプロンプトを Nereo で試す →](https://www.nereo.io/ja/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=042-alpine-espionage-thriller-thinking)**
+
+#### 10. 1980年代インダストリアル陰謀スリラー Kodak 35mm 映画スチル
+
+![1980年代インダストリアル陰謀スリラー Kodak 35mm 映画スチル](assets/cases/044-1980s-industrial-conspiracy-film-still.webp)
+
+**プロンプト:**
+
+```text
+film still. 1980s industrial conspiracy thriller. {{SUBJECT}}, believable physical details, natural human expressions, realistic skin and material textures, authentic environmental imperfections, ultra realistic photographic detail. Color palette: #382B29, #A65D32, #6C747A, #D2A778, #171B20. Strong cinematic contrast, dense charcoal-black shadows, muted steel-gray midtones, rich burnt-copper accents, restrained amber highlights, motivated tungsten lighting mixed with cold industrial fluorescent light, delicate optical halation, organic Kodak 35mm film grain, authentic vintage spherical cinema lens character, natural optical depth of field, soft highlight roll-off, sophisticated analog cinematic film grading --raw --v 9
+```
+
+- **プレースホルダー:** `{{SUBJECT}}`
+- **原作者:** [@92digitalartArt](https://x.com/92digitalartArt/status/2132514487726961067) · いいね：40 · 閲覧数：1,317
+- **[このプロンプトを Nereo で試す →](https://www.nereo.io/ja/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=044-1980s-industrial-conspiracy-film-still)**
+
 ### ポスター・タイポグラフィ (5)
 
 #### 1. 理論物理学者のブラックホール研究ノートイラスト
@@ -327,7 +383,7 @@ HD photo, fluorescent-lit office break room, Death taking a coffee break while r
 - **原作者:** [@youseememiami](https://x.com/youseememiami/status/2131376583998927210) · いいね：7 · 閲覧数：584
 - **[このプロンプトを Nereo で試す →](https://www.nereo.io/ja/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=017-worlds-best-reaper-office-mug)**
 
-### キャラクター・コンセプトデザイン (5)
+### キャラクター・コンセプトデザイン (6)
 
 #### 1. 異星戦場元帥の全身コンセプトキャラクターデザイン
 
@@ -394,6 +450,19 @@ detailed illustration, fine lines and crosshatching, bizarre sci-fi rugged exopl
 
 - **原作者:** [@canyonmoongal](https://x.com/canyonmoongal/status/2130807803644379478) · いいね：11 · 閲覧数：252
 - **[このプロンプトを Nereo で試す →](https://www.nereo.io/ja/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=022-exoplanet-crosshatch-explorer)**
+
+#### 6. メカ蘭バイオメカニクス × 1980年代レトロCRT縦長ビジュアル
+
+![メカ蘭バイオメカニクス × 1980年代レトロCRT縦長ビジュアル](assets/cases/040-mecha-orchid-1980s-macintosh-retro.webp)
+
+**プロンプト:**
+
+```text
+dynamic cropped vertical framing, long distance macro telephoto mecha-orchid humanoid creature capture, walking, large vintage 1980s "Macintosh" Apple branding with vivid chromatic adoration, faded vintage full color spectral line apple logo in the corner, mid wind-blow, layered depth composition, high iso speedvision, robot orchid in sharp focus soft falloff, tilted framing, minimalist desert environment with soft palette, wired mechanics, organic-mechanics, minimal Faded CRT graphics overlayed on image, C++ code elements faded like ghosts over the image, cool hues visible grain --chaos 20 --ar 1:3 --exp 20 --profile ujlvnie 4lj6eu6::5.7 zfja8g1 qpfs1tj lncun5f bpxtxbm zmuvoru 2yzo15z y28y65c bqcb6sg hagvtt1 l5ey3j5 td617em --stylize 90 --hd --v 9
+```
+
+- **原作者:** [@Ror_Fly](https://x.com/Ror_Fly/status/2132510900917530955) · いいね：309 · 閲覧数：8,511
+- **[このプロンプトを Nereo で試す →](https://www.nereo.io/ja/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=040-mecha-orchid-1980s-macintosh-retro)**
 
 ### 建築・インテリア空間 (5)
 
@@ -462,7 +531,7 @@ An open petrol-blue travelling trunk containing a complete gothic seaside hotel,
 - **原作者:** [@tisch_eins](https://x.com/tisch_eins/status/2131645245448237065) · いいね：6 · 閲覧数：195
 - **[このプロンプトを Nereo で試す →](https://www.nereo.io/ja/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=026-travelling-trunk-gothic-hotel-cutaway)**
 
-### スタイライズドイラスト (6)
+### スタイライズドイラスト (8)
 
 #### 1. 大胆な筆致の滲み水彩ウォッシュイラスト
 
@@ -543,6 +612,33 @@ Japanese anime style, Medium shot, School building staircase landing after schoo
 
 - **原作者:** [@old_pgmrs_will](https://x.com/old_pgmrs_will/status/2131032909679304998) · いいね：8 · 閲覧数：755
 - **[このプロンプトを Nereo で試す →](https://www.nereo.io/ja/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=033-sunlit-anime-school-staircase)**
+
+#### 7. 静かな墨線：余白を活かしたミニマル黒インク線画テンプレート
+
+![静かな墨線：余白を活かしたミニマル黒インク線画テンプレート](assets/cases/041-quiet-ink-minimalist-line-drawing.webp)
+
+**プロンプト:**
+
+```text
+Minimalist black ink line drawing of a {{SUBJECT}} {{SIMPLE_ACTION}}, wearing {{CLOTHING_ACCESSORIES}}, rendered with clean expressive brushstrokes and varied line thickness, relaxed natural posture, simplified facial features, selective solid black areas, minimal surrounding objects suggesting the activity, elegant hand-drawn character illustration, generous negative space, no shading, monochrome black ink on an off-white background --v 9
+```
+
+- **プレースホルダー:** `{{SUBJECT}}`, `{{SIMPLE_ACTION}}`, `{{CLOTHING_ACCESSORIES}}`
+- **原作者:** [@azed_ai](https://x.com/azed_ai/status/2132068045132849368) · いいね：253 · 閲覧数：9,690
+- **[このプロンプトを Nereo で試す →](https://www.nereo.io/ja/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=041-quiet-ink-minimalist-line-drawing)**
+
+#### 8. 1980年代冒険アニメセル画風：港湾クレーンと朝日の救出劇
+
+![1980年代冒険アニメセル画風：港湾クレーンと朝日の救出劇](assets/cases/045-1980s-cartoon-cel-harbor-crane-rescue.webp)
+
+**プロンプト:**
+
+```text
+Inez, a 38-year-old harbor crane operator with a dark side braid, a saffron sleeveless work vest over a navy ribbed shirt and silver ear cuffs, in a bottle-green tidal harbor where the rising sun is a solid orange disc caught in the rigging, wide view from the far quay, Inez tiny at the crane cab window, the orange disc tilted and snagged in the triangular rigging above dark teal water, original 1980s adventure cartoon cel, warm hand-inked contours, deep teal background gouache, hard orange highlights, mechanical silhouettes and flat two-tone shadows, single complete illustration, no lettering, no logos, no watermark --v 9 --ar 4:5
+```
+
+- **原作者:** [@tisch_eins](https://x.com/tisch_eins/status/2132370025294000473) · いいね：23 · 閲覧数：728
+- **[このプロンプトを Nereo で試す →](https://www.nereo.io/ja/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=045-1980s-cartoon-cel-harbor-crane-rescue)**
 
 ## コントリビューション
 
