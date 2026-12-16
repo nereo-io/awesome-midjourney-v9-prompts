@@ -3,7 +3,7 @@
   "model": "Midjourney V9",
   "repo_slug": "awesome-midjourney-v9-prompts",
   "updated_at": "2026-12-16",
-  "count": 61,
+  "count": 62,
   "cases": [
     {
       "id": "001-90s-tennis-club-editorial",
@@ -2988,6 +2988,58 @@
         },
         "tr": {
           "title": "Çağdaş Cyberpunk Dedektif Film Karesi: HEX Paleti ve Sony VENICE 2"
+        }
+      }
+    },
+    {
+      "id": "062-1980s-adventure-epic-panavision-still",
+      "title": "1980s Archaeological Adventure Epic Film Still (Kodak 5247 & Panavision C-Series)",
+      "category": "Cinematic & Sci-Fi",
+      "prompt": "film still. 1980s archaeological adventure epic. {{YOUR_SUBJECT}}, authentic physical proportions, realistic skin and material textures, historically believable practical production design, natural environmental imperfections, authentic live-action cinematography, ultra realistic photographic detail. Color palette: #263D29, #687A43, #B68A51, #864D38, #E9D7AC. Rich photochemical contrast, deep jungle-green shadows, muted fern-green midtones, warm antique-gold and burnt-sienna accents, creamy ivory highlights, motivated tropical sunlight and warm practical illumination, subtle amber optical bloom, authentic photochemical halation, organic Kodak 5247 35mm film grain, authentic 1980s Panavision C-Series anamorphic lens character, gentle optical edge softness, natural depth of field, realistic atmospheric separation, smooth highlight roll-off, authentic vintage adventure cinema grading --ar 16:9 --v 9",
+      "placeholders": [
+        "YOUR_SUBJECT"
+      ],
+      "author_handle": "@92digitalartArt",
+      "tweet_url": "https://x.com/92digitalartArt/status/2133207319458533459",
+      "media_local": "assets/cases/062-1980s-adventure-epic-panavision-still.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-midjourney-v9-prompts/cases/062-1980s-adventure-epic-panavision-still.webp",
+      "likes": 25,
+      "views": 748,
+      "added_at": "2026-12-17",
+      "model": "Midjourney V9",
+      "source_media_url": "https://pbs.twimg.com/media/HZqscg9XgAAduUz.jpg",
+      "aspect_ratio": "16:9",
+      "notes": "1980s vintage adventure film still style prompt combining 5-hex jungle/gold color grading with Kodak 5247 35mm grain and Panavision C-Series anamorphic optics.",
+      "i18n": {
+        "zh-CN": {
+          "title": "80 年代考古探险大片剧照：Kodak 5247 胶片与 Panavision 变形镜头"
+        },
+        "zh-TW": {
+          "title": "80 年代考古探險大片劇照：Kodak 5247 底片與 Panavision 變形鏡頭"
+        },
+        "ja": {
+          "title": "80年代冒険映画スチール：Kodak 5247 35mm＆Panavisionアナモルフィック"
+        },
+        "ko": {
+          "title": "1980년대 고고학 어드벤처 영화 스틸: Kodak 5247 & Panavision 아나모픽"
+        },
+        "es": {
+          "title": "Fotograma de aventura arqueológica de los 80: Kodak 5247 y Panavision"
+        },
+        "pt": {
+          "title": "Frame de aventura arqueológica dos anos 80: Kodak 5247 e Panavision"
+        },
+        "de": {
+          "title": "80er-Archäologie-Abenteuer-Filmstill: Kodak 5247 & Panavision Anamorphic"
+        },
+        "fr": {
+          "title": "Photogramme d'aventure archéologique années 80 : Kodak 5247 & Panavision"
+        },
+        "ru": {
+          "title": "Кадр приключенческого кино 80-х: плёнка Kodak 5247 и оптика Panavision"
+        },
+        "tr": {
+          "title": "1980'ler Arkeolojik Macera Film Karesi: Kodak 5247 ve Panavision Anamorfik"
         }
       }
     }

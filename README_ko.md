@@ -17,7 +17,7 @@ X 커뮤니티에서 검증된 **Midjourney v9** 고퀄리티 프롬프트와 �
 
 **[Nereo에서 Midjourney v9 온라인 체험하기 →](https://www.nereo.io/ko/midjourney-v9?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)** · [Nereo AI 이미지 워크스페이스 열기](https://www.nereo.io/ko/text-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)
 
-총 **61**개 엄선 사례 · **8**개 카테고리 · 업데이트: **2026-12-16** · 라이선스: **CC BY 4.0**
+총 **62**개 엄선 사례 · **8**개 카테고리 · 업데이트: **2026-12-16** · 라이선스: **CC BY 4.0**
 
 <p align="center">
   <a href="https://www.nereo.io/ko/midjourney-v9?utm_source=github&amp;utm_medium=readme_hero&amp;utm_campaign=oss_midjourney_v9"><img src="https://r2.nereo.io/oss/awesome-midjourney-v9-prompts/promo/showcase.gif" alt="Midjourney v9 curated showcase reel" width="760"></a>
@@ -50,7 +50,6 @@ codex plugin marketplace add nereo-io/marketplace --ref main && codex plugin add
 
 Full agent setup & programmatic JSON guide: [`llms-install.md`](llms-install.md) · [`nereo-io/marketplace`](https://github.com/nereo-io/marketplace)
 
-
 ## 목차
 
 - [🤖 Agent Skills](#agent-skills)
@@ -59,7 +58,7 @@ Full agent setup & programmatic JSON guide: [`llms-install.md`](llms-install.md)
   - [동적 모션 & 워크플로 데모 (GIF) (6)](#동적-모션-워크플로-데모-gif-6)
   - [인물 & 에디토리얼 (7)](#인물-에디토리얼-7)
   - [상업 사진 (5)](#상업-사진-5)
-  - [시네마틱 & SF (15)](#시네마틱-sf-15)
+  - [시네마틱 & SF (16)](#시네마틱-sf-16)
   - [포스터 & 타이포그래피 (5)](#포스터-타이포그래피-5)
   - [캐릭터 & 콘셉트 디자인 (6)](#캐릭터-콘셉트-디자인-6)
   - [건축 & 인테리어 (5)](#건축-인테리어-5)
@@ -392,7 +391,7 @@ Ethereal concept art, a floor-length gown floating unsupported in a shaft of col
 </tr>
 </table>
 
-### 시네마틱 & SF (15)
+### 시네마틱 & SF (16)
 
 <table>
 <tr>
@@ -623,7 +622,21 @@ film still. Contemporary cyberpunk detective thriller. {{YOUR_SUBJECT}}, believa
 
 </details>
 </td>
-<td width="50%" valign="top"></td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/ko/midjourney-v9?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_midjourney_v9&amp;utm_content=062-1980s-adventure-epic-panavision-still"><img src="assets/cases/062-1980s-adventure-epic-panavision-still.webp" alt="1980년대 고고학 어드벤처 영화 스틸: Kodak 5247 &amp; Panavision 아나모픽" width="100%"></a><br>
+<strong>16. 1980년대 고고학 어드벤처 영화 스틸: Kodak 5247 &amp; Panavision 아나모픽</strong><br>
+<sub><a href="https://x.com/92digitalartArt/status/2133207319458533459">@92digitalartArt</a> · 좋아요: 25 · 조회수: 748 · <a href="https://www.nereo.io/ko/midjourney-v9?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_midjourney_v9&amp;utm_content=062-1980s-adventure-epic-panavision-still"><strong>Nereo에서 이 프롬프트 실행 →</strong></a></sub>
+
+<details><summary>프롬프트</summary>
+
+**치환 변수:** `{{YOUR_SUBJECT}}`
+
+```text
+film still. 1980s archaeological adventure epic. {{YOUR_SUBJECT}}, authentic physical proportions, realistic skin and material textures, historically believable practical production design, natural environmental imperfections, authentic live-action cinematography, ultra realistic photographic detail. Color palette: #263D29, #687A43, #B68A51, #864D38, #E9D7AC. Rich photochemical contrast, deep jungle-green shadows, muted fern-green midtones, warm antique-gold and burnt-sienna accents, creamy ivory highlights, motivated tropical sunlight and warm practical illumination, subtle amber optical bloom, authentic photochemical halation, organic Kodak 5247 35mm film grain, authentic 1980s Panavision C-Series anamorphic lens character, gentle optical edge softness, natural depth of field, realistic atmospheric separation, smooth highlight roll-off, authentic vintage adventure cinema grading --ar 16:9 --v 9
+```
+
+</details>
+</td>
 </tr>
 </table>
 
@@ -1073,7 +1086,6 @@ AI 에이전트 및 MCP 연동 가이드는 [llms-install.md](llms-install.md)�
 | [`nereo-io/marketplace`](https://github.com/nereo-io/marketplace) | Official Nereo MCP & Codex plugin — generate images, videos, audio & compose on 0-credit Canvas |
 | [`nereo-io/seedance2-plugin`](https://github.com/nereo-io/seedance2-plugin) | Seedance 2.5 & 2.0 MCP server and plugin for Claude Code, Claude, ChatGPT, Codex & Cursor |
 | [Nereo Studio (`nereo.io`)](https://www.nereo.io/?utm_source=github&utm_medium=readme_footer&utm_campaign=oss_midjourney_v9) · [Nereo API (`api.nereo.io`)](https://api.nereo.io/?utm_source=github&utm_medium=readme_footer&utm_campaign=oss_midjourney_v9) | Run Nano Banana 3, Midjourney V9, Seedance 2.5, Kling & Veo 3.1 online or via pay-per-use API |
-
 
 ## 라이선스
 

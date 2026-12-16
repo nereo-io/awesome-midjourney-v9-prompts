@@ -17,7 +17,7 @@ Curated, high-engagement **Midjourney v9** prompts with real visual previews, re
 
 **[Try Midjourney v9 Online on Nereo →](https://www.nereo.io/midjourney-v9?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)** · [Open Nereo AI Image Workspace](https://www.nereo.io/text-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)
 
-**61** curated cases across **8** categories · Updated **2026-12-16** · License: **CC BY 4.0**
+**62** curated cases across **8** categories · Updated **2026-12-16** · License: **CC BY 4.0**
 
 <p align="center">
   <a href="https://www.nereo.io/midjourney-v9?utm_source=github&amp;utm_medium=readme_hero&amp;utm_campaign=oss_midjourney_v9"><img src="https://r2.nereo.io/oss/awesome-midjourney-v9-prompts/promo/showcase.gif" alt="Midjourney v9 curated showcase reel" width="760"></a>
@@ -50,7 +50,6 @@ codex plugin marketplace add nereo-io/marketplace --ref main && codex plugin add
 
 Full agent setup & programmatic JSON guide: [`llms-install.md`](llms-install.md) · [`nereo-io/marketplace`](https://github.com/nereo-io/marketplace)
 
-
 ## Table of Contents
 
 - [🤖 Agent Skills](#agent-skills)
@@ -59,7 +58,7 @@ Full agent setup & programmatic JSON guide: [`llms-install.md`](llms-install.md)
   - [Dynamic & Motion Showcases (6)](#dynamic-motion-showcases-6)
   - [Portrait & Editorial (7)](#portrait-editorial-7)
   - [Commercial Photography (5)](#commercial-photography-5)
-  - [Cinematic & Sci-Fi (15)](#cinematic-sci-fi-15)
+  - [Cinematic & Sci-Fi (16)](#cinematic-sci-fi-16)
   - [Poster & Typography (5)](#poster-typography-5)
   - [Character & Concept Design (6)](#character-concept-design-6)
   - [Architecture & Interior (5)](#architecture-interior-5)
@@ -392,7 +391,7 @@ Ethereal concept art, a floor-length gown floating unsupported in a shaft of col
 </tr>
 </table>
 
-### Cinematic & Sci-Fi (15)
+### Cinematic & Sci-Fi (16)
 
 <table>
 <tr>
@@ -623,7 +622,21 @@ film still. Contemporary cyberpunk detective thriller. {{YOUR_SUBJECT}}, believa
 
 </details>
 </td>
-<td width="50%" valign="top"></td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/midjourney-v9?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_midjourney_v9&amp;utm_content=062-1980s-adventure-epic-panavision-still"><img src="assets/cases/062-1980s-adventure-epic-panavision-still.webp" alt="1980s Archaeological Adventure Epic Film Still (Kodak 5247 &amp; Panavision C-Series)" width="100%"></a><br>
+<strong>16. 1980s Archaeological Adventure Epic Film Still (Kodak 5247 &amp; Panavision C-Series)</strong><br>
+<sub><a href="https://x.com/92digitalartArt/status/2133207319458533459">@92digitalartArt</a> · Likes: 25 · Views: 748 · <a href="https://www.nereo.io/midjourney-v9?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_midjourney_v9&amp;utm_content=062-1980s-adventure-epic-panavision-still"><strong>Try this prompt on Nereo →</strong></a></sub>
+
+<details><summary>Prompt</summary>
+
+**Placeholders:** `{{YOUR_SUBJECT}}`
+
+```text
+film still. 1980s archaeological adventure epic. {{YOUR_SUBJECT}}, authentic physical proportions, realistic skin and material textures, historically believable practical production design, natural environmental imperfections, authentic live-action cinematography, ultra realistic photographic detail. Color palette: #263D29, #687A43, #B68A51, #864D38, #E9D7AC. Rich photochemical contrast, deep jungle-green shadows, muted fern-green midtones, warm antique-gold and burnt-sienna accents, creamy ivory highlights, motivated tropical sunlight and warm practical illumination, subtle amber optical bloom, authentic photochemical halation, organic Kodak 5247 35mm film grain, authentic 1980s Panavision C-Series anamorphic lens character, gentle optical edge softness, natural depth of field, realistic atmospheric separation, smooth highlight roll-off, authentic vintage adventure cinema grading --ar 16:9 --v 9
+```
+
+</details>
+</td>
 </tr>
 </table>
 
@@ -1073,7 +1086,6 @@ Using an AI coding agent or MCP? Read [llms-install.md](llms-install.md) for age
 | [`nereo-io/marketplace`](https://github.com/nereo-io/marketplace) | Official Nereo MCP & Codex plugin — generate images, videos, audio & compose on 0-credit Canvas |
 | [`nereo-io/seedance2-plugin`](https://github.com/nereo-io/seedance2-plugin) | Seedance 2.5 & 2.0 MCP server and plugin for Claude Code, Claude, ChatGPT, Codex & Cursor |
 | [Nereo Studio (`nereo.io`)](https://www.nereo.io/?utm_source=github&utm_medium=readme_footer&utm_campaign=oss_midjourney_v9) · [Nereo API (`api.nereo.io`)](https://api.nereo.io/?utm_source=github&utm_medium=readme_footer&utm_campaign=oss_midjourney_v9) | Run Nano Banana 3, Midjourney V9, Seedance 2.5, Kling & Veo 3.1 online or via pay-per-use API |
-
 
 ## License
 
