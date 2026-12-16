@@ -6,7 +6,7 @@ Sélection de prompts **Midjourney v9** issus de la communauté X avec aperçus 
 
 **[Essayer Midjourney v9 en ligne sur Nereo →](https://www.nereo.io/fr/midjourney-v9?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)** · [Ouvrir l'espace image Nereo](https://www.nereo.io/fr/text-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)
 
-**53** cas sélectionnés dans **7** catégories · Mis à jour le **2026-12-16** · Licence : **CC BY 4.0**
+**54** cas sélectionnés dans **7** catégories · Mis à jour le **2026-12-16** · Licence : **CC BY 4.0**
 
 ## Table des matières
 
@@ -18,7 +18,7 @@ Sélection de prompts **Midjourney v9** issus de la communauté X avec aperçus 
   - [Affiches et Typographie (5)](#affiches-et-typographie-5)
   - [Design de Personnages et Concept Art (6)](#design-de-personnages-et-concept-art-6)
   - [Architecture et Intérieur (5)](#architecture-et-intérieur-5)
-  - [Illustration Stylisée (11)](#illustration-stylisée-11)
+  - [Illustration Stylisée (12)](#illustration-stylisée-12)
 - [Contribuer](#contribuer)
 - [Crédits et Attribution](#crédits-et-attribution)
 - [Licence](#licence)
@@ -601,7 +601,7 @@ An open petrol-blue travelling trunk containing a complete gothic seaside hotel,
 - **Créateur original:** [@tisch_eins](https://x.com/tisch_eins/status/2131645245448237065) · J'aime : 6 · Vues : 195
 - **[Tester ce prompt sur Nereo →](https://www.nereo.io/fr/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=026-travelling-trunk-gothic-hotel-cutaway)**
 
-### Illustration Stylisée (11)
+### Illustration Stylisée (12)
 
 #### 1. Lavis Aquarelle Abstrait aux Larges Coups de Pinceau
 
@@ -750,6 +750,19 @@ Bea, a 40-year-old tram commuter with a blunt dark bob, tortoiseshell glasses an
 
 - **Créateur original:** [@tisch_eins](https://x.com/tisch_eins/status/2132732424417050679) · J'aime : 20 · Vues : 615
 - **[Tester ce prompt sur Nereo →](https://www.nereo.io/fr/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=052-1990s-alt-cartoon-tram-pocket-tide)**
+
+#### 12. Image d'anime peint à la main : gare côtière enneigée et poissons de papier violets
+
+![Image d'anime peint à la main : gare côtière enneigée et poissons de papier violets](assets/cases/054-snowy-station-violet-paper-fish-anime.webp)
+
+**Prompt:**
+
+```text
+Mika, a 39-year-old railway porter with a short silver undercut, a long navy coat and a red wool scarf, carrying a scuffed ochre suitcase with a single violet seam, at a snowy coastal station before the last train, side profile between a post and the bench, Mika kneels and opens the violet seam, a school of tiny violet paper fish presses upward from the case, original hand-painted anime film frame, fine ink lines, restrained cel shadows, pale ink-blue snow, stained amber platform lighting and one violet accent, single complete illustration, no lettering, no logos, no watermark --v 9 --ar 4:5
+```
+
+- **Créateur original:** [@tisch_eins](https://x.com/tisch_eins/status/2132913601962783074) · J'aime : 20 · Vues : 637
+- **[Tester ce prompt sur Nereo →](https://www.nereo.io/fr/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=054-snowy-station-violet-paper-fish-anime)**
 
 ## Contribuer
 

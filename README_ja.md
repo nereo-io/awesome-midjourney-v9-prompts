@@ -6,7 +6,7 @@ X コミュニティで話題の **Midjourney v9** プロンプトをプレビ�
 
 **[Nereo で Midjourney v9 をオンライン体験 →](https://www.nereo.io/ja/midjourney-v9?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)** · [Nereo AI 画像生成ワークスペースを開く](https://www.nereo.io/ja/text-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)
 
-**53** 件の厳選事例 · **7** カテゴリ · 更新日：**2026-12-16** · ライセンス：**CC BY 4.0**
+**54** 件の厳選事例 · **7** カテゴリ · 更新日：**2026-12-16** · ライセンス：**CC BY 4.0**
 
 ## 目次
 
@@ -18,7 +18,7 @@ X コミュニティで話題の **Midjourney v9** プロンプトをプレビ�
   - [ポスター・タイポグラフィ (5)](#ポスタータイポグラフィ-5)
   - [キャラクター・コンセプトデザイン (6)](#キャラクターコンセプトデザイン-6)
   - [建築・インテリア空間 (5)](#建築インテリア空間-5)
-  - [スタイライズドイラスト (11)](#スタイライズドイラスト-11)
+  - [スタイライズドイラスト (12)](#スタイライズドイラスト-12)
 - [コントリビューション](#コントリビューション)
 - [クレジット・帰属表記](#クレジット帰属表記)
 - [ライセンス](#ライセンス)
@@ -601,7 +601,7 @@ An open petrol-blue travelling trunk containing a complete gothic seaside hotel,
 - **原作者:** [@tisch_eins](https://x.com/tisch_eins/status/2131645245448237065) · いいね：6 · 閲覧数：195
 - **[このプロンプトを Nereo で試す →](https://www.nereo.io/ja/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=026-travelling-trunk-gothic-hotel-cutaway)**
 
-### スタイライズドイラスト (11)
+### スタイライズドイラスト (12)
 
 #### 1. 大胆な筆致の滲み水彩ウォッシュイラスト
 
@@ -750,6 +750,19 @@ Bea, a 40-year-old tram commuter with a blunt dark bob, tortoiseshell glasses an
 
 - **原作者:** [@tisch_eins](https://x.com/tisch_eins/status/2132732424417050679) · いいね：20 · 閲覧数：615
 - **[このプロンプトを Nereo で試す →](https://www.nereo.io/ja/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=052-1990s-alt-cartoon-tram-pocket-tide)**
+
+#### 12. 手描きアニメ映画フレーム：雪の海辺駅と紫の紙魚が舞うトランク
+
+![手描きアニメ映画フレーム：雪の海辺駅と紫の紙魚が舞うトランク](assets/cases/054-snowy-station-violet-paper-fish-anime.webp)
+
+**プロンプト:**
+
+```text
+Mika, a 39-year-old railway porter with a short silver undercut, a long navy coat and a red wool scarf, carrying a scuffed ochre suitcase with a single violet seam, at a snowy coastal station before the last train, side profile between a post and the bench, Mika kneels and opens the violet seam, a school of tiny violet paper fish presses upward from the case, original hand-painted anime film frame, fine ink lines, restrained cel shadows, pale ink-blue snow, stained amber platform lighting and one violet accent, single complete illustration, no lettering, no logos, no watermark --v 9 --ar 4:5
+```
+
+- **原作者:** [@tisch_eins](https://x.com/tisch_eins/status/2132913601962783074) · いいね：20 · 閲覧数：637
+- **[このプロンプトを Nereo で試す →](https://www.nereo.io/ja/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=054-snowy-station-violet-paper-fish-anime)**
 
 ## コントリビューション
 

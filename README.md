@@ -6,7 +6,7 @@ Curated, high-engagement **Midjourney v9** prompts with real visual previews, re
 
 **[Try Midjourney v9 Online on Nereo →](https://www.nereo.io/midjourney-v9?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)** · [Open Nereo AI Image Workspace](https://www.nereo.io/text-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)
 
-**53** curated cases across **7** categories · Updated **2026-12-16** · License: **CC BY 4.0**
+**54** curated cases across **7** categories · Updated **2026-12-16** · License: **CC BY 4.0**
 
 ## Table of Contents
 
@@ -18,7 +18,7 @@ Curated, high-engagement **Midjourney v9** prompts with real visual previews, re
   - [Poster & Typography (5)](#poster-typography-5)
   - [Character & Concept Design (6)](#character-concept-design-6)
   - [Architecture & Interior (5)](#architecture-interior-5)
-  - [Stylized Illustration (11)](#stylized-illustration-11)
+  - [Stylized Illustration (12)](#stylized-illustration-12)
 - [Contributing](#contributing)
 - [Credits & Attribution](#credits-attribution)
 - [License](#license)
@@ -601,7 +601,7 @@ An open petrol-blue travelling trunk containing a complete gothic seaside hotel,
 - **Original Creator:** [@tisch_eins](https://x.com/tisch_eins/status/2131645245448237065) · Likes: 6 · Views: 195
 - **[Try this prompt on Nereo →](https://www.nereo.io/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=026-travelling-trunk-gothic-hotel-cutaway)**
 
-### Stylized Illustration (11)
+### Stylized Illustration (12)
 
 #### 1. Loose Oversized Watercolor Drift Wash
 
@@ -750,6 +750,19 @@ Bea, a 40-year-old tram commuter with a blunt dark bob, tortoiseshell glasses an
 
 - **Original Creator:** [@tisch_eins](https://x.com/tisch_eins/status/2132732424417050679) · Likes: 20 · Views: 615
 - **[Try this prompt on Nereo →](https://www.nereo.io/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=052-1990s-alt-cartoon-tram-pocket-tide)**
+
+#### 12. Snowy Coastal Station Anime Film Frame: Violet Paper Fish Suitcase
+
+![Snowy Coastal Station Anime Film Frame: Violet Paper Fish Suitcase](assets/cases/054-snowy-station-violet-paper-fish-anime.webp)
+
+**Prompt:**
+
+```text
+Mika, a 39-year-old railway porter with a short silver undercut, a long navy coat and a red wool scarf, carrying a scuffed ochre suitcase with a single violet seam, at a snowy coastal station before the last train, side profile between a post and the bench, Mika kneels and opens the violet seam, a school of tiny violet paper fish presses upward from the case, original hand-painted anime film frame, fine ink lines, restrained cel shadows, pale ink-blue snow, stained amber platform lighting and one violet accent, single complete illustration, no lettering, no logos, no watermark --v 9 --ar 4:5
+```
+
+- **Original Creator:** [@tisch_eins](https://x.com/tisch_eins/status/2132913601962783074) · Likes: 20 · Views: 637
+- **[Try this prompt on Nereo →](https://www.nereo.io/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=054-snowy-station-violet-paper-fish-anime)**
 
 ## Contributing
 

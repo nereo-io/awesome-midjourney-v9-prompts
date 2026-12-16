@@ -6,7 +6,7 @@ X topluluğundan seçilmiş **Midjourney v9** istemleri, gerçek önizleme görs
 
 **[Midjourney v9 Modelini Nereo'da Çevrimiçi Dene →](https://www.nereo.io/tr/midjourney-v9?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)** · [Nereo Yapay Zeka Görsel Alanını Aç](https://www.nereo.io/tr/text-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)
 
-**7** kategoride **53** seçkin örnek · Güncelleme: **2026-12-16** · Lisans: **CC BY 4.0**
+**7** kategoride **54** seçkin örnek · Güncelleme: **2026-12-16** · Lisans: **CC BY 4.0**
 
 ## İçindekiler
 
@@ -18,7 +18,7 @@ X topluluğundan seçilmiş **Midjourney v9** istemleri, gerçek önizleme görs
   - [Poster ve Tipografi (5)](#poster-ve-tipografi-5)
   - [Karakter ve Konsept Tasarımı (6)](#karakter-ve-konsept-tasarımı-6)
   - [Mimari ve İç Mekan (5)](#mimari-ve-i̇ç-mekan-5)
-  - [Stilize İllüstrasyon (11)](#stilize-i̇llüstrasyon-11)
+  - [Stilize İllüstrasyon (12)](#stilize-i̇llüstrasyon-12)
 - [Katkıda Bulunma](#katkıda-bulunma)
 - [Kaynaklar ve Atıf](#kaynaklar-ve-atıf)
 - [Lisans](#lisans)
@@ -601,7 +601,7 @@ An open petrol-blue travelling trunk containing a complete gothic seaside hotel,
 - **Orijinal Yazar:** [@tisch_eins](https://x.com/tisch_eins/status/2131645245448237065) · Beğeni: 6 · Görüntülenme: 195
 - **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=026-travelling-trunk-gothic-hotel-cutaway)**
 
-### Stilize İllüstrasyon (11)
+### Stilize İllüstrasyon (12)
 
 #### 1. Geniş Fırça Darbeli Akışkan Soyut Suluboya
 
@@ -750,6 +750,19 @@ Bea, a 40-year-old tram commuter with a blunt dark bob, tortoiseshell glasses an
 
 - **Orijinal Yazar:** [@tisch_eins](https://x.com/tisch_eins/status/2132732424417050679) · Beğeni: 20 · Görüntülenme: 615
 - **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=052-1990s-alt-cartoon-tram-pocket-tide)**
+
+#### 12. El Boyaması Anime Film Karesi: Karlı Sahil İstasyonu ve Mor Kağıt Balıklar
+
+![El Boyaması Anime Film Karesi: Karlı Sahil İstasyonu ve Mor Kağıt Balıklar](assets/cases/054-snowy-station-violet-paper-fish-anime.webp)
+
+**İstem (Prompt):**
+
+```text
+Mika, a 39-year-old railway porter with a short silver undercut, a long navy coat and a red wool scarf, carrying a scuffed ochre suitcase with a single violet seam, at a snowy coastal station before the last train, side profile between a post and the bench, Mika kneels and opens the violet seam, a school of tiny violet paper fish presses upward from the case, original hand-painted anime film frame, fine ink lines, restrained cel shadows, pale ink-blue snow, stained amber platform lighting and one violet accent, single complete illustration, no lettering, no logos, no watermark --v 9 --ar 4:5
+```
+
+- **Orijinal Yazar:** [@tisch_eins](https://x.com/tisch_eins/status/2132913601962783074) · Beğeni: 20 · Görüntülenme: 637
+- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=054-snowy-station-violet-paper-fish-anime)**
 
 ## Katkıda Bulunma
 

@@ -6,7 +6,7 @@
 
 **[Попробовать Midjourney v9 онлайн в Nereo →](https://www.nereo.io/ru/midjourney-v9?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)** · [Открыть генератор изображений Nereo](https://www.nereo.io/ru/text-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)
 
-**53** отобранных кейсов · **7** категорий · Обновлено: **2026-12-16** · Лицензия: **CC BY 4.0**
+**54** отобранных кейсов · **7** категорий · Обновлено: **2026-12-16** · Лицензия: **CC BY 4.0**
 
 ## Содержание
 
@@ -18,7 +18,7 @@
   - [Постеры и типографика (5)](#постеры-и-типографика-5)
   - [Дизайн персонажей и концепт-арт (6)](#дизайн-персонажей-и-концепт-арт-6)
   - [Архитектура и интерьер (5)](#архитектура-и-интерьер-5)
-  - [Стилизованная иллюстрация (11)](#стилизованная-иллюстрация-11)
+  - [Стилизованная иллюстрация (12)](#стилизованная-иллюстрация-12)
 - [Как внести вклад](#как-внести-вклад)
 - [Благодарности и авторство](#благодарности-и-авторство)
 - [Лицензия](#лицензия)
@@ -601,7 +601,7 @@ An open petrol-blue travelling trunk containing a complete gothic seaside hotel,
 - **Автор оригинала:** [@tisch_eins](https://x.com/tisch_eins/status/2131645245448237065) · Лайки: 6 · Просмотры: 195
 - **[Запустить этот промпт в Nereo →](https://www.nereo.io/ru/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=026-travelling-trunk-gothic-hotel-cutaway)**
 
-### Стилизованная иллюстрация (11)
+### Стилизованная иллюстрация (12)
 
 #### 1. Свободная акварельная заливка широкими мазками
 
@@ -750,6 +750,19 @@ Bea, a 40-year-old tram commuter with a blunt dark bob, tortoiseshell glasses an
 
 - **Автор оригинала:** [@tisch_eins](https://x.com/tisch_eins/status/2132732424417050679) · Лайки: 20 · Просмотры: 615
 - **[Запустить этот промпт в Nereo →](https://www.nereo.io/ru/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=052-1990s-alt-cartoon-tram-pocket-tide)**
+
+#### 12. Рисованный кадр аниме: снежная прибрежная станция и фиолетовые бумажные рыбки
+
+![Рисованный кадр аниме: снежная прибрежная станция и фиолетовые бумажные рыбки](assets/cases/054-snowy-station-violet-paper-fish-anime.webp)
+
+**Промпт:**
+
+```text
+Mika, a 39-year-old railway porter with a short silver undercut, a long navy coat and a red wool scarf, carrying a scuffed ochre suitcase with a single violet seam, at a snowy coastal station before the last train, side profile between a post and the bench, Mika kneels and opens the violet seam, a school of tiny violet paper fish presses upward from the case, original hand-painted anime film frame, fine ink lines, restrained cel shadows, pale ink-blue snow, stained amber platform lighting and one violet accent, single complete illustration, no lettering, no logos, no watermark --v 9 --ar 4:5
+```
+
+- **Автор оригинала:** [@tisch_eins](https://x.com/tisch_eins/status/2132913601962783074) · Лайки: 20 · Просмотры: 637
+- **[Запустить этот промпт в Nereo →](https://www.nereo.io/ru/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=054-snowy-station-violet-paper-fish-anime)**
 
 ## Как внести вклад
 

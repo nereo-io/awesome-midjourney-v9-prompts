@@ -4,16 +4,16 @@ All prompts and preview images curated in this repository are credited to their 
 
 > Run these prompts online with [Midjourney v9 on Nereo](https://www.nereo.io/midjourney-v9?utm_source=github&utm_medium=credits&utm_campaign=oss_midjourney_v9).
 
-Total curated cases: **53** · Unique creators: **27**
+Total curated cases: **54** · Unique creators: **27**
 
 | Creator | X Profile | Cases | Featured Post |
 |---|---|---:|---|
 | `@92digitalartArt` | [https://x.com/92digitalartArt](https://x.com/92digitalartArt) | 9 | [Alpine Espionage Thriller Film Still (--thinking)](https://x.com/92digitalartArt/status/2132425708269879515) |
 | `@Artedeingenio` | [https://x.com/Artedeingenio](https://x.com/Artedeingenio) | 8 | [Italian Coastal Village Watercolor Urban Sketch](https://x.com/Artedeingenio/status/2130987337517785589) |
 | `@MayorKingAI` | [https://x.com/MayorKingAI](https://x.com/MayorKingAI) | 4 | [1950s Super Panavision 70 Color Film Still](https://x.com/MayorKingAI/status/2131075710697779275) |
+| `@tisch_eins` | [https://x.com/tisch_eins](https://x.com/tisch_eins) | 4 | [1980s Adventure Cartoon Cel: Harbor Crane Sunrise Rescue](https://x.com/tisch_eins/status/2132370025294000473) |
 | `@azed_ai` | [https://x.com/azed_ai](https://x.com/azed_ai) | 3 | [Loose Oversized Watercolor Drift Wash](https://x.com/azed_ai/status/2130981390586155505) |
 | `@michaelrabone` | [https://x.com/michaelrabone](https://x.com/michaelrabone) | 3 | [Glitchcore Fragmented Pixels Portrait (--thinking)](https://x.com/michaelrabone/status/2131358433374790112) |
-| `@tisch_eins` | [https://x.com/tisch_eins](https://x.com/tisch_eins) | 3 | [1980s Adventure Cartoon Cel: Harbor Crane Sunrise Rescue](https://x.com/tisch_eins/status/2132370025294000473) |
 | `@Alin_Reaper05` | [https://x.com/Alin_Reaper05](https://x.com/Alin_Reaper05) | 2 | [Alien Battlefield Marshal Full-Body Concept](https://x.com/Alin_Reaper05/status/2131007674997207203) |
 | `@umesh_ai` | [https://x.com/umesh_ai](https://x.com/umesh_ai) | 2 | [Surreal Aerial Art Style Recipe (--sref 1165771804)](https://x.com/umesh_ai/status/2132812939229122926) |
 | `@AllaAisling` | [https://x.com/AllaAisling](https://x.com/AllaAisling) | 1 | [Fragmented Identity Geometric Fine-Art Portrait](https://x.com/AllaAisling/status/2131499766001357233) |

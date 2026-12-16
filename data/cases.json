@@ -2574,6 +2574,55 @@
           "title": "1970'ler Revizyonist Western Panavision 35mm Analog Film Karesi"
         }
       }
+    },
+    {
+      "id": "054-snowy-station-violet-paper-fish-anime",
+      "title": "Snowy Coastal Station Anime Film Frame: Violet Paper Fish Suitcase",
+      "category": "Stylized Illustration",
+      "prompt": "Mika, a 39-year-old railway porter with a short silver undercut, a long navy coat and a red wool scarf, carrying a scuffed ochre suitcase with a single violet seam, at a snowy coastal station before the last train, side profile between a post and the bench, Mika kneels and opens the violet seam, a school of tiny violet paper fish presses upward from the case, original hand-painted anime film frame, fine ink lines, restrained cel shadows, pale ink-blue snow, stained amber platform lighting and one violet accent, single complete illustration, no lettering, no logos, no watermark --v 9 --ar 4:5",
+      "placeholders": [],
+      "author_handle": "@tisch_eins",
+      "tweet_url": "https://x.com/tisch_eins/status/2132913601962783074",
+      "media_local": "assets/cases/054-snowy-station-violet-paper-fish-anime.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-midjourney-v9-prompts/cases/054-snowy-station-violet-paper-fish-anime.webp",
+      "likes": 20,
+      "views": 637,
+      "added_at": "2026-12-16",
+      "model": "Midjourney V9",
+      "source_media_url": "https://pbs.twimg.com/media/HZmhnhSWgAAAdQv.jpg",
+      "aspect_ratio": "4:5",
+      "i18n": {
+        "zh-CN": {
+          "title": "手绘剧场版动画帧：海滨雪夜车站与飞出紫色纸鱼的旧皮箱"
+        },
+        "zh-TW": {
+          "title": "手繪劇場版動畫幀：海濱雪夜車站與飛出紫色紙魚的舊皮箱"
+        },
+        "ja": {
+          "title": "手描きアニメ映画フレーム：雪の海辺駅と紫の紙魚が舞うトランク"
+        },
+        "ko": {
+          "title": "수채 극장판 애니메이션 프레임: 눈 내리는 해변역과 보라색 종이 물고기"
+        },
+        "es": {
+          "title": "Fotograma anime pintado a mano: estación costera nevada y peces de papel violetas"
+        },
+        "pt": {
+          "title": "Quadro de anime pintado à mão: estação costeira nevada e peixes de papel violeta"
+        },
+        "de": {
+          "title": "Handgemalter Anime-Filmframe: Verschneiter Küstenbahnhof & violette Papierfische"
+        },
+        "fr": {
+          "title": "Image d'anime peint à la main : gare côtière enneigée et poissons de papier violets"
+        },
+        "ru": {
+          "title": "Рисованный кадр аниме: снежная прибрежная станция и фиолетовые бумажные рыбки"
+        },
+        "tr": {
+          "title": "El Boyaması Anime Film Karesi: Karlı Sahil İstasyonu ve Mor Kağıt Balıklar"
+        }
+      }
     }
   ],
   "r2_cdn_base": "https://r2.nereo.io",

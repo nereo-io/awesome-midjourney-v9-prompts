@@ -6,7 +6,7 @@
 
 **[立即在 Nereo 在线体验 Midjourney v9 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)** · [打开 Nereo AI 生图工作台](https://www.nereo.io/zh/text-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)
 
-共收录 **53** 个精选案例 · 覆盖 **7** 个场景分类 · 更新日期：**2026-12-16** · 协议：**CC BY 4.0**
+共收录 **54** 个精选案例 · 覆盖 **7** 个场景分类 · 更新日期：**2026-12-16** · 协议：**CC BY 4.0**
 
 ## 目录导航
 
@@ -18,7 +18,7 @@
   - [海报设计与字体排版 (5)](#海报设计与字体排版-5)
   - [角色与概念设计 (6)](#角色与概念设计-6)
   - [建筑与室内空间 (5)](#建筑与室内空间-5)
-  - [风格化插画与艺术 (11)](#风格化插画与艺术-11)
+  - [风格化插画与艺术 (12)](#风格化插画与艺术-12)
 - [参与贡献](#参与贡献)
 - [致谢与署名](#致谢与署名)
 - [开源协议](#开源协议)
@@ -601,7 +601,7 @@ An open petrol-blue travelling trunk containing a complete gothic seaside hotel,
 - **原作者:** [@tisch_eins](https://x.com/tisch_eins/status/2131645245448237065) · 点赞：6 · 浏览：195
 - **[在 Nereo 试跑此提示词 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=026-travelling-trunk-gothic-hotel-cutaway)**
 
-### 风格化插画与艺术 (11)
+### 风格化插画与艺术 (12)
 
 #### 1. 写意大笔触湿画法水彩晕染模板
 
@@ -750,6 +750,19 @@ Bea, a 40-year-old tram commuter with a blunt dark bob, tortoiseshell glasses an
 
 - **原作者:** [@tisch_eins](https://x.com/tisch_eins/status/2132732424417050679) · 点赞：20 · 浏览：615
 - **[在 Nereo 试跑此提示词 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=052-1990s-alt-cartoon-tram-pocket-tide)**
+
+#### 12. 手绘剧场版动画帧：海滨雪夜车站与飞出紫色纸鱼的旧皮箱
+
+![手绘剧场版动画帧：海滨雪夜车站与飞出紫色纸鱼的旧皮箱](assets/cases/054-snowy-station-violet-paper-fish-anime.webp)
+
+**提示词:**
+
+```text
+Mika, a 39-year-old railway porter with a short silver undercut, a long navy coat and a red wool scarf, carrying a scuffed ochre suitcase with a single violet seam, at a snowy coastal station before the last train, side profile between a post and the bench, Mika kneels and opens the violet seam, a school of tiny violet paper fish presses upward from the case, original hand-painted anime film frame, fine ink lines, restrained cel shadows, pale ink-blue snow, stained amber platform lighting and one violet accent, single complete illustration, no lettering, no logos, no watermark --v 9 --ar 4:5
+```
+
+- **原作者:** [@tisch_eins](https://x.com/tisch_eins/status/2132913601962783074) · 点赞：20 · 浏览：637
+- **[在 Nereo 试跑此提示词 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=054-snowy-station-violet-paper-fish-anime)**
 
 ## 参与贡献
 
