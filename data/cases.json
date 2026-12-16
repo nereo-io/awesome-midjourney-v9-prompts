@@ -3,7 +3,7 @@
   "model": "Midjourney V9",
   "repo_slug": "awesome-midjourney-v9-prompts",
   "updated_at": "2026-12-16",
-  "count": 60,
+  "count": 61,
   "cases": [
     {
       "id": "001-90s-tennis-club-editorial",
@@ -2936,6 +2936,58 @@
         },
         "tr": {
           "title": "Çoklu Model Sinema Hattı: MJ V9 → NB3 Çok Açılı Tutarlılık → Seedance 2.5"
+        }
+      }
+    },
+    {
+      "id": "061-cyberpunk-detective-sony-venice-film-still",
+      "title": "Cyberpunk Detective Thriller Film Still with Hex Palette & Sony VENICE 2",
+      "category": "Cinematic & Sci-Fi",
+      "prompt": "film still. Contemporary cyberpunk detective thriller. {{YOUR_SUBJECT}}, believable futuristic engineering, authentic human anatomy, realistic skin and material textures, practical production design, natural environmental imperfections, seamless photorealistic visual effects, ultra realistic photographic detail. Color palette: #14191F, #354B65, #587E91, #C84973, #D9E5E8. Crisp cinematic contrast, deep graphite-black shadows, desaturated cobalt-blue midtones, restrained raspberry-magenta practical light accents, cool porcelain-white highlights, motivated urban LED illumination reflected across wet surfaces, controlled optical bloom and subtle chromatic halation, fine organic film grain, authentic Sony VENICE 2 full-frame cinematography with Zeiss Supreme Prime lens character, natural optical depth of field, precise atmospheric separation, realistic highlight roll-off, sophisticated contemporary cyberpunk film grading --ar 16:9 --v 9",
+      "placeholders": [
+        "YOUR_SUBJECT"
+      ],
+      "author_handle": "@92digitalartArt",
+      "tweet_url": "https://x.com/92digitalartArt/status/2133139908583698711",
+      "media_local": "assets/cases/061-cyberpunk-detective-sony-venice-film-still.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-midjourney-v9-prompts/cases/061-cyberpunk-detective-sony-venice-film-still.webp",
+      "likes": 32,
+      "views": 796,
+      "added_at": "2026-12-16",
+      "model": "Midjourney V9",
+      "source_media_url": "https://pbs.twimg.com/media/HZpvPNQXcAAK790.jpg",
+      "aspect_ratio": "16:9",
+      "notes": "Reusable Midjourney V9 cyberpunk cinema style prompt with explicit 5-hex color palette and Sony VENICE 2 + Zeiss Supreme Prime lens recipe.",
+      "i18n": {
+        "zh-CN": {
+          "title": "现代赛博朋克侦探电影剧照：五色十六进制色板与 Sony VENICE 2 质感"
+        },
+        "zh-TW": {
+          "title": "現代賽博龐克偵探電影劇照：五色十六進位色板與 Sony VENICE 2 質感"
+        },
+        "ja": {
+          "title": "現代サイバーパンク刑事映画スチール：5色HEXパレット＆Sony VENICE 2質感"
+        },
+        "ko": {
+          "title": "현대 사이버펑크 탐정 영화 스틸: 5색 HEX 팔레트 & Sony VENICE 2 시네마토그래피"
+        },
+        "es": {
+          "title": "Fotograma thriller detective cyberpunk: paleta HEX y óptica Sony VENICE 2"
+        },
+        "pt": {
+          "title": "Frame de thriller detetive cyberpunk: paleta HEX e lente Sony VENICE 2"
+        },
+        "de": {
+          "title": "Cyberpunk-Detektiv-Thriller-Filmstill: HEX-Farbpalette & Sony VENICE 2"
+        },
+        "fr": {
+          "title": "Photogramme polar cyberpunk contemporain : palette HEX et Sony VENICE 2"
+        },
+        "ru": {
+          "title": "Кадр современного киберпанк-детектива: HEX-палитра и оптика Sony VENICE 2"
+        },
+        "tr": {
+          "title": "Çağdaş Cyberpunk Dedektif Film Karesi: HEX Paleti ve Sony VENICE 2"
         }
       }
     }

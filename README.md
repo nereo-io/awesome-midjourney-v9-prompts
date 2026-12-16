@@ -17,7 +17,7 @@ Curated, high-engagement **Midjourney v9** prompts with real visual previews, re
 
 **[Try Midjourney v9 Online on Nereo →](https://www.nereo.io/midjourney-v9?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)** · [Open Nereo AI Image Workspace](https://www.nereo.io/text-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)
 
-**60** curated cases across **8** categories · Updated **2026-12-16** · License: **CC BY 4.0**
+**61** curated cases across **8** categories · Updated **2026-12-16** · License: **CC BY 4.0**
 
 <p align="center">
   <a href="https://www.nereo.io/midjourney-v9?utm_source=github&amp;utm_medium=readme_hero&amp;utm_campaign=oss_midjourney_v9"><img src="https://r2.nereo.io/oss/awesome-midjourney-v9-prompts/promo/showcase.gif" alt="Midjourney v9 curated showcase reel" width="760"></a>
@@ -50,6 +50,7 @@ codex plugin marketplace add nereo-io/marketplace --ref main && codex plugin add
 
 Full agent setup & programmatic JSON guide: [`llms-install.md`](llms-install.md) · [`nereo-io/marketplace`](https://github.com/nereo-io/marketplace)
 
+
 ## Table of Contents
 
 - [🤖 Agent Skills](#agent-skills)
@@ -58,7 +59,7 @@ Full agent setup & programmatic JSON guide: [`llms-install.md`](llms-install.md)
   - [Dynamic & Motion Showcases (6)](#dynamic-motion-showcases-6)
   - [Portrait & Editorial (7)](#portrait-editorial-7)
   - [Commercial Photography (5)](#commercial-photography-5)
-  - [Cinematic & Sci-Fi (14)](#cinematic-sci-fi-14)
+  - [Cinematic & Sci-Fi (15)](#cinematic-sci-fi-15)
   - [Poster & Typography (5)](#poster-typography-5)
   - [Character & Concept Design (6)](#character-concept-design-6)
   - [Architecture & Interior (5)](#architecture-interior-5)
@@ -391,7 +392,7 @@ Ethereal concept art, a floor-length gown floating unsupported in a shaft of col
 </tr>
 </table>
 
-### Cinematic & Sci-Fi (14)
+### Cinematic & Sci-Fi (15)
 
 <table>
 <tr>
@@ -605,6 +606,24 @@ film still. 1970s revisionist western. {{SUBJECT}}, historically authentic detai
 
 </details>
 </td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/midjourney-v9?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_midjourney_v9&amp;utm_content=061-cyberpunk-detective-sony-venice-film-still"><img src="assets/cases/061-cyberpunk-detective-sony-venice-film-still.webp" alt="Cyberpunk Detective Thriller Film Still with Hex Palette &amp; Sony VENICE 2" width="100%"></a><br>
+<strong>15. Cyberpunk Detective Thriller Film Still with Hex Palette &amp; Sony VENICE 2</strong><br>
+<sub><a href="https://x.com/92digitalartArt/status/2133139908583698711">@92digitalartArt</a> · Likes: 32 · Views: 796 · <a href="https://www.nereo.io/midjourney-v9?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_midjourney_v9&amp;utm_content=061-cyberpunk-detective-sony-venice-film-still"><strong>Try this prompt on Nereo →</strong></a></sub>
+
+<details><summary>Prompt</summary>
+
+**Placeholders:** `{{YOUR_SUBJECT}}`
+
+```text
+film still. Contemporary cyberpunk detective thriller. {{YOUR_SUBJECT}}, believable futuristic engineering, authentic human anatomy, realistic skin and material textures, practical production design, natural environmental imperfections, seamless photorealistic visual effects, ultra realistic photographic detail. Color palette: #14191F, #354B65, #587E91, #C84973, #D9E5E8. Crisp cinematic contrast, deep graphite-black shadows, desaturated cobalt-blue midtones, restrained raspberry-magenta practical light accents, cool porcelain-white highlights, motivated urban LED illumination reflected across wet surfaces, controlled optical bloom and subtle chromatic halation, fine organic film grain, authentic Sony VENICE 2 full-frame cinematography with Zeiss Supreme Prime lens character, natural optical depth of field, precise atmospheric separation, realistic highlight roll-off, sophisticated contemporary cyberpunk film grading --ar 16:9 --v 9
+```
+
+</details>
+</td>
+<td width="50%" valign="top"></td>
 </tr>
 </table>
 
@@ -1054,6 +1073,7 @@ Using an AI coding agent or MCP? Read [llms-install.md](llms-install.md) for age
 | [`nereo-io/marketplace`](https://github.com/nereo-io/marketplace) | Official Nereo MCP & Codex plugin — generate images, videos, audio & compose on 0-credit Canvas |
 | [`nereo-io/seedance2-plugin`](https://github.com/nereo-io/seedance2-plugin) | Seedance 2.5 & 2.0 MCP server and plugin for Claude Code, Claude, ChatGPT, Codex & Cursor |
 | [Nereo Studio (`nereo.io`)](https://www.nereo.io/?utm_source=github&utm_medium=readme_footer&utm_campaign=oss_midjourney_v9) · [Nereo API (`api.nereo.io`)](https://api.nereo.io/?utm_source=github&utm_medium=readme_footer&utm_campaign=oss_midjourney_v9) | Run Nano Banana 3, Midjourney V9, Seedance 2.5, Kling & Veo 3.1 online or via pay-per-use API |
+
 
 ## License
 

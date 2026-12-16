@@ -17,7 +17,7 @@
 
 **[立即在 Nereo 在线体验 Midjourney v9 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)** · [打开 Nereo AI 生图工作台](https://www.nereo.io/zh/text-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)
 
-共收录 **60** 个精选案例 · 覆盖 **8** 个场景分类 · 更新日期：**2026-12-16** · 协议：**CC BY 4.0**
+共收录 **61** 个精选案例 · 覆盖 **8** 个场景分类 · 更新日期：**2026-12-16** · 协议：**CC BY 4.0**
 
 <p align="center">
   <a href="https://www.nereo.io/zh/midjourney-v9?utm_source=github&amp;utm_medium=readme_hero&amp;utm_campaign=oss_midjourney_v9"><img src="https://r2.nereo.io/oss/awesome-midjourney-v9-prompts/promo/showcase.gif" alt="Midjourney v9 curated showcase reel" width="760"></a>
@@ -50,6 +50,7 @@ codex plugin marketplace add nereo-io/marketplace --ref main && codex plugin add
 
 Full agent setup & programmatic JSON guide: [`llms-install.md`](llms-install.md) · [`nereo-io/marketplace`](https://github.com/nereo-io/marketplace)
 
+
 ## 目录导航
 
 - [🤖 Agent Skills（一行安装）](#agent-skills)
@@ -58,7 +59,7 @@ Full agent setup & programmatic JSON guide: [`llms-install.md`](llms-install.md)
   - [动态效果与工作流演示 (GIF) (6)](#动态效果与工作流演示-gif-6)
   - [商业人像与杂志大片 (7)](#商业人像与杂志大片-7)
   - [商业与广告摄影 (5)](#商业与广告摄影-5)
-  - [电影感与科幻场景 (14)](#电影感与科幻场景-14)
+  - [电影感与科幻场景 (15)](#电影感与科幻场景-15)
   - [海报设计与字体排版 (5)](#海报设计与字体排版-5)
   - [角色与概念设计 (6)](#角色与概念设计-6)
   - [建筑与室内空间 (5)](#建筑与室内空间-5)
@@ -391,7 +392,7 @@ Ethereal concept art, a floor-length gown floating unsupported in a shaft of col
 </tr>
 </table>
 
-### 电影感与科幻场景 (14)
+### 电影感与科幻场景 (15)
 
 <table>
 <tr>
@@ -605,6 +606,24 @@ film still. 1970s revisionist western. {{SUBJECT}}, historically authentic detai
 
 </details>
 </td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/zh/midjourney-v9?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_midjourney_v9&amp;utm_content=061-cyberpunk-detective-sony-venice-film-still"><img src="assets/cases/061-cyberpunk-detective-sony-venice-film-still.webp" alt="现代赛博朋克侦探电影剧照：五色十六进制色板与 Sony VENICE 2 质感" width="100%"></a><br>
+<strong>15. 现代赛博朋克侦探电影剧照：五色十六进制色板与 Sony VENICE 2 质感</strong><br>
+<sub><a href="https://x.com/92digitalartArt/status/2133139908583698711">@92digitalartArt</a> · 点赞：32 · 浏览：796 · <a href="https://www.nereo.io/zh/midjourney-v9?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_midjourney_v9&amp;utm_content=061-cyberpunk-detective-sony-venice-film-still"><strong>在 Nereo 试跑此提示词 →</strong></a></sub>
+
+<details><summary>提示词</summary>
+
+**可替换变量:** `{{YOUR_SUBJECT}}`
+
+```text
+film still. Contemporary cyberpunk detective thriller. {{YOUR_SUBJECT}}, believable futuristic engineering, authentic human anatomy, realistic skin and material textures, practical production design, natural environmental imperfections, seamless photorealistic visual effects, ultra realistic photographic detail. Color palette: #14191F, #354B65, #587E91, #C84973, #D9E5E8. Crisp cinematic contrast, deep graphite-black shadows, desaturated cobalt-blue midtones, restrained raspberry-magenta practical light accents, cool porcelain-white highlights, motivated urban LED illumination reflected across wet surfaces, controlled optical bloom and subtle chromatic halation, fine organic film grain, authentic Sony VENICE 2 full-frame cinematography with Zeiss Supreme Prime lens character, natural optical depth of field, precise atmospheric separation, realistic highlight roll-off, sophisticated contemporary cyberpunk film grading --ar 16:9 --v 9
+```
+
+</details>
+</td>
+<td width="50%" valign="top"></td>
 </tr>
 </table>
 
@@ -1054,6 +1073,7 @@ Mika, a 39-year-old railway porter with a short silver undercut, a long navy coa
 | [`nereo-io/marketplace`](https://github.com/nereo-io/marketplace) | Official Nereo MCP & Codex plugin — generate images, videos, audio & compose on 0-credit Canvas |
 | [`nereo-io/seedance2-plugin`](https://github.com/nereo-io/seedance2-plugin) | Seedance 2.5 & 2.0 MCP server and plugin for Claude Code, Claude, ChatGPT, Codex & Cursor |
 | [Nereo Studio (`nereo.io`)](https://www.nereo.io/?utm_source=github&utm_medium=readme_footer&utm_campaign=oss_midjourney_v9) · [Nereo API (`api.nereo.io`)](https://api.nereo.io/?utm_source=github&utm_medium=readme_footer&utm_campaign=oss_midjourney_v9) | Run Nano Banana 3, Midjourney V9, Seedance 2.5, Kling & Veo 3.1 online or via pay-per-use API |
+
 
 ## 开源协议
 

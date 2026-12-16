@@ -4,11 +4,11 @@ All prompts and preview images curated in this repository are credited to their 
 
 > Run these prompts online with [Midjourney v9 on Nereo](https://www.nereo.io/midjourney-v9?utm_source=github&utm_medium=credits&utm_campaign=oss_midjourney_v9).
 
-Total curated cases: **60** · Unique creators: **33**
+Total curated cases: **61** · Unique creators: **33**
 
 | Creator | X Profile | Cases | Featured Post |
 |---|---|---:|---|
-| `@92digitalartArt` | [https://x.com/92digitalartArt](https://x.com/92digitalartArt) | 9 | [Alpine Espionage Thriller Film Still (--thinking)](https://x.com/92digitalartArt/status/2132425708269879515) |
+| `@92digitalartArt` | [https://x.com/92digitalartArt](https://x.com/92digitalartArt) | 10 | [Alpine Espionage Thriller Film Still (--thinking)](https://x.com/92digitalartArt/status/2132425708269879515) |
 | `@Artedeingenio` | [https://x.com/Artedeingenio](https://x.com/Artedeingenio) | 8 | [Italian Coastal Village Watercolor Urban Sketch](https://x.com/Artedeingenio/status/2130987337517785589) |
 | `@MayorKingAI` | [https://x.com/MayorKingAI](https://x.com/MayorKingAI) | 4 | [1950s Super Panavision 70 Color Film Still](https://x.com/MayorKingAI/status/2131075710697779275) |
 | `@tisch_eins` | [https://x.com/tisch_eins](https://x.com/tisch_eins) | 4 | [1980s Adventure Cartoon Cel: Harbor Crane Sunrise Rescue](https://x.com/tisch_eins/status/2132370025294000473) |

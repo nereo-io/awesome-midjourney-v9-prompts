@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T11:05:36Z",
+  "updated_at": "2026-12-16T15:07:33Z",
   "tweet_ids": [
     "2130098181669318937",
     "2130595815542468649",
@@ -367,7 +367,9 @@
     "2132865780232388913",
     "2132913601962783074",
     "2132923200673546520",
-    "2132943788930687284"
+    "2132943788930687284",
+    "2133132530425458844",
+    "2133139908583698711"
   ],
   "records": {
     "2131372089902825533": {
@@ -3976,6 +3978,18 @@
     "2132923200673546520": {
       "status": "rejected",
       "reason": "brand_safety_cigarette_and_drug_imagery",
+      "processed_at": "2026-12-16"
+    },
+    "2133132530425458844": {
+      "status": "rejected",
+      "reason": "wrong_model_prompt_uses_v8_2",
+      "processed_at": "2026-12-16"
+    },
+    "2133139908583698711": {
+      "status": "accepted",
+      "case_id": "061-cyberpunk-detective-sony-venice-film-still",
+      "author_handle": "@92digitalartArt",
+      "tweet_url": "https://x.com/92digitalartArt/status/2133139908583698711",
       "processed_at": "2026-12-16"
     }
   }

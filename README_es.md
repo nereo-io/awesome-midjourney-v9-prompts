@@ -17,7 +17,7 @@ Colección curada de prompts de **Midjourney v9** con vistas previas reales, var
 
 **[Probar Midjourney v9 online en Nereo →](https://www.nereo.io/es/midjourney-v9?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)** · [Abrir el espacio de imágenes de Nereo](https://www.nereo.io/es/text-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)
 
-**60** casos curados en **8** categorías · Actualizado **2026-12-16** · Licencia: **CC BY 4.0**
+**61** casos curados en **8** categorías · Actualizado **2026-12-16** · Licencia: **CC BY 4.0**
 
 <p align="center">
   <a href="https://www.nereo.io/es/midjourney-v9?utm_source=github&amp;utm_medium=readme_hero&amp;utm_campaign=oss_midjourney_v9"><img src="https://r2.nereo.io/oss/awesome-midjourney-v9-prompts/promo/showcase.gif" alt="Midjourney v9 curated showcase reel" width="760"></a>
@@ -50,6 +50,7 @@ codex plugin marketplace add nereo-io/marketplace --ref main && codex plugin add
 
 Full agent setup & programmatic JSON guide: [`llms-install.md`](llms-install.md) · [`nereo-io/marketplace`](https://github.com/nereo-io/marketplace)
 
+
 ## Tabla de Contenidos
 
 - [🤖 Agent Skills](#agent-skills)
@@ -58,7 +59,7 @@ Full agent setup & programmatic JSON guide: [`llms-install.md`](llms-install.md)
   - [Animaciones y Flujos Interactivos (GIF) (6)](#animaciones-y-flujos-interactivos-gif-6)
   - [Retrato y Editorial (7)](#retrato-y-editorial-7)
   - [Fotografía Comercial (5)](#fotografía-comercial-5)
-  - [Cinematográfico y Ciencia Ficción (14)](#cinematográfico-y-ciencia-ficción-14)
+  - [Cinematográfico y Ciencia Ficción (15)](#cinematográfico-y-ciencia-ficción-15)
   - [Póster y Tipografía (5)](#póster-y-tipografía-5)
   - [Diseño de Personajes y Concept Art (6)](#diseño-de-personajes-y-concept-art-6)
   - [Arquitectura e Interiores (5)](#arquitectura-e-interiores-5)
@@ -391,7 +392,7 @@ Ethereal concept art, a floor-length gown floating unsupported in a shaft of col
 </tr>
 </table>
 
-### Cinematográfico y Ciencia Ficción (14)
+### Cinematográfico y Ciencia Ficción (15)
 
 <table>
 <tr>
@@ -605,6 +606,24 @@ film still. 1970s revisionist western. {{SUBJECT}}, historically authentic detai
 
 </details>
 </td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/es/midjourney-v9?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_midjourney_v9&amp;utm_content=061-cyberpunk-detective-sony-venice-film-still"><img src="assets/cases/061-cyberpunk-detective-sony-venice-film-still.webp" alt="Fotograma thriller detective cyberpunk: paleta HEX y óptica Sony VENICE 2" width="100%"></a><br>
+<strong>15. Fotograma thriller detective cyberpunk: paleta HEX y óptica Sony VENICE 2</strong><br>
+<sub><a href="https://x.com/92digitalartArt/status/2133139908583698711">@92digitalartArt</a> · Me gusta: 32 · Vistas: 796 · <a href="https://www.nereo.io/es/midjourney-v9?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_midjourney_v9&amp;utm_content=061-cyberpunk-detective-sony-venice-film-still"><strong>Probar este prompt en Nereo →</strong></a></sub>
+
+<details><summary>Prompt</summary>
+
+**Variables:** `{{YOUR_SUBJECT}}`
+
+```text
+film still. Contemporary cyberpunk detective thriller. {{YOUR_SUBJECT}}, believable futuristic engineering, authentic human anatomy, realistic skin and material textures, practical production design, natural environmental imperfections, seamless photorealistic visual effects, ultra realistic photographic detail. Color palette: #14191F, #354B65, #587E91, #C84973, #D9E5E8. Crisp cinematic contrast, deep graphite-black shadows, desaturated cobalt-blue midtones, restrained raspberry-magenta practical light accents, cool porcelain-white highlights, motivated urban LED illumination reflected across wet surfaces, controlled optical bloom and subtle chromatic halation, fine organic film grain, authentic Sony VENICE 2 full-frame cinematography with Zeiss Supreme Prime lens character, natural optical depth of field, precise atmospheric separation, realistic highlight roll-off, sophisticated contemporary cyberpunk film grading --ar 16:9 --v 9
+```
+
+</details>
+</td>
+<td width="50%" valign="top"></td>
 </tr>
 </table>
 
@@ -1054,6 +1073,7 @@ Todos los prompts e imágenes originales pertenecen a sus autores en X. Consulta
 | [`nereo-io/marketplace`](https://github.com/nereo-io/marketplace) | Official Nereo MCP & Codex plugin — generate images, videos, audio & compose on 0-credit Canvas |
 | [`nereo-io/seedance2-plugin`](https://github.com/nereo-io/seedance2-plugin) | Seedance 2.5 & 2.0 MCP server and plugin for Claude Code, Claude, ChatGPT, Codex & Cursor |
 | [Nereo Studio (`nereo.io`)](https://www.nereo.io/?utm_source=github&utm_medium=readme_footer&utm_campaign=oss_midjourney_v9) · [Nereo API (`api.nereo.io`)](https://api.nereo.io/?utm_source=github&utm_medium=readme_footer&utm_campaign=oss_midjourney_v9) | Run Nano Banana 3, Midjourney V9, Seedance 2.5, Kling & Veo 3.1 online or via pay-per-use API |
+
 
 ## Licencia
 
