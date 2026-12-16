@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T09:05:32Z",
+  "updated_at": "2026-12-16T11:05:36Z",
   "tweet_ids": [
     "2130098181669318937",
     "2130595815542468649",
@@ -333,6 +333,7 @@
     "2131743734370894010",
     "2131744060876656867",
     "2131746367852712434",
+    "2131752432422007015",
     "2131785424183996543",
     "2131799496036425756",
     "2131811320097853617",
@@ -347,6 +348,7 @@
     "2132401009792352563",
     "2132414330448883849",
     "2132425708269879515",
+    "2132439989971460118",
     "2132475719099842755",
     "2132509068699074810",
     "2132510900917530955",
@@ -355,13 +357,16 @@
     "2132607819253764516",
     "2132626699083022351",
     "2132626699284271141",
+    "2132665320854946035",
     "2132732424417050679",
     "2132737233480548771",
     "2132772244837330990",
+    "2132796039933362626",
     "2132812939229122926",
     "2132813322785288687",
     "2132865780232388913",
     "2132913601962783074",
+    "2132923200673546520",
     "2132943788930687284"
   ],
   "records": {
@@ -3809,14 +3814,18 @@
       "processed_at": "2026-12-15"
     },
     "2131811320097853617": {
-      "status": "rejected",
-      "reason": "no_complete_prompt_or_video_or_comparison",
-      "processed_at": "2026-12-15"
+      "status": "accepted",
+      "case_id": "057-mj9-living-city-motion",
+      "author_handle": "@SmokeAwayyy",
+      "tweet_url": "https://x.com/SmokeAwayyy/status/2131811320097853617",
+      "processed_at": "2026-12-16"
     },
     "2132063061208973317": {
-      "status": "rejected",
-      "reason": "no_complete_prompt_or_video_or_comparison",
-      "processed_at": "2026-12-15"
+      "status": "accepted",
+      "case_id": "059-mj9-multi-sref-stack-live-preview",
+      "author_handle": "@hewarsaber",
+      "tweet_url": "https://x.com/hewarsaber/status/2132063061208973317",
+      "processed_at": "2026-12-16"
     },
     "2132148377571701188": {
       "status": "rejected",
@@ -3934,6 +3943,39 @@
       "case_id": "054-snowy-station-violet-paper-fish-anime",
       "author_handle": "@tisch_eins",
       "tweet_url": "https://x.com/tisch_eins/status/2132913601962783074",
+      "processed_at": "2026-12-16"
+    },
+    "2132439989971460118": {
+      "status": "accepted",
+      "case_id": "055-mj9-kling45-breakthrough-animation",
+      "author_handle": "@koldo2k",
+      "tweet_url": "https://x.com/koldo2k/status/2132439989971460118",
+      "processed_at": "2026-12-16"
+    },
+    "2132665320854946035": {
+      "status": "accepted",
+      "case_id": "056-mj9-kling45-moving-brushstroke",
+      "author_handle": "@kojomojoworld",
+      "tweet_url": "https://x.com/kojomojoworld/status/2132665320854946035",
+      "processed_at": "2026-12-16"
+    },
+    "2132796039933362626": {
+      "status": "accepted",
+      "case_id": "058-mj9-character-sheets-magi2-cinema",
+      "author_handle": "@ai_artworkgen",
+      "tweet_url": "https://x.com/ai_artworkgen/status/2132796039933362626",
+      "processed_at": "2026-12-16"
+    },
+    "2131752432422007015": {
+      "status": "accepted",
+      "case_id": "060-mj9-nb3-seedance25-cinematic-reel",
+      "author_handle": "@_AtelierSG_",
+      "tweet_url": "https://x.com/_AtelierSG_/status/2131752432422007015",
+      "processed_at": "2026-12-16"
+    },
+    "2132923200673546520": {
+      "status": "rejected",
+      "reason": "brand_safety_cigarette_and_drug_imagery",
       "processed_at": "2026-12-16"
     }
   }

@@ -3,7 +3,7 @@
   "model": "Midjourney V9",
   "repo_slug": "awesome-midjourney-v9-prompts",
   "updated_at": "2026-12-16",
-  "count": 38,
+  "count": 60,
   "cases": [
     {
       "id": "001-90s-tennis-club-editorial",
@@ -2623,9 +2623,326 @@
           "title": "El Boyaması Anime Film Karesi: Karlı Sahil İstasyonu ve Mor Kağıt Balıklar"
         }
       }
+    },
+    {
+      "id": "055-mj9-kling45-breakthrough-animation",
+      "title": "Painterly Keyframe to Fluid Cinema Animation (Midjourney V9 + Kling 4.5)",
+      "category": "Dynamic & Motion Showcases",
+      "prompt": "Step 1 — Midjourney V9 keyframe:\nStylized cinematic animation still of [SUBJECT / HERO CHARACTER] in [ATMOSPHERIC SETTING], rich hand-painted brushwork, dramatic volumetric rim lighting, expressive silhouette, deep depth of field --ar 16:9 --v 9\n\nStep 2 — Image-to-Video (Kling 4.5):\nAnimate the keyframe with natural film-grade physics, subtle hair and cloth momentum, expressive camera push-in, preserving painterly texture and consistent lighting throughout the shot.",
+      "placeholders": [
+        "SUBJECT / HERO CHARACTER",
+        "ATMOSPHERIC SETTING"
+      ],
+      "author_handle": "@koldo2k",
+      "tweet_url": "https://x.com/koldo2k/status/2132439989971460118",
+      "media_local": "assets/cases/055-mj9-kling45-breakthrough-animation.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-midjourney-v9-prompts/cases/055-mj9-kling45-breakthrough-animation.gif",
+      "likes": 9593,
+      "views": 1117449,
+      "added_at": "2026-12-16",
+      "model": "Midjourney V9",
+      "media_type": "gif",
+      "aspect_ratio": "16:9",
+      "notes": "High-engagement animation pipeline pairing Midjourney V9 painterly keyframes with Kling 4.5 motion generation.",
+      "i18n": {
+        "zh-CN": {
+          "title": "手绘厚涂关键帧转电影级流畅动画（Midjourney V9 + Kling 4.5）"
+        },
+        "zh-TW": {
+          "title": "手繪厚塗關鍵幀轉電影級流暢動畫（Midjourney V9 + Kling 4.5）"
+        },
+        "ja": {
+          "title": "絵画風キーフレームから滑らかなシネマアニメーションへ（MJ V9 + Kling 4.5）"
+        },
+        "ko": {
+          "title": "페인팅 키프레임에서 시네마틱 유체 애니메이션으로 (MJ V9 + Kling 4.5)"
+        },
+        "es": {
+          "title": "Fotograma pictórico a animación cinematográfica fluida (MJ V9 + Kling 4.5)"
+        },
+        "pt": {
+          "title": "Quadro pictórico para animação cinematográfica fluida (MJ V9 + Kling 4.5)"
+        },
+        "de": {
+          "title": "Malerisches Keyframe zu flüssiger Kino-Animation (MJ V9 + Kling 4.5)"
+        },
+        "fr": {
+          "title": "Image clé picturale vers animation cinématographique fluide (MJ V9 + Kling 4.5)"
+        },
+        "ru": {
+          "title": "Живописный ключевой кадр в плавную киноанимацию (MJ V9 + Kling 4.5)"
+        },
+        "tr": {
+          "title": "Resimsel Anahtar Kareden Akıcı Sinema Animasyonuna (MJ V9 + Kling 4.5)"
+        }
+      }
+    },
+    {
+      "id": "056-mj9-kling45-moving-brushstroke",
+      "title": "Moving Illustration: Hand-Painted Brushstrokes & Smear-Frame Motion",
+      "category": "Dynamic & Motion Showcases",
+      "prompt": "Step 1 — Midjourney V9 illustration frame:\nExpressive gouache and ink editorial illustration of [ACTION SCENE], bold visible brushstrokes, dynamic smear-frame energy, warm cinematic color palette, textured paper grain --ar 16:9 --v 9\n\nStep 2 — Image-to-Video (Kling 4.5):\nBring every brushstroke and smear frame to life like a moving hand-painted illustration, preserving tactile paint strokes, rhythmic 2D-inspired motion arcs, and atmospheric sound-ready pacing.",
+      "placeholders": [
+        "ACTION SCENE"
+      ],
+      "author_handle": "@kojomojoworld",
+      "tweet_url": "https://x.com/kojomojoworld/status/2132665320854946035",
+      "media_local": "assets/cases/056-mj9-kling45-moving-brushstroke.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-midjourney-v9-prompts/cases/056-mj9-kling45-moving-brushstroke.gif",
+      "likes": 1780,
+      "views": 123790,
+      "added_at": "2026-12-16",
+      "model": "Midjourney V9",
+      "media_type": "gif",
+      "aspect_ratio": "16:9",
+      "notes": "Showcases tactile brushstroke preservation and stylized smear-frame motion from a Midjourney V9 keyframe animated in Kling 4.5.",
+      "i18n": {
+        "zh-CN": {
+          "title": "会动的插画：手绘笔触与动态涂抹帧动画工作流"
+        },
+        "zh-TW": {
+          "title": "會動的插畫：手繪筆觸與動態塗抹幀動畫工作流"
+        },
+        "ja": {
+          "title": "動くイラスト：筆致とスメアフレームを活かしたアニメーション"
+        },
+        "ko": {
+          "title": "움직이는 일러스트: 붓터치와 스미어 프레임 모션 워크플로"
+        },
+        "es": {
+          "title": "Ilustración en movimiento: pinceladas pictóricas y fotogramas smear"
+        },
+        "pt": {
+          "title": "Ilustração em movimento: pinceladas pintadas à mão e smear frames"
+        },
+        "de": {
+          "title": "Bewegte Illustration: Handgemalte Pinselstriche & Smear-Frames"
+        },
+        "fr": {
+          "title": "Illustration vivante : coups de pinceau peints et mouvement smear-frame"
+        },
+        "ru": {
+          "title": "Ожившая иллюстрация: живые мазки кисти и динамика smear-кадров"
+        },
+        "tr": {
+          "title": "Hareketli İllüstrasyon: El Boyaması Fırça Darbeleri ve Smear Kareler"
+        }
+      }
+    },
+    {
+      "id": "057-mj9-living-city-motion",
+      "title": "Bring a Cyberpunk Metropolis to Life: Still Keyframe to Living City Motion",
+      "category": "Dynamic & Motion Showcases",
+      "prompt": "Step 1 — Midjourney V9 metropolis still:\nTowering retro-futuristic night metropolis with illuminated mega-spire, elevated curved highway filled with glowing traffic, floating airships, atmospheric mist, ultra-detailed architectural scale --ar 2:3 --v 9\n\nStep 2 — Video motion prompt:\nBring this city to life. Output a video as mp4. Do what needs to be done. Make it look the same quality as that image and feel like I'm actually in a living city. Make no mistakes. And have fun.",
+      "placeholders": [],
+      "author_handle": "@SmokeAwayyy",
+      "tweet_url": "https://x.com/SmokeAwayyy/status/2131811320097853617",
+      "media_local": "assets/cases/057-mj9-living-city-motion.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-midjourney-v9-prompts/cases/057-mj9-living-city-motion.gif",
+      "likes": 831,
+      "views": 37711,
+      "added_at": "2026-12-16",
+      "model": "Midjourney V9",
+      "media_type": "gif",
+      "aspect_ratio": "2:3",
+      "notes": "Turns a dense Midjourney V9 vertical sci-fi cityscape into a living animated metropolis with flowing traffic and drifting airships.",
+      "i18n": {
+        "zh-CN": {
+          "title": "让赛博未来巨城活起来：单张静态图转流动车流与飞艇全景动画"
+        },
+        "zh-TW": {
+          "title": "讓賽博未來巨城活起來：單張靜態圖轉流動車流與飛艇全景動畫"
+        },
+        "ja": {
+          "title": "サイバー未来都市に命を吹き込む：1枚の静止画から生きた都市映像へ"
+        },
+        "ko": {
+          "title": "사이버 메트로폴리스에 생명을: 정지 이미지에서 살아 움직이는 도시 영상으로"
+        },
+        "es": {
+          "title": "Da vida a una metrópolis futurista: de imagen fija a ciudad en movimiento"
+        },
+        "pt": {
+          "title": "Dê vida a uma metrópole futurista: de imagem estática a cidade viva"
+        },
+        "de": {
+          "title": "Futuristische Metropole zum Leben erwecken: Vom Still zur lebendigen Stadt"
+        },
+        "fr": {
+          "title": "Donner vie à une métropole futuriste : de l'image fixe à la ville animée"
+        },
+        "ru": {
+          "title": "Оживление футуристического мегаполиса: из кадра в живой город"
+        },
+        "tr": {
+          "title": "Fütüristik Metropole Hayat Verin: Sabit Kareden Yaşayan Şehir Hareketine"
+        }
+      }
+    },
+    {
+      "id": "058-mj9-character-sheets-magi2-cinema",
+      "title": "Character Sheets + Empty World Plates for Drift-Free Cinematic Shots",
+      "category": "Dynamic & Motion Showcases",
+      "prompt": "Step 1 — Midjourney V9 character sheet:\nProduction character turnaround sheet of [CHARACTER DESCRIPTION], neutral studio lighting, front / three-quarter / side / back views, consistent wardrobe and facial proportions --ar 16:9 --v 9\n\nStep 2 — Midjourney V9 clean environment plate:\nCinematic wide establishing shot of [WORLD / LOCATION], moody golden-hour lighting, filmic lens depth --ar 16:9 --v 9 --no people, figures\n\nStep 3 — Multi-shot video generation:\nFeed the character sheet and clean environment plates separately to keep character identity locked across 15s–45s cinematic sequences without visual drift.",
+      "placeholders": [
+        "CHARACTER DESCRIPTION",
+        "WORLD / LOCATION"
+      ],
+      "author_handle": "@ai_artworkgen",
+      "tweet_url": "https://x.com/ai_artworkgen/status/2132796039933362626",
+      "media_local": "assets/cases/058-mj9-character-sheets-magi2-cinema.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-midjourney-v9-prompts/cases/058-mj9-character-sheets-magi2-cinema.gif",
+      "likes": 708,
+      "views": 36122,
+      "added_at": "2026-12-16",
+      "model": "Midjourney V9",
+      "media_type": "gif",
+      "aspect_ratio": "16:9",
+      "notes": "Separating Midjourney V9 character sheets from clean environment plates (--no people, figures) prevents identity drift in long video shots.",
+      "i18n": {
+        "zh-CN": {
+          "title": "角色三视图 + 空景世界底图：无漂移长镜头电影级视频工作流"
+        },
+        "zh-TW": {
+          "title": "角色三視圖 + 空景世界底圖：無漂移長鏡頭電影級影片工作流"
+        },
+        "ja": {
+          "title": "キャラクターシート＋背景プレートで崩れないシネマティック長尺映像"
+        },
+        "ko": {
+          "title": "캐릭터 시트 + 배경 플레이트로 일관성 유지하는 시네마틱 영상 워크플로"
+        },
+        "es": {
+          "title": "Hojas de personaje + fondos limpios para planos de cine sin deriva"
+        },
+        "pt": {
+          "title": "Folhas de personagem + cenários limpos para sequências cinematográficas"
+        },
+        "de": {
+          "title": "Character-Sheets + leere Welt-Plates für konsistente Kino-Sequenzen"
+        },
+        "fr": {
+          "title": "Fiches de personnage + décors vides pour séquences cinéma sans dérive"
+        },
+        "ru": {
+          "title": "Листы персонажей + чистые фоны для киношных сцен без дрейфа"
+        },
+        "tr": {
+          "title": "Karakter Sayfaları + Boş Mekan Katmanlarıyla Tutarlı Sinema Sahneleri"
+        }
+      }
+    },
+    {
+      "id": "059-mj9-multi-sref-stack-live-preview",
+      "title": "Custom Brand Style Workflow: Multi-Sref Stacking & Live Preview All",
+      "category": "Dynamic & Motion Showcases",
+      "prompt": "Midjourney V9 Custom Style Stack Recipe:\n1. Start with one anchor --sref code that matches your base mood\n2. Keep the base prompt open-ended ([SUBJECT], night panning motion blur, analog film grain) to maximize creative discovery\n3. Click 'Preview all' to inspect what each additional style reference contributes\n4. Stack only the sref codes that add missing color, texture, or lighting contrast\n5. Fine-tune individual sref weight sliders\n6. Run your final locked prompt: [BRAND SUBJECT] in dynamic motion, rich analog color grading --ar 3:4 --v 9 --sref [CODE_A] [CODE_B]\n7. Upscale the winning frame to 4K",
+      "placeholders": [
+        "SUBJECT",
+        "BRAND SUBJECT",
+        "CODE_A",
+        "CODE_B"
+      ],
+      "author_handle": "@hewarsaber",
+      "tweet_url": "https://x.com/hewarsaber/status/2132063061208973317",
+      "media_local": "assets/cases/059-mj9-multi-sref-stack-live-preview.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-midjourney-v9-prompts/cases/059-mj9-multi-sref-stack-live-preview.gif",
+      "likes": 291,
+      "views": 13051,
+      "added_at": "2026-12-16",
+      "model": "Midjourney V9",
+      "media_type": "gif",
+      "aspect_ratio": "3:4",
+      "notes": "7-step Midjourney V9 branding workflow using multi-sref stacking, 'Preview all' comparison, weight sliders, and 4K upscaling.",
+      "i18n": {
+        "zh-CN": {
+          "title": "品牌定制画风 7 步法：多 Sref 叠加、Preview All 实时预览与 4K 放大"
+        },
+        "zh-TW": {
+          "title": "品牌定制畫風 7 步法：多 Sref 疊加、Preview All 即時預覽與 4K 放大"
+        },
+        "ja": {
+          "title": "ブランド独自スタイル7ステップ：複数Sref重ね掛け＆Preview All実演"
+        },
+        "ko": {
+          "title": "브랜드 커스텀 스타일 7단계: 멀티 Sref 조합 및 실시간 미리보기"
+        },
+        "es": {
+          "title": "Flujo de estilo de marca en 7 pasos: apilado multi-sref y vista previa"
+        },
+        "pt": {
+          "title": "Estilo de marca em 7 passos: combinação multi-sref e prévia ao vivo"
+        },
+        "de": {
+          "title": "Markenstil in 7 Schritten: Multi-Sref-Stacking & Live-Vorschau"
+        },
+        "fr": {
+          "title": "Style de marque en 7 étapes : empilement multi-sref et aperçu en direct"
+        },
+        "ru": {
+          "title": "Фирменный стиль за 7 шагов: стек multi-sref и живой предпросмотр"
+        },
+        "tr": {
+          "title": "7 Adımda Özel Marka Stili: Çoklu Sref Katmanlama ve Canlı Önizleme"
+        }
+      }
+    },
+    {
+      "id": "060-mj9-nb3-seedance25-cinematic-reel",
+      "title": "The Uncanny & The Sublime: Still-to-Cinema Cross-Model Reel Pipeline",
+      "category": "Dynamic & Motion Showcases",
+      "prompt": "Cross-Model Cinema Pipeline (Midjourney V9 → Nano Banana 3 → Seedance 2.5):\n1. Midjourney V9: Generate the hero keyframe — close-up dark-fantasy portrait of [MYTHIC SUBJECT], tactile organic horn and skin textures, shallow 85mm depth of field, overcast Nordic light --ar 16:9 --v 9\n2. Nano Banana 3: Derive a consistent multi-angle character sheet from the hero frame so side profiles, close-ups, and wide shots keep identical visual details.\n3. Seedance 2.5: Animate each angle with slow contemplative camera drift, subtle breathing motion, and atmospheric lighting transitions.",
+      "placeholders": [
+        "MYTHIC SUBJECT"
+      ],
+      "author_handle": "@_AtelierSG_",
+      "tweet_url": "https://x.com/_AtelierSG_/status/2131752432422007015",
+      "media_local": "assets/cases/060-mj9-nb3-seedance25-cinematic-reel.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-midjourney-v9-prompts/cases/060-mj9-nb3-seedance25-cinematic-reel.gif",
+      "likes": 180,
+      "views": 6793,
+      "added_at": "2026-12-16",
+      "model": "Midjourney V9",
+      "media_type": "gif",
+      "aspect_ratio": "16:9",
+      "notes": "End-to-end atmospheric short film pipeline: MJ V9 hero still, Nano Banana 3 multi-angle character consistency, and Seedance 2.5 cinematic motion.",
+      "i18n": {
+        "zh-CN": {
+          "title": "暗黑奇幻短片跨模型管线：MJ V9 静帧 → NB3 多角度一致 → Seedance 2.5 运镜"
+        },
+        "zh-TW": {
+          "title": "暗黑奇幻短片跨模型管線：MJ V9 靜幀 → NB3 多角度一致 → Seedance 2.5 運鏡"
+        },
+        "ja": {
+          "title": "ダークファンタジー映像パイプライン：MJ V9 → NB3 多角度統一 → Seedance 2.5"
+        },
+        "ko": {
+          "title": "다크 판타지 시네마 파이프라인: MJ V9 → NB3 다각도 시트 → Seedance 2.5"
+        },
+        "es": {
+          "title": "Flujo cinematográfico multimodelo: MJ V9 → NB3 multiángulo → Seedance 2.5"
+        },
+        "pt": {
+          "title": "Pipeline cinematográfico multimodelo: MJ V9 → NB3 multiângulo → Seedance 2.5"
+        },
+        "de": {
+          "title": "Cross-Model-Kino-Pipeline: MJ V9 → NB3 Multi-Angle → Seedance 2.5"
+        },
+        "fr": {
+          "title": "Pipeline cinéma multi-modèles : MJ V9 → NB3 multi-angles → Seedance 2.5"
+        },
+        "ru": {
+          "title": "Кросс-модельный кино-пайплайн: MJ V9 → NB3 ракурсы → Seedance 2.5"
+        },
+        "tr": {
+          "title": "Çoklu Model Sinema Hattı: MJ V9 → NB3 Çok Açılı Tutarlılık → Seedance 2.5"
+        }
+      }
     }
   ],
   "r2_cdn_base": "https://r2.nereo.io",
   "r2_prefix": "oss/awesome-midjourney-v9-prompts/cases",
-  "use_r2": false
+  "use_r2": false,
+  "promo_gif_url": "https://r2.nereo.io/oss/awesome-midjourney-v9-prompts/promo/showcase.gif",
+  "promo_mp4_url": "https://r2.nereo.io/oss/awesome-midjourney-v9-prompts/promo/showcase.mp4"
 }
