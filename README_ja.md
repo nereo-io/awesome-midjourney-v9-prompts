@@ -6,7 +6,7 @@ X コミュニティで話題の **Midjourney v9** プロンプトをプレビ�
 
 **[Nereo で Midjourney v9 をオンライン体験 →](https://www.nereo.io/ja/midjourney-v9?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)** · [Nereo AI 画像生成ワークスペースを開く](https://www.nereo.io/ja/text-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)
 
-**52** 件の厳選事例 · **7** カテゴリ · 更新日：**2026-12-15** · ライセンス：**CC BY 4.0**
+**53** 件の厳選事例 · **7** カテゴリ · 更新日：**2026-12-16** · ライセンス：**CC BY 4.0**
 
 ## 目次
 
@@ -14,7 +14,7 @@ X コミュニティで話題の **Midjourney v9** プロンプトをプレビ�
 - [プロンプト実例一覧](#プロンプト実例一覧)
   - [ポートレート・エディトリアル (7)](#ポートレートエディトリアル-7)
   - [コマーシャル写真 (5)](#コマーシャル写真-5)
-  - [シネマティック・SF (13)](#シネマティックsf-13)
+  - [シネマティック・SF (14)](#シネマティックsf-14)
   - [ポスター・タイポグラフィ (5)](#ポスタータイポグラフィ-5)
   - [キャラクター・コンセプトデザイン (6)](#キャラクターコンセプトデザイン-6)
   - [建築・インテリア空間 (5)](#建築インテリア空間-5)
@@ -194,7 +194,7 @@ Ethereal concept art, a floor-length gown floating unsupported in a shaft of col
 - **原作者:** [@MayorKingAI](https://x.com/MayorKingAI/status/2131746367852712434) · いいね：91 · 閲覧数：3,265
 - **[このプロンプトを Nereo で試す →](https://www.nereo.io/ja/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=043-sportswear-ukiyo-e-editorial-campaign)**
 
-### シネマティック・SF (13)
+### シネマティック・SF (14)
 
 #### 1. 1950年代 Super Panavision 70 カラー映画スチル
 
@@ -371,6 +371,20 @@ film still. Gravitational science fiction epic. {{SUBJECT}}, scientifically insp
 - **プレースホルダー:** `{{SUBJECT}}`
 - **原作者:** [@92digitalartArt](https://x.com/92digitalartArt/status/2132772244837330990) · いいね：23 · 閲覧数：679
 - **[このプロンプトを Nereo で試す →](https://www.nereo.io/ja/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=051-gravitational-scifi-epic-70mm-still)**
+
+#### 14. 1970年代修正主義西部劇 Panavision 35mm 映画スチル
+
+![1970年代修正主義西部劇 Panavision 35mm 映画スチル](assets/cases/053-1970s-revisionist-western-panavision-still.webp)
+
+**プロンプト:**
+
+```text
+film still. 1970s revisionist western. {{SUBJECT}}, historically authentic details, realistic skin and material textures, natural physical imperfections, authentic practical costumes, believable environmental details, ultra realistic photographic detail. Color palette: #382D22, #806344, #B8A06C, #777B59, #E3D4AF. Punchy analog contrast, deep tobacco-brown shadows, faded ochre and dusty olive midtones, warm sun-bleached ivory highlights, hard directional sunlight softened by airborne dust, restrained amber optical bloom, subtle photochemical halation, pronounced organic Kodak 5254 35mm film grain, authentic 1970s Panavision C-Series anamorphic lens character, gentle edge softness, natural optical depth of field, imperfect vintage optical rendering, authentic photochemical western film grading --v 9
+```
+
+- **プレースホルダー:** `{{SUBJECT}}`
+- **原作者:** [@92digitalartArt](https://x.com/92digitalartArt/status/2132943788930687284) · いいね：24 · 閲覧数：706
+- **[このプロンプトを Nereo で試す →](https://www.nereo.io/ja/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=053-1970s-revisionist-western-panavision-still)**
 
 ### ポスター・タイポグラフィ (5)
 

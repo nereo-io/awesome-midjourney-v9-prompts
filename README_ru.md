@@ -6,7 +6,7 @@
 
 **[Попробовать Midjourney v9 онлайн в Nereo →](https://www.nereo.io/ru/midjourney-v9?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)** · [Открыть генератор изображений Nereo](https://www.nereo.io/ru/text-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)
 
-**52** отобранных кейсов · **7** категорий · Обновлено: **2026-12-15** · Лицензия: **CC BY 4.0**
+**53** отобранных кейсов · **7** категорий · Обновлено: **2026-12-16** · Лицензия: **CC BY 4.0**
 
 ## Содержание
 
@@ -14,7 +14,7 @@
 - [Галерея промптов](#галерея-промптов)
   - [Портретная и журнальная съёмка (7)](#портретная-и-журнальная-съёмка-7)
   - [Коммерческая фотография (5)](#коммерческая-фотография-5)
-  - [Кинематографичные и Sci-Fi сцены (13)](#кинематографичные-и-sci-fi-сцены-13)
+  - [Кинематографичные и Sci-Fi сцены (14)](#кинематографичные-и-sci-fi-сцены-14)
   - [Постеры и типографика (5)](#постеры-и-типографика-5)
   - [Дизайн персонажей и концепт-арт (6)](#дизайн-персонажей-и-концепт-арт-6)
   - [Архитектура и интерьер (5)](#архитектура-и-интерьер-5)
@@ -194,7 +194,7 @@ Ethereal concept art, a floor-length gown floating unsupported in a shaft of col
 - **Автор оригинала:** [@MayorKingAI](https://x.com/MayorKingAI/status/2131746367852712434) · Лайки: 91 · Просмотры: 3,265
 - **[Запустить этот промпт в Nereo →](https://www.nereo.io/ru/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=043-sportswear-ukiyo-e-editorial-campaign)**
 
-### Кинематографичные и Sci-Fi сцены (13)
+### Кинематографичные и Sci-Fi сцены (14)
 
 #### 1. Кадр цветного кино 1950-х Super Panavision 70
 
@@ -371,6 +371,20 @@ film still. Gravitational science fiction epic. {{SUBJECT}}, scientifically insp
 - **Плейсхолдеры:** `{{SUBJECT}}`
 - **Автор оригинала:** [@92digitalartArt](https://x.com/92digitalartArt/status/2132772244837330990) · Лайки: 23 · Просмотры: 679
 - **[Запустить этот промпт в Nereo →](https://www.nereo.io/ru/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=051-gravitational-scifi-epic-70mm-still)**
+
+#### 14. Кадр ревизионистского вестерна 1970-х на плёнке Kodak 5254 (Panavision)
+
+![Кадр ревизионистского вестерна 1970-х на плёнке Kodak 5254 (Panavision)](assets/cases/053-1970s-revisionist-western-panavision-still.webp)
+
+**Промпт:**
+
+```text
+film still. 1970s revisionist western. {{SUBJECT}}, historically authentic details, realistic skin and material textures, natural physical imperfections, authentic practical costumes, believable environmental details, ultra realistic photographic detail. Color palette: #382D22, #806344, #B8A06C, #777B59, #E3D4AF. Punchy analog contrast, deep tobacco-brown shadows, faded ochre and dusty olive midtones, warm sun-bleached ivory highlights, hard directional sunlight softened by airborne dust, restrained amber optical bloom, subtle photochemical halation, pronounced organic Kodak 5254 35mm film grain, authentic 1970s Panavision C-Series anamorphic lens character, gentle edge softness, natural optical depth of field, imperfect vintage optical rendering, authentic photochemical western film grading --v 9
+```
+
+- **Плейсхолдеры:** `{{SUBJECT}}`
+- **Автор оригинала:** [@92digitalartArt](https://x.com/92digitalartArt/status/2132943788930687284) · Лайки: 24 · Просмотры: 706
+- **[Запустить этот промпт в Nereo →](https://www.nereo.io/ru/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=053-1970s-revisionist-western-panavision-still)**
 
 ### Постеры и типографика (5)
 

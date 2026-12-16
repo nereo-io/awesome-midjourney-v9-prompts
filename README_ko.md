@@ -6,7 +6,7 @@ X 커뮤니티에서 검증된 **Midjourney v9** 고퀄리티 프롬프트와 �
 
 **[Nereo에서 Midjourney v9 온라인 체험하기 →](https://www.nereo.io/ko/midjourney-v9?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)** · [Nereo AI 이미지 워크스페이스 열기](https://www.nereo.io/ko/text-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)
 
-총 **52**개 엄선 사례 · **7**개 카테고리 · 업데이트: **2026-12-15** · 라이선스: **CC BY 4.0**
+총 **53**개 엄선 사례 · **7**개 카테고리 · 업데이트: **2026-12-16** · 라이선스: **CC BY 4.0**
 
 ## 목차
 
@@ -14,7 +14,7 @@ X 커뮤니티에서 검증된 **Midjourney v9** 고퀄리티 프롬프트와 �
 - [엄선 프롬프트 갤러리](#엄선-프롬프트-갤러리)
   - [인물 & 에디토리얼 (7)](#인물-에디토리얼-7)
   - [상업 사진 (5)](#상업-사진-5)
-  - [시네마틱 & SF (13)](#시네마틱-sf-13)
+  - [시네마틱 & SF (14)](#시네마틱-sf-14)
   - [포스터 & 타이포그래피 (5)](#포스터-타이포그래피-5)
   - [캐릭터 & 콘셉트 디자인 (6)](#캐릭터-콘셉트-디자인-6)
   - [건축 & 인테리어 (5)](#건축-인테리어-5)
@@ -194,7 +194,7 @@ Ethereal concept art, a floor-length gown floating unsupported in a shaft of col
 - **원작자:** [@MayorKingAI](https://x.com/MayorKingAI/status/2131746367852712434) · 좋아요: 91 · 조회수: 3,265
 - **[Nereo에서 이 프롬프트 실행 →](https://www.nereo.io/ko/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=043-sportswear-ukiyo-e-editorial-campaign)**
 
-### 시네마틱 & SF (13)
+### 시네마틱 & SF (14)
 
 #### 1. 1950년대 슈퍼 파나비전 70 컬러 영화 스틸컷
 
@@ -371,6 +371,20 @@ film still. Gravitational science fiction epic. {{SUBJECT}}, scientifically insp
 - **치환 변수:** `{{SUBJECT}}`
 - **원작자:** [@92digitalartArt](https://x.com/92digitalartArt/status/2132772244837330990) · 좋아요: 23 · 조회수: 679
 - **[Nereo에서 이 프롬프트 실행 →](https://www.nereo.io/ko/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=051-gravitational-scifi-epic-70mm-still)**
+
+#### 14. 1970년대 수정주의 서부극 파나비전 35mm 영화 스틸
+
+![1970년대 수정주의 서부극 파나비전 35mm 영화 스틸](assets/cases/053-1970s-revisionist-western-panavision-still.webp)
+
+**프롬프트:**
+
+```text
+film still. 1970s revisionist western. {{SUBJECT}}, historically authentic details, realistic skin and material textures, natural physical imperfections, authentic practical costumes, believable environmental details, ultra realistic photographic detail. Color palette: #382D22, #806344, #B8A06C, #777B59, #E3D4AF. Punchy analog contrast, deep tobacco-brown shadows, faded ochre and dusty olive midtones, warm sun-bleached ivory highlights, hard directional sunlight softened by airborne dust, restrained amber optical bloom, subtle photochemical halation, pronounced organic Kodak 5254 35mm film grain, authentic 1970s Panavision C-Series anamorphic lens character, gentle edge softness, natural optical depth of field, imperfect vintage optical rendering, authentic photochemical western film grading --v 9
+```
+
+- **치환 변수:** `{{SUBJECT}}`
+- **원작자:** [@92digitalartArt](https://x.com/92digitalartArt/status/2132943788930687284) · 좋아요: 24 · 조회수: 706
+- **[Nereo에서 이 프롬프트 실행 →](https://www.nereo.io/ko/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=053-1970s-revisionist-western-panavision-still)**
 
 ### 포스터 & 타이포그래피 (5)
 

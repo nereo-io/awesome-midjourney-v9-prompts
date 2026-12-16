@@ -6,7 +6,7 @@ Colección curada de prompts de **Midjourney v9** con vistas previas reales, var
 
 **[Probar Midjourney v9 online en Nereo →](https://www.nereo.io/es/midjourney-v9?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)** · [Abrir el espacio de imágenes de Nereo](https://www.nereo.io/es/text-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)
 
-**52** casos curados en **7** categorías · Actualizado **2026-12-15** · Licencia: **CC BY 4.0**
+**53** casos curados en **7** categorías · Actualizado **2026-12-16** · Licencia: **CC BY 4.0**
 
 ## Tabla de Contenidos
 
@@ -14,7 +14,7 @@ Colección curada de prompts de **Midjourney v9** con vistas previas reales, var
 - [Galería de Prompts Curados](#galería-de-prompts-curados)
   - [Retrato y Editorial (7)](#retrato-y-editorial-7)
   - [Fotografía Comercial (5)](#fotografía-comercial-5)
-  - [Cinematográfico y Ciencia Ficción (13)](#cinematográfico-y-ciencia-ficción-13)
+  - [Cinematográfico y Ciencia Ficción (14)](#cinematográfico-y-ciencia-ficción-14)
   - [Póster y Tipografía (5)](#póster-y-tipografía-5)
   - [Diseño de Personajes y Concept Art (6)](#diseño-de-personajes-y-concept-art-6)
   - [Arquitectura e Interiores (5)](#arquitectura-e-interiores-5)
@@ -194,7 +194,7 @@ Ethereal concept art, a floor-length gown floating unsupported in a shaft of col
 - **Autor original:** [@MayorKingAI](https://x.com/MayorKingAI/status/2131746367852712434) · Me gusta: 91 · Vistas: 3,265
 - **[Probar este prompt en Nereo →](https://www.nereo.io/es/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=043-sportswear-ukiyo-e-editorial-campaign)**
 
-### Cinematográfico y Ciencia Ficción (13)
+### Cinematográfico y Ciencia Ficción (14)
 
 #### 1. Fotograma de Cine en Color Super Panavision 70 de los 50
 
@@ -371,6 +371,20 @@ film still. Gravitational science fiction epic. {{SUBJECT}}, scientifically insp
 - **Variables:** `{{SUBJECT}}`
 - **Autor original:** [@92digitalartArt](https://x.com/92digitalartArt/status/2132772244837330990) · Me gusta: 23 · Vistas: 679
 - **[Probar este prompt en Nereo →](https://www.nereo.io/es/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=051-gravitational-scifi-epic-70mm-still)**
+
+#### 14. Fotograma 35mm de wéstern revisionista de los años 70 (Panavision)
+
+![Fotograma 35mm de wéstern revisionista de los años 70 (Panavision)](assets/cases/053-1970s-revisionist-western-panavision-still.webp)
+
+**Prompt:**
+
+```text
+film still. 1970s revisionist western. {{SUBJECT}}, historically authentic details, realistic skin and material textures, natural physical imperfections, authentic practical costumes, believable environmental details, ultra realistic photographic detail. Color palette: #382D22, #806344, #B8A06C, #777B59, #E3D4AF. Punchy analog contrast, deep tobacco-brown shadows, faded ochre and dusty olive midtones, warm sun-bleached ivory highlights, hard directional sunlight softened by airborne dust, restrained amber optical bloom, subtle photochemical halation, pronounced organic Kodak 5254 35mm film grain, authentic 1970s Panavision C-Series anamorphic lens character, gentle edge softness, natural optical depth of field, imperfect vintage optical rendering, authentic photochemical western film grading --v 9
+```
+
+- **Variables:** `{{SUBJECT}}`
+- **Autor original:** [@92digitalartArt](https://x.com/92digitalartArt/status/2132943788930687284) · Me gusta: 24 · Vistas: 706
+- **[Probar este prompt en Nereo →](https://www.nereo.io/es/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=053-1970s-revisionist-western-panavision-still)**
 
 ### Póster y Tipografía (5)
 

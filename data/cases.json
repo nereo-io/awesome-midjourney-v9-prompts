@@ -2,7 +2,7 @@
   "version": 1,
   "model": "Midjourney V9",
   "repo_slug": "awesome-midjourney-v9-prompts",
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "count": 38,
   "cases": [
     {
@@ -2521,6 +2521,57 @@
         },
         "tr": {
           "title": "1990'lar Alternatif Çizgi Film İllüstrasyonu: Yağmurlu Tramvay ve Cep Kumu"
+        }
+      }
+    },
+    {
+      "id": "053-1970s-revisionist-western-panavision-still",
+      "title": "1970s Revisionist Western Panavision 35mm Film Still",
+      "category": "Cinematic & Sci-Fi",
+      "prompt": "film still. 1970s revisionist western. {{SUBJECT}}, historically authentic details, realistic skin and material textures, natural physical imperfections, authentic practical costumes, believable environmental details, ultra realistic photographic detail. Color palette: #382D22, #806344, #B8A06C, #777B59, #E3D4AF. Punchy analog contrast, deep tobacco-brown shadows, faded ochre and dusty olive midtones, warm sun-bleached ivory highlights, hard directional sunlight softened by airborne dust, restrained amber optical bloom, subtle photochemical halation, pronounced organic Kodak 5254 35mm film grain, authentic 1970s Panavision C-Series anamorphic lens character, gentle edge softness, natural optical depth of field, imperfect vintage optical rendering, authentic photochemical western film grading --v 9",
+      "placeholders": [
+        "SUBJECT"
+      ],
+      "author_handle": "@92digitalartArt",
+      "tweet_url": "https://x.com/92digitalartArt/status/2132943788930687284",
+      "media_local": "assets/cases/053-1970s-revisionist-western-panavision-still.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-midjourney-v9-prompts/cases/053-1970s-revisionist-western-panavision-still.webp",
+      "likes": 24,
+      "views": 706,
+      "added_at": "2026-12-16",
+      "model": "Midjourney V9",
+      "source_media_url": "https://pbs.twimg.com/media/HZmgvPlXAAAteRr.jpg",
+      "aspect_ratio": "16:9",
+      "i18n": {
+        "zh-CN": {
+          "title": "1970s 修正主义西部片 Panavision 35mm 胶片剧照"
+        },
+        "zh-TW": {
+          "title": "1970s 修正主義西部片 Panavision 35mm 膠片劇照"
+        },
+        "ja": {
+          "title": "1970年代修正主義西部劇 Panavision 35mm 映画スチル"
+        },
+        "ko": {
+          "title": "1970년대 수정주의 서부극 파나비전 35mm 영화 스틸"
+        },
+        "es": {
+          "title": "Fotograma 35mm de wéstern revisionista de los años 70 (Panavision)"
+        },
+        "pt": {
+          "title": "Cena 35mm de faroeste revisionista dos anos 70 (Panavision)"
+        },
+        "de": {
+          "title": "1970er Spätwestern Panavision 35mm Analog-Filmstill"
+        },
+        "fr": {
+          "title": "Image 35mm de western révisionniste des années 70 (Panavision)"
+        },
+        "ru": {
+          "title": "Кадр ревизионистского вестерна 1970-х на плёнке Kodak 5254 (Panavision)"
+        },
+        "tr": {
+          "title": "1970'ler Revizyonist Western Panavision 35mm Analog Film Karesi"
         }
       }
     }

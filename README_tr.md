@@ -6,7 +6,7 @@ X topluluğundan seçilmiş **Midjourney v9** istemleri, gerçek önizleme görs
 
 **[Midjourney v9 Modelini Nereo'da Çevrimiçi Dene →](https://www.nereo.io/tr/midjourney-v9?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)** · [Nereo Yapay Zeka Görsel Alanını Aç](https://www.nereo.io/tr/text-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)
 
-**7** kategoride **52** seçkin örnek · Güncelleme: **2026-12-15** · Lisans: **CC BY 4.0**
+**7** kategoride **53** seçkin örnek · Güncelleme: **2026-12-16** · Lisans: **CC BY 4.0**
 
 ## İçindekiler
 
@@ -14,7 +14,7 @@ X topluluğundan seçilmiş **Midjourney v9** istemleri, gerçek önizleme görs
 - [Seçkin İstem Galerisi](#seçkin-i̇stem-galerisi)
   - [Portre ve Editoryal (7)](#portre-ve-editoryal-7)
   - [Ticari Fotoğrafçılık (5)](#ticari-fotoğrafçılık-5)
-  - [Sinematik ve Bilim Kurgu (13)](#sinematik-ve-bilim-kurgu-13)
+  - [Sinematik ve Bilim Kurgu (14)](#sinematik-ve-bilim-kurgu-14)
   - [Poster ve Tipografi (5)](#poster-ve-tipografi-5)
   - [Karakter ve Konsept Tasarımı (6)](#karakter-ve-konsept-tasarımı-6)
   - [Mimari ve İç Mekan (5)](#mimari-ve-i̇ç-mekan-5)
@@ -194,7 +194,7 @@ Ethereal concept art, a floor-length gown floating unsupported in a shaft of col
 - **Orijinal Yazar:** [@MayorKingAI](https://x.com/MayorKingAI/status/2131746367852712434) · Beğeni: 91 · Görüntülenme: 3,265
 - **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=043-sportswear-ukiyo-e-editorial-campaign)**
 
-### Sinematik ve Bilim Kurgu (13)
+### Sinematik ve Bilim Kurgu (14)
 
 #### 1. 1950'ler Super Panavision 70 Renkli Sinema Karesi
 
@@ -371,6 +371,20 @@ film still. Gravitational science fiction epic. {{SUBJECT}}, scientifically insp
 - **Yer Tutucular:** `{{SUBJECT}}`
 - **Orijinal Yazar:** [@92digitalartArt](https://x.com/92digitalartArt/status/2132772244837330990) · Beğeni: 23 · Görüntülenme: 679
 - **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=051-gravitational-scifi-epic-70mm-still)**
+
+#### 14. 1970'ler Revizyonist Western Panavision 35mm Analog Film Karesi
+
+![1970'ler Revizyonist Western Panavision 35mm Analog Film Karesi](assets/cases/053-1970s-revisionist-western-panavision-still.webp)
+
+**İstem (Prompt):**
+
+```text
+film still. 1970s revisionist western. {{SUBJECT}}, historically authentic details, realistic skin and material textures, natural physical imperfections, authentic practical costumes, believable environmental details, ultra realistic photographic detail. Color palette: #382D22, #806344, #B8A06C, #777B59, #E3D4AF. Punchy analog contrast, deep tobacco-brown shadows, faded ochre and dusty olive midtones, warm sun-bleached ivory highlights, hard directional sunlight softened by airborne dust, restrained amber optical bloom, subtle photochemical halation, pronounced organic Kodak 5254 35mm film grain, authentic 1970s Panavision C-Series anamorphic lens character, gentle edge softness, natural optical depth of field, imperfect vintage optical rendering, authentic photochemical western film grading --v 9
+```
+
+- **Yer Tutucular:** `{{SUBJECT}}`
+- **Orijinal Yazar:** [@92digitalartArt](https://x.com/92digitalartArt/status/2132943788930687284) · Beğeni: 24 · Görüntülenme: 706
+- **[Bu istemi Nereo'da dene →](https://www.nereo.io/tr/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=053-1970s-revisionist-western-panavision-still)**
 
 ### Poster ve Tipografi (5)
 

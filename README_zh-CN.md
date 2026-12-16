@@ -6,7 +6,7 @@
 
 **[立即在 Nereo 在线体验 Midjourney v9 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)** · [打开 Nereo AI 生图工作台](https://www.nereo.io/zh/text-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)
 
-共收录 **52** 个精选案例 · 覆盖 **7** 个场景分类 · 更新日期：**2026-12-15** · 协议：**CC BY 4.0**
+共收录 **53** 个精选案例 · 覆盖 **7** 个场景分类 · 更新日期：**2026-12-16** · 协议：**CC BY 4.0**
 
 ## 目录导航
 
@@ -14,7 +14,7 @@
 - [精选提示词案例](#精选提示词案例)
   - [商业人像与杂志大片 (7)](#商业人像与杂志大片-7)
   - [商业与广告摄影 (5)](#商业与广告摄影-5)
-  - [电影感与科幻场景 (13)](#电影感与科幻场景-13)
+  - [电影感与科幻场景 (14)](#电影感与科幻场景-14)
   - [海报设计与字体排版 (5)](#海报设计与字体排版-5)
   - [角色与概念设计 (6)](#角色与概念设计-6)
   - [建筑与室内空间 (5)](#建筑与室内空间-5)
@@ -194,7 +194,7 @@ Ethereal concept art, a floor-length gown floating unsupported in a shaft of col
 - **原作者:** [@MayorKingAI](https://x.com/MayorKingAI/status/2131746367852712434) · 点赞：91 · 浏览：3,265
 - **[在 Nereo 试跑此提示词 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=043-sportswear-ukiyo-e-editorial-campaign)**
 
-### 电影感与科幻场景 (13)
+### 电影感与科幻场景 (14)
 
 #### 1. 1950年代 Super Panavision 70 胶片电影剧照模板
 
@@ -371,6 +371,20 @@ film still. Gravitational science fiction epic. {{SUBJECT}}, scientifically insp
 - **可替换变量:** `{{SUBJECT}}`
 - **原作者:** [@92digitalartArt](https://x.com/92digitalartArt/status/2132772244837330990) · 点赞：23 · 浏览：679
 - **[在 Nereo 试跑此提示词 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=051-gravitational-scifi-epic-70mm-still)**
+
+#### 14. 1970s 修正主义西部片 Panavision 35mm 胶片剧照
+
+![1970s 修正主义西部片 Panavision 35mm 胶片剧照](assets/cases/053-1970s-revisionist-western-panavision-still.webp)
+
+**提示词:**
+
+```text
+film still. 1970s revisionist western. {{SUBJECT}}, historically authentic details, realistic skin and material textures, natural physical imperfections, authentic practical costumes, believable environmental details, ultra realistic photographic detail. Color palette: #382D22, #806344, #B8A06C, #777B59, #E3D4AF. Punchy analog contrast, deep tobacco-brown shadows, faded ochre and dusty olive midtones, warm sun-bleached ivory highlights, hard directional sunlight softened by airborne dust, restrained amber optical bloom, subtle photochemical halation, pronounced organic Kodak 5254 35mm film grain, authentic 1970s Panavision C-Series anamorphic lens character, gentle edge softness, natural optical depth of field, imperfect vintage optical rendering, authentic photochemical western film grading --v 9
+```
+
+- **可替换变量:** `{{SUBJECT}}`
+- **原作者:** [@92digitalartArt](https://x.com/92digitalartArt/status/2132943788930687284) · 点赞：24 · 浏览：706
+- **[在 Nereo 试跑此提示词 →](https://www.nereo.io/zh/midjourney-v9?utm_source=github&utm_medium=case_cta&utm_campaign=oss_midjourney_v9&utm_content=053-1970s-revisionist-western-panavision-still)**
 
 ### 海报设计与字体排版 (5)
 

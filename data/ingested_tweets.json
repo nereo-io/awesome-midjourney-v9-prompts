@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T23:13:07Z",
+  "updated_at": "2026-12-16T03:05:57Z",
   "tweet_ids": [
     "2130098181669318937",
     "2130595815542468649",
@@ -360,7 +360,8 @@
     "2132772244837330990",
     "2132812939229122926",
     "2132813322785288687",
-    "2132865780232388913"
+    "2132865780232388913",
+    "2132943788930687284"
   ],
   "records": {
     "2131372089902825533": {
@@ -3919,6 +3920,13 @@
       "author_handle": "@tisch_eins",
       "tweet_url": "https://x.com/tisch_eins/status/2132732424417050679",
       "processed_at": "2026-12-15"
+    },
+    "2132943788930687284": {
+      "status": "accepted",
+      "case_id": "053-1970s-revisionist-western-panavision-still",
+      "author_handle": "@92digitalartArt",
+      "tweet_url": "https://x.com/92digitalartArt/status/2132943788930687284",
+      "processed_at": "2026-12-16"
     }
   }
 }
