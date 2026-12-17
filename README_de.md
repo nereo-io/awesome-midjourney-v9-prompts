@@ -17,7 +17,7 @@ Hochwertige **Midjourney v9**-Prompts aus der X-Community mit echten Vorschaubil
 
 **[Midjourney v9 online auf Nereo testen →](https://www.nereo.io/de/midjourney-v9?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)** · [Nereo KI-Bild-Workspace öffnen](https://www.nereo.io/de/text-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)
 
-**62** kuratierte Beispiele in **8** Kategorien · Stand: **2026-12-16** · Lizenz: **CC BY 4.0**
+**64** kuratierte Beispiele in **8** Kategorien · Stand: **2026-12-17** · Lizenz: **CC BY 4.0**
 
 <p align="center">
   <a href="https://www.nereo.io/de/midjourney-v9?utm_source=github&amp;utm_medium=readme_hero&amp;utm_campaign=oss_midjourney_v9"><img src="https://r2.nereo.io/oss/awesome-midjourney-v9-prompts/promo/showcase.gif" alt="Midjourney v9 curated showcase reel" width="760"></a>
@@ -56,13 +56,13 @@ Full agent setup & programmatic JSON guide: [`llms-install.md`](llms-install.md)
 - [Schnellstart](#schnellstart)
 - [Kuratierte Prompt-Galerie](#kuratierte-prompt-galerie)
   - [Animationen & Interaktive Workflows (GIF) (6)](#animationen-interaktive-workflows-gif-6)
-  - [Porträt & Editorial (7)](#porträt-editorial-7)
+  - [Porträt & Editorial (8)](#porträt-editorial-8)
   - [Werbefotografie (5)](#werbefotografie-5)
   - [Filmisch & Sci-Fi (16)](#filmisch-sci-fi-16)
   - [Poster & Typografie (5)](#poster-typografie-5)
   - [Charakter- & Konzeptdesign (6)](#charakter-konzeptdesign-6)
   - [Architektur & Innenarchitektur (5)](#architektur-innenarchitektur-5)
-  - [Stilisierte Illustration (12)](#stilisierte-illustration-12)
+  - [Stilisierte Illustration (13)](#stilisierte-illustration-13)
 - [Mitwirken](#mitwirken)
 - [Credits & Urhebernennung](#credits-urhebernennung)
 - [Lizenz](#lizenz)
@@ -203,7 +203,7 @@ Cross-Model Cinema Pipeline (Midjourney V9 → Nano Banana 3 → Seedance 2.5):
 </tr>
 </table>
 
-### Porträt & Editorial (7)
+### Porträt & Editorial (8)
 
 <table>
 <tr>
@@ -308,7 +308,19 @@ Street photography in {{CITY}}, fashion, {{LANDMARK}} illusory --v 9
 
 </details>
 </td>
-<td width="50%" valign="top"></td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/de/midjourney-v9?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_midjourney_v9&amp;utm_content=064-gravitygrief-dramatic-sref-portrait"><img src="assets/cases/064-gravitygrief-dramatic-sref-portrait.webp" alt="Theatralisches Chiaroscuro-Porträt mit Fantasie-Token &amp; --sref 1065110535" width="100%"></a><br>
+<strong>8. Theatralisches Chiaroscuro-Porträt mit Fantasie-Token &amp; --sref 1065110535</strong><br>
+<sub><a href="https://x.com/umesh_ai/status/2133143558182105571">@umesh_ai</a> · Likes: 22 · Aufrufe: 1,213 · <a href="https://www.nereo.io/de/midjourney-v9?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_midjourney_v9&amp;utm_content=064-gravitygrief-dramatic-sref-portrait"><strong>Diesen Prompt auf Nereo testen →</strong></a></sub>
+
+<details><summary>Prompt</summary>
+
+```text
+gravitygrief, pensive, drama, theatrics, --chaos 50 --ar 3:4 --exp 10 --raw --sref 1065110535 --sw 500 --stylize 500 --hd --v 9
+```
+
+</details>
+</td>
 </tr>
 </table>
 
@@ -885,7 +897,7 @@ An open petrol-blue travelling trunk containing a complete gothic seaside hotel,
 </tr>
 </table>
 
-### Stilisierte Illustration (12)
+### Stilisierte Illustration (13)
 
 <table>
 <tr>
@@ -1065,6 +1077,24 @@ Mika, a 39-year-old railway porter with a short silver undercut, a long navy coa
 
 </details>
 </td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/de/midjourney-v9?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_midjourney_v9&amp;utm_content=063-1990s-epic-fantasy-anime-film-still"><img src="assets/cases/063-1990s-epic-fantasy-anime-film-still.webp" alt="90er Epic-Fantasy-Anime-Filmstill: Cel-Shading &amp; Gouache-Kulissen" width="100%"></a><br>
+<strong>13. 90er Epic-Fantasy-Anime-Filmstill: Cel-Shading &amp; Gouache-Kulissen</strong><br>
+<sub><a href="https://x.com/92digitalartArt/status/2133248862861095342">@92digitalartArt</a> · Likes: 24 · Aufrufe: 581 · <a href="https://www.nereo.io/de/midjourney-v9?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_midjourney_v9&amp;utm_content=063-1990s-epic-fantasy-anime-film-still"><strong>Diesen Prompt auf Nereo testen →</strong></a></sub>
+
+<details><summary>Prompt</summary>
+
+**Platzhalter:** `{{YOUR_SUBJECT}}`
+
+```text
+anime film still. epic medieval fantasy adventure. {{YOUR_SUBJECT}}, detailed hand-painted background, iconic 1990s anime aesthetic. The palette is #202B25, #526348, #A49A76, #C18B4D, #E9DFC5. Majestic cinematic contrast, deep charcoal-green shadows, muted olive and weathered stone midtones, antique amber accents, luminous ivory highlights, rich traditional cel shading with soft gradients, refined clean line art, expressive anime character designs, monumental hand-painted gouache backgrounds, delicate atmospheric optical bloom, subtle golden halation, organic 35mm film grain, natural colors, dramatic directional cinematic lighting, immersive atmospheric depth, profound emotional storytelling, nostalgic high-budget 1990s anime feature film feeling --ar 16:9 --v 9
+```
+
+</details>
+</td>
+<td width="50%" valign="top"></td>
 </tr>
 </table>
 

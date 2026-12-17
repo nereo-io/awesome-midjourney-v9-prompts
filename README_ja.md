@@ -17,7 +17,7 @@ X コミュニティで話題の **Midjourney v9** プロンプトをプレビ�
 
 **[Nereo で Midjourney v9 をオンライン体験 →](https://www.nereo.io/ja/midjourney-v9?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)** · [Nereo AI 画像生成ワークスペースを開く](https://www.nereo.io/ja/text-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)
 
-**62** 件の厳選事例 · **8** カテゴリ · 更新日：**2026-12-16** · ライセンス：**CC BY 4.0**
+**64** 件の厳選事例 · **8** カテゴリ · 更新日：**2026-12-17** · ライセンス：**CC BY 4.0**
 
 <p align="center">
   <a href="https://www.nereo.io/ja/midjourney-v9?utm_source=github&amp;utm_medium=readme_hero&amp;utm_campaign=oss_midjourney_v9"><img src="https://r2.nereo.io/oss/awesome-midjourney-v9-prompts/promo/showcase.gif" alt="Midjourney v9 curated showcase reel" width="760"></a>
@@ -56,13 +56,13 @@ Full agent setup & programmatic JSON guide: [`llms-install.md`](llms-install.md)
 - [クイックスタート](#クイックスタート)
 - [プロンプト実例一覧](#プロンプト実例一覧)
   - [アニメーション・ワークフロー実例 (GIF) (6)](#アニメーションワークフロー実例-gif-6)
-  - [ポートレート・エディトリアル (7)](#ポートレートエディトリアル-7)
+  - [ポートレート・エディトリアル (8)](#ポートレートエディトリアル-8)
   - [コマーシャル写真 (5)](#コマーシャル写真-5)
   - [シネマティック・SF (16)](#シネマティックsf-16)
   - [ポスター・タイポグラフィ (5)](#ポスタータイポグラフィ-5)
   - [キャラクター・コンセプトデザイン (6)](#キャラクターコンセプトデザイン-6)
   - [建築・インテリア空間 (5)](#建築インテリア空間-5)
-  - [スタイライズドイラスト (12)](#スタイライズドイラスト-12)
+  - [スタイライズドイラスト (13)](#スタイライズドイラスト-13)
 - [コントリビューション](#コントリビューション)
 - [クレジット・帰属表記](#クレジット帰属表記)
 - [ライセンス](#ライセンス)
@@ -203,7 +203,7 @@ Cross-Model Cinema Pipeline (Midjourney V9 → Nano Banana 3 → Seedance 2.5):
 </tr>
 </table>
 
-### ポートレート・エディトリアル (7)
+### ポートレート・エディトリアル (8)
 
 <table>
 <tr>
@@ -308,7 +308,19 @@ Street photography in {{CITY}}, fashion, {{LANDMARK}} illusory --v 9
 
 </details>
 </td>
-<td width="50%" valign="top"></td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/ja/midjourney-v9?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_midjourney_v9&amp;utm_content=064-gravitygrief-dramatic-sref-portrait"><img src="assets/cases/064-gravitygrief-dramatic-sref-portrait.webp" alt="演劇的キアロスクーロ肖像：造語トークン＆--sref 1065110535高精細描写" width="100%"></a><br>
+<strong>8. 演劇的キアロスクーロ肖像：造語トークン＆--sref 1065110535高精細描写</strong><br>
+<sub><a href="https://x.com/umesh_ai/status/2133143558182105571">@umesh_ai</a> · いいね：22 · 閲覧数：1,213 · <a href="https://www.nereo.io/ja/midjourney-v9?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_midjourney_v9&amp;utm_content=064-gravitygrief-dramatic-sref-portrait"><strong>このプロンプトを Nereo で試す →</strong></a></sub>
+
+<details><summary>プロンプト</summary>
+
+```text
+gravitygrief, pensive, drama, theatrics, --chaos 50 --ar 3:4 --exp 10 --raw --sref 1065110535 --sw 500 --stylize 500 --hd --v 9
+```
+
+</details>
+</td>
 </tr>
 </table>
 
@@ -885,7 +897,7 @@ An open petrol-blue travelling trunk containing a complete gothic seaside hotel,
 </tr>
 </table>
 
-### スタイライズドイラスト (12)
+### スタイライズドイラスト (13)
 
 <table>
 <tr>
@@ -1065,6 +1077,24 @@ Mika, a 39-year-old railway porter with a short silver undercut, a long navy coa
 
 </details>
 </td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/ja/midjourney-v9?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_midjourney_v9&amp;utm_content=063-1990s-epic-fantasy-anime-film-still"><img src="assets/cases/063-1990s-epic-fantasy-anime-film-still.webp" alt="90年代壮大ファンタジー劇場版アニメフレーム：セル画＆ガッシュ背景" width="100%"></a><br>
+<strong>13. 90年代壮大ファンタジー劇場版アニメフレーム：セル画＆ガッシュ背景</strong><br>
+<sub><a href="https://x.com/92digitalartArt/status/2133248862861095342">@92digitalartArt</a> · いいね：24 · 閲覧数：581 · <a href="https://www.nereo.io/ja/midjourney-v9?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_midjourney_v9&amp;utm_content=063-1990s-epic-fantasy-anime-film-still"><strong>このプロンプトを Nereo で試す →</strong></a></sub>
+
+<details><summary>プロンプト</summary>
+
+**プレースホルダー:** `{{YOUR_SUBJECT}}`
+
+```text
+anime film still. epic medieval fantasy adventure. {{YOUR_SUBJECT}}, detailed hand-painted background, iconic 1990s anime aesthetic. The palette is #202B25, #526348, #A49A76, #C18B4D, #E9DFC5. Majestic cinematic contrast, deep charcoal-green shadows, muted olive and weathered stone midtones, antique amber accents, luminous ivory highlights, rich traditional cel shading with soft gradients, refined clean line art, expressive anime character designs, monumental hand-painted gouache backgrounds, delicate atmospheric optical bloom, subtle golden halation, organic 35mm film grain, natural colors, dramatic directional cinematic lighting, immersive atmospheric depth, profound emotional storytelling, nostalgic high-budget 1990s anime feature film feeling --ar 16:9 --v 9
+```
+
+</details>
+</td>
+<td width="50%" valign="top"></td>
 </tr>
 </table>
 

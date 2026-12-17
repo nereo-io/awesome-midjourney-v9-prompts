@@ -17,7 +17,7 @@ X 커뮤니티에서 검증된 **Midjourney v9** 고퀄리티 프롬프트와 �
 
 **[Nereo에서 Midjourney v9 온라인 체험하기 →](https://www.nereo.io/ko/midjourney-v9?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)** · [Nereo AI 이미지 워크스페이스 열기](https://www.nereo.io/ko/text-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)
 
-총 **62**개 엄선 사례 · **8**개 카테고리 · 업데이트: **2026-12-16** · 라이선스: **CC BY 4.0**
+총 **64**개 엄선 사례 · **8**개 카테고리 · 업데이트: **2026-12-17** · 라이선스: **CC BY 4.0**
 
 <p align="center">
   <a href="https://www.nereo.io/ko/midjourney-v9?utm_source=github&amp;utm_medium=readme_hero&amp;utm_campaign=oss_midjourney_v9"><img src="https://r2.nereo.io/oss/awesome-midjourney-v9-prompts/promo/showcase.gif" alt="Midjourney v9 curated showcase reel" width="760"></a>
@@ -56,13 +56,13 @@ Full agent setup & programmatic JSON guide: [`llms-install.md`](llms-install.md)
 - [빠른 시작](#빠른-시작)
 - [엄선 프롬프트 갤러리](#엄선-프롬프트-갤러리)
   - [동적 모션 & 워크플로 데모 (GIF) (6)](#동적-모션-워크플로-데모-gif-6)
-  - [인물 & 에디토리얼 (7)](#인물-에디토리얼-7)
+  - [인물 & 에디토리얼 (8)](#인물-에디토리얼-8)
   - [상업 사진 (5)](#상업-사진-5)
   - [시네마틱 & SF (16)](#시네마틱-sf-16)
   - [포스터 & 타이포그래피 (5)](#포스터-타이포그래피-5)
   - [캐릭터 & 콘셉트 디자인 (6)](#캐릭터-콘셉트-디자인-6)
   - [건축 & 인테리어 (5)](#건축-인테리어-5)
-  - [스타일화 일러스트레이션 (12)](#스타일화-일러스트레이션-12)
+  - [스타일화 일러스트레이션 (13)](#스타일화-일러스트레이션-13)
 - [기여하기](#기여하기)
 - [크레딧 및 출처](#크레딧-및-출처)
 - [라이선스](#라이선스)
@@ -203,7 +203,7 @@ Cross-Model Cinema Pipeline (Midjourney V9 → Nano Banana 3 → Seedance 2.5):
 </tr>
 </table>
 
-### 인물 & 에디토리얼 (7)
+### 인물 & 에디토리얼 (8)
 
 <table>
 <tr>
@@ -308,7 +308,19 @@ Street photography in {{CITY}}, fashion, {{LANDMARK}} illusory --v 9
 
 </details>
 </td>
-<td width="50%" valign="top"></td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/ko/midjourney-v9?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_midjourney_v9&amp;utm_content=064-gravitygrief-dramatic-sref-portrait"><img src="assets/cases/064-gravitygrief-dramatic-sref-portrait.webp" alt="극적 명암 클로즈업 인물화: 가상 토큰 + --sref 1065110535 RAW 질감" width="100%"></a><br>
+<strong>8. 극적 명암 클로즈업 인물화: 가상 토큰 + --sref 1065110535 RAW 질감</strong><br>
+<sub><a href="https://x.com/umesh_ai/status/2133143558182105571">@umesh_ai</a> · 좋아요: 22 · 조회수: 1,213 · <a href="https://www.nereo.io/ko/midjourney-v9?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_midjourney_v9&amp;utm_content=064-gravitygrief-dramatic-sref-portrait"><strong>Nereo에서 이 프롬프트 실행 →</strong></a></sub>
+
+<details><summary>프롬프트</summary>
+
+```text
+gravitygrief, pensive, drama, theatrics, --chaos 50 --ar 3:4 --exp 10 --raw --sref 1065110535 --sw 500 --stylize 500 --hd --v 9
+```
+
+</details>
+</td>
 </tr>
 </table>
 
@@ -885,7 +897,7 @@ An open petrol-blue travelling trunk containing a complete gothic seaside hotel,
 </tr>
 </table>
 
-### 스타일화 일러스트레이션 (12)
+### 스타일화 일러스트레이션 (13)
 
 <table>
 <tr>
@@ -1065,6 +1077,24 @@ Mika, a 39-year-old railway porter with a short silver undercut, a long navy coa
 
 </details>
 </td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/ko/midjourney-v9?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_midjourney_v9&amp;utm_content=063-1990s-epic-fantasy-anime-film-still"><img src="assets/cases/063-1990s-epic-fantasy-anime-film-still.webp" alt="1990년대 에픽 판타지 극장판 애니메이션 프레임: 셀 채색 &amp; 과슈 배경" width="100%"></a><br>
+<strong>13. 1990년대 에픽 판타지 극장판 애니메이션 프레임: 셀 채색 &amp; 과슈 배경</strong><br>
+<sub><a href="https://x.com/92digitalartArt/status/2133248862861095342">@92digitalartArt</a> · 좋아요: 24 · 조회수: 581 · <a href="https://www.nereo.io/ko/midjourney-v9?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_midjourney_v9&amp;utm_content=063-1990s-epic-fantasy-anime-film-still"><strong>Nereo에서 이 프롬프트 실행 →</strong></a></sub>
+
+<details><summary>프롬프트</summary>
+
+**치환 변수:** `{{YOUR_SUBJECT}}`
+
+```text
+anime film still. epic medieval fantasy adventure. {{YOUR_SUBJECT}}, detailed hand-painted background, iconic 1990s anime aesthetic. The palette is #202B25, #526348, #A49A76, #C18B4D, #E9DFC5. Majestic cinematic contrast, deep charcoal-green shadows, muted olive and weathered stone midtones, antique amber accents, luminous ivory highlights, rich traditional cel shading with soft gradients, refined clean line art, expressive anime character designs, monumental hand-painted gouache backgrounds, delicate atmospheric optical bloom, subtle golden halation, organic 35mm film grain, natural colors, dramatic directional cinematic lighting, immersive atmospheric depth, profound emotional storytelling, nostalgic high-budget 1990s anime feature film feeling --ar 16:9 --v 9
+```
+
+</details>
+</td>
+<td width="50%" valign="top"></td>
 </tr>
 </table>
 

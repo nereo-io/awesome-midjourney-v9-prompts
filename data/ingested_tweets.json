@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T19:03:06Z",
+  "updated_at": "2026-12-17T01:10:13Z",
   "tweet_ids": [
     "2130098181669318937",
     "2130595815542468649",
@@ -368,9 +368,14 @@
     "2132913601962783074",
     "2132923200673546520",
     "2132943788930687284",
+    "2132989084448772393",
+    "2133094787976933386",
     "2133132530425458844",
     "2133139908583698711",
-    "2133207319458533459"
+    "2133143558182105571",
+    "2133207319458533459",
+    "2133225251567997310",
+    "2133248862861095342"
   ],
   "records": {
     "2131372089902825533": {
@@ -3999,6 +4004,35 @@
       "author_handle": "@92digitalartArt",
       "tweet_url": "https://x.com/92digitalartArt/status/2133207319458533459",
       "processed_at": "2026-12-16"
+    },
+    "2133225251567997310": {
+      "status": "rejected",
+      "reason": "no_prompt_in_text_or_thread",
+      "processed_at": "2026-12-16"
+    },
+    "2133248862861095342": {
+      "status": "accepted",
+      "case_id": "063-1990s-epic-fantasy-anime-film-still",
+      "author_handle": "@92digitalartArt",
+      "tweet_url": "https://x.com/92digitalartArt/status/2133248862861095342",
+      "processed_at": "2026-12-17"
+    },
+    "2133143558182105571": {
+      "status": "accepted",
+      "case_id": "064-gravitygrief-dramatic-sref-portrait",
+      "author_handle": "@umesh_ai",
+      "tweet_url": "https://x.com/umesh_ai/status/2133143558182105571",
+      "processed_at": "2026-12-17"
+    },
+    "2132989084448772393": {
+      "status": "rejected",
+      "reason": "seedance_video_prompt_not_mj9_image_prompt",
+      "processed_at": "2026-12-17"
+    },
+    "2133094787976933386": {
+      "status": "rejected",
+      "reason": "seedance_video_prompt_not_mj9_image_prompt",
+      "processed_at": "2026-12-17"
     }
   }
 }

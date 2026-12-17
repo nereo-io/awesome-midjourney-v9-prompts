@@ -2,8 +2,8 @@
   "version": 1,
   "model": "Midjourney V9",
   "repo_slug": "awesome-midjourney-v9-prompts",
-  "updated_at": "2026-12-16",
-  "count": 62,
+  "updated_at": "2026-12-17",
+  "count": 64,
   "cases": [
     {
       "id": "001-90s-tennis-club-editorial",
@@ -3040,6 +3040,108 @@
         },
         "tr": {
           "title": "1980'ler Arkeolojik Macera Film Karesi: Kodak 5247 ve Panavision Anamorfik"
+        }
+      }
+    },
+    {
+      "id": "063-1990s-epic-fantasy-anime-film-still",
+      "title": "1990s Epic Medieval Fantasy Anime Feature Film Still (Cel & Gouache)",
+      "category": "Stylized Illustration",
+      "prompt": "anime film still. epic medieval fantasy adventure. {{YOUR_SUBJECT}}, detailed hand-painted background, iconic 1990s anime aesthetic. The palette is #202B25, #526348, #A49A76, #C18B4D, #E9DFC5. Majestic cinematic contrast, deep charcoal-green shadows, muted olive and weathered stone midtones, antique amber accents, luminous ivory highlights, rich traditional cel shading with soft gradients, refined clean line art, expressive anime character designs, monumental hand-painted gouache backgrounds, delicate atmospheric optical bloom, subtle golden halation, organic 35mm film grain, natural colors, dramatic directional cinematic lighting, immersive atmospheric depth, profound emotional storytelling, nostalgic high-budget 1990s anime feature film feeling --ar 16:9 --v 9",
+      "placeholders": [
+        "YOUR_SUBJECT"
+      ],
+      "author_handle": "@92digitalartArt",
+      "tweet_url": "https://x.com/92digitalartArt/status/2133248862861095342",
+      "media_local": "assets/cases/063-1990s-epic-fantasy-anime-film-still.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-midjourney-v9-prompts/cases/063-1990s-epic-fantasy-anime-film-still.webp",
+      "likes": 24,
+      "views": 581,
+      "added_at": "2026-12-17",
+      "model": "Midjourney V9",
+      "source_media_url": "https://pbs.twimg.com/media/HZrSW3PWcAA3u-7.jpg",
+      "aspect_ratio": "16:9",
+      "notes": "Traditional 1990s theatrical fantasy anime recipe pairing a 5-hex earthy gold/olive palette with cel shading, gouache backdrops, and 35mm halation.",
+      "i18n": {
+        "zh-CN": {
+          "title": "90 年代史诗奇幻剧场版动画帧：赛璐珞手绘与水粉宏大背景"
+        },
+        "zh-TW": {
+          "title": "90 年代史詩奇幻劇場版動畫幀：賽璐珞手繪與水粉宏大背景"
+        },
+        "ja": {
+          "title": "90年代壮大ファンタジー劇場版アニメフレーム：セル画＆ガッシュ背景"
+        },
+        "ko": {
+          "title": "1990년대 에픽 판타지 극장판 애니메이션 프레임: 셀 채색 & 과슈 배경"
+        },
+        "es": {
+          "title": "Fotograma anime de fantasía épica de los 90: cel shading y fondos gouache"
+        },
+        "pt": {
+          "title": "Quadro de anime fantasia épica dos anos 90: cel shading e cenários gouache"
+        },
+        "de": {
+          "title": "90er Epic-Fantasy-Anime-Filmstill: Cel-Shading & Gouache-Kulissen"
+        },
+        "fr": {
+          "title": "Image d'anime fantasy épique années 90 : celluloïd et décors gouache"
+        },
+        "ru": {
+          "title": "Кадр эпического фэнтези-аниме 90-х: цел-шейдинг и гуашевые фоны"
+        },
+        "tr": {
+          "title": "1990'lar Epik Fantastik Anime Film Karesi: Cel Boyama ve Guaj Arka Plan"
+        }
+      }
+    },
+    {
+      "id": "064-gravitygrief-dramatic-sref-portrait",
+      "title": "Theatrical Chiaroscuro Portrait with Imaginary Token & Sref 1065110535",
+      "category": "Portrait & Editorial",
+      "prompt": "gravitygrief, pensive, drama, theatrics, --chaos 50 --ar 3:4 --exp 10 --raw --sref 1065110535 --sw 500 --stylize 500 --hd --v 9",
+      "placeholders": [],
+      "author_handle": "@umesh_ai",
+      "tweet_url": "https://x.com/umesh_ai/status/2133143558182105571",
+      "media_local": "assets/cases/064-gravitygrief-dramatic-sref-portrait.webp",
+      "media_r2": "https://r2.nereo.io/oss/awesome-midjourney-v9-prompts/cases/064-gravitygrief-dramatic-sref-portrait.webp",
+      "likes": 22,
+      "views": 1213,
+      "added_at": "2026-12-17",
+      "model": "Midjourney V9",
+      "source_media_url": "https://pbs.twimg.com/media/HZpx6ecbUAAivBp.jpg",
+      "aspect_ratio": "3:4",
+      "notes": "Demonstrates Midjourney V9 --raw --hd with an imaginary mood token ('gravitygrief'), high --chaos 50, and style reference --sref 1065110535 --sw 500.",
+      "i18n": {
+        "zh-CN": {
+          "title": "戏剧明暗肖像特写：抽象情绪词 + --sref 1065110535 原生胶片肌理"
+        },
+        "zh-TW": {
+          "title": "戲劇明暗肖像特寫：抽象情緒詞 + --sref 1065110535 原生底片肌理"
+        },
+        "ja": {
+          "title": "演劇的キアロスクーロ肖像：造語トークン＆--sref 1065110535高精細描写"
+        },
+        "ko": {
+          "title": "극적 명암 클로즈업 인물화: 가상 토큰 + --sref 1065110535 RAW 질감"
+        },
+        "es": {
+          "title": "Retrato claroscuro teatral con token imaginario y --sref 1065110535"
+        },
+        "pt": {
+          "title": "Retrato chiaroscuro teatral com token imaginário e --sref 1065110535"
+        },
+        "de": {
+          "title": "Theatralisches Chiaroscuro-Porträt mit Fantasie-Token & --sref 1065110535"
+        },
+        "fr": {
+          "title": "Portrait clair-obscur théâtral avec token imaginaire et --sref 1065110535"
+        },
+        "ru": {
+          "title": "Театральный портрет кьяроскуро с абстрактным токеном и --sref 1065110535"
+        },
+        "tr": {
+          "title": "Teatral Chiaroscuro Portre: Hayali Token ve --sref 1065110535"
         }
       }
     }

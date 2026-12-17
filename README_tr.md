@@ -17,7 +17,7 @@ X topluluğundan seçilmiş **Midjourney v9** istemleri, gerçek önizleme görs
 
 **[Midjourney v9 Modelini Nereo'da Çevrimiçi Dene →](https://www.nereo.io/tr/midjourney-v9?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)** · [Nereo Yapay Zeka Görsel Alanını Aç](https://www.nereo.io/tr/text-to-image?utm_source=github&utm_medium=readme_hero&utm_campaign=oss_midjourney_v9)
 
-**8** kategoride **62** seçkin örnek · Güncelleme: **2026-12-16** · Lisans: **CC BY 4.0**
+**8** kategoride **64** seçkin örnek · Güncelleme: **2026-12-17** · Lisans: **CC BY 4.0**
 
 <p align="center">
   <a href="https://www.nereo.io/tr/midjourney-v9?utm_source=github&amp;utm_medium=readme_hero&amp;utm_campaign=oss_midjourney_v9"><img src="https://r2.nereo.io/oss/awesome-midjourney-v9-prompts/promo/showcase.gif" alt="Midjourney v9 curated showcase reel" width="760"></a>
@@ -56,13 +56,13 @@ Full agent setup & programmatic JSON guide: [`llms-install.md`](llms-install.md)
 - [Hızlı Başlangıç](#hızlı-başlangıç)
 - [Seçkin İstem Galerisi](#seçkin-i̇stem-galerisi)
   - [Animasyonlar ve İnteraktif İş Akışları (GIF) (6)](#animasyonlar-ve-i̇nteraktif-i̇ş-akışları-gif-6)
-  - [Portre ve Editoryal (7)](#portre-ve-editoryal-7)
+  - [Portre ve Editoryal (8)](#portre-ve-editoryal-8)
   - [Ticari Fotoğrafçılık (5)](#ticari-fotoğrafçılık-5)
   - [Sinematik ve Bilim Kurgu (16)](#sinematik-ve-bilim-kurgu-16)
   - [Poster ve Tipografi (5)](#poster-ve-tipografi-5)
   - [Karakter ve Konsept Tasarımı (6)](#karakter-ve-konsept-tasarımı-6)
   - [Mimari ve İç Mekan (5)](#mimari-ve-i̇ç-mekan-5)
-  - [Stilize İllüstrasyon (12)](#stilize-i̇llüstrasyon-12)
+  - [Stilize İllüstrasyon (13)](#stilize-i̇llüstrasyon-13)
 - [Katkıda Bulunma](#katkıda-bulunma)
 - [Kaynaklar ve Atıf](#kaynaklar-ve-atıf)
 - [Lisans](#lisans)
@@ -203,7 +203,7 @@ Cross-Model Cinema Pipeline (Midjourney V9 → Nano Banana 3 → Seedance 2.5):
 </tr>
 </table>
 
-### Portre ve Editoryal (7)
+### Portre ve Editoryal (8)
 
 <table>
 <tr>
@@ -308,7 +308,19 @@ Street photography in {{CITY}}, fashion, {{LANDMARK}} illusory --v 9
 
 </details>
 </td>
-<td width="50%" valign="top"></td>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/tr/midjourney-v9?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_midjourney_v9&amp;utm_content=064-gravitygrief-dramatic-sref-portrait"><img src="assets/cases/064-gravitygrief-dramatic-sref-portrait.webp" alt="Teatral Chiaroscuro Portre: Hayali Token ve --sref 1065110535" width="100%"></a><br>
+<strong>8. Teatral Chiaroscuro Portre: Hayali Token ve --sref 1065110535</strong><br>
+<sub><a href="https://x.com/umesh_ai/status/2133143558182105571">@umesh_ai</a> · Beğeni: 22 · Görüntülenme: 1,213 · <a href="https://www.nereo.io/tr/midjourney-v9?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_midjourney_v9&amp;utm_content=064-gravitygrief-dramatic-sref-portrait"><strong>Bu istemi Nereo'da dene →</strong></a></sub>
+
+<details><summary>İstem (Prompt)</summary>
+
+```text
+gravitygrief, pensive, drama, theatrics, --chaos 50 --ar 3:4 --exp 10 --raw --sref 1065110535 --sw 500 --stylize 500 --hd --v 9
+```
+
+</details>
+</td>
 </tr>
 </table>
 
@@ -885,7 +897,7 @@ An open petrol-blue travelling trunk containing a complete gothic seaside hotel,
 </tr>
 </table>
 
-### Stilize İllüstrasyon (12)
+### Stilize İllüstrasyon (13)
 
 <table>
 <tr>
@@ -1065,6 +1077,24 @@ Mika, a 39-year-old railway porter with a short silver undercut, a long navy coa
 
 </details>
 </td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nereo.io/tr/midjourney-v9?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_midjourney_v9&amp;utm_content=063-1990s-epic-fantasy-anime-film-still"><img src="assets/cases/063-1990s-epic-fantasy-anime-film-still.webp" alt="1990'lar Epik Fantastik Anime Film Karesi: Cel Boyama ve Guaj Arka Plan" width="100%"></a><br>
+<strong>13. 1990'lar Epik Fantastik Anime Film Karesi: Cel Boyama ve Guaj Arka Plan</strong><br>
+<sub><a href="https://x.com/92digitalartArt/status/2133248862861095342">@92digitalartArt</a> · Beğeni: 24 · Görüntülenme: 581 · <a href="https://www.nereo.io/tr/midjourney-v9?utm_source=github&amp;utm_medium=case_cta&amp;utm_campaign=oss_midjourney_v9&amp;utm_content=063-1990s-epic-fantasy-anime-film-still"><strong>Bu istemi Nereo'da dene →</strong></a></sub>
+
+<details><summary>İstem (Prompt)</summary>
+
+**Yer Tutucular:** `{{YOUR_SUBJECT}}`
+
+```text
+anime film still. epic medieval fantasy adventure. {{YOUR_SUBJECT}}, detailed hand-painted background, iconic 1990s anime aesthetic. The palette is #202B25, #526348, #A49A76, #C18B4D, #E9DFC5. Majestic cinematic contrast, deep charcoal-green shadows, muted olive and weathered stone midtones, antique amber accents, luminous ivory highlights, rich traditional cel shading with soft gradients, refined clean line art, expressive anime character designs, monumental hand-painted gouache backgrounds, delicate atmospheric optical bloom, subtle golden halation, organic 35mm film grain, natural colors, dramatic directional cinematic lighting, immersive atmospheric depth, profound emotional storytelling, nostalgic high-budget 1990s anime feature film feeling --ar 16:9 --v 9
+```
+
+</details>
+</td>
+<td width="50%" valign="top"></td>
 </tr>
 </table>
 
